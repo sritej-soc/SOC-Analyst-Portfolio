@@ -1,0 +1,105 @@
+Dec 18 06:01:52 monkey-pirate sudo[1406]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:01:52 monkey-pirate sudo[1406]: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/grep -E Failed password|Accepted password /var/log/auth.log
+Dec 18 06:01:52 monkey-pirate sudo[1406]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:02:05 monkey-pirate sudo[1414]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:02:05 monkey-pirate sudo[1414]: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/grep -E Failed password|Accepted password /var/log/auth.log
+Dec 18 06:02:05 monkey-pirate sudo[1414]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:03:31 monkey-pirate kernel: audit: type=1400 audit(1797573811.548:187): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1456 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:03:31 monkey-pirate kernel: audit: type=1400 audit(1797573811.548:189): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1456 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:03:31 monkey-pirate kernel: audit: type=1400 audit(1797573811.548:191): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1456 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:03:31 monkey-pirate kernel: audit: type=1400 audit(1797573811.549:193): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1456 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:04:47 monkey-pirate kernel: audit: type=1400 audit(1797573887.042:195): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1518 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:04:47 monkey-pirate kernel: audit: type=1400 audit(1797573887.042:197): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1518 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:04:47 monkey-pirate kernel: audit: type=1400 audit(1797573887.042:199): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1518 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:04:47 monkey-pirate kernel: audit: type=1400 audit(1797573887.042:201): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1518 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:08:05 monkey-pirate sudo[1565]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:08:05 monkey-pirate sudo[1565]: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/grep sudo: /var/log/auth.log
+Dec 18 06:08:05 monkey-pirate sudo[1565]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:08:33 monkey-pirate sudo[1573]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:08:33 monkey-pirate sudo[1573]: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/touch /root/SOC-PRIVILEGE-TEST.txt
+Dec 18 06:08:33 monkey-pirate sudo[1573]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:08:38 monkey-pirate sudo[1581]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:08:38 monkey-pirate sudo[1581]: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/grep SOC-PRIVILEGE-TEST /var/log/auth.log
+Dec 18 06:08:38 monkey-pirate sudo[1581]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:08:51 monkey-pirate sudo[1588]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:08:51 monkey-pirate sudo[1588]: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/grep COMMAND= /var/log/auth.log
+Dec 18 06:08:51 monkey-pirate sudo[1588]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:09:59 monkey-pirate kernel: audit: type=1400 audit(1797574199.484:203): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1619 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:09:59 monkey-pirate kernel: audit: type=1400 audit(1797574199.484:205): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1619 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:09:59 monkey-pirate kernel: audit: type=1400 audit(1797574199.484:207): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1619 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:09:59 monkey-pirate kernel: audit: type=1400 audit(1797574199.484:209): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1619 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:10:13 monkey-pirate sshd-session[1684]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=monkey-god
+Dec 18 06:10:48 monkey-pirate sudo[1773]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:10:48 monkey-pirate sudo[1773]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/sbin/useradd -m soc_labuser
+Dec 18 06:10:48 monkey-pirate useradd[1777]: new group: name=soc_labuser, GID=1001
+Dec 18 06:10:48 monkey-pirate useradd[1777]: new user: name=soc_labuser, UID=1001, GID=1001, home=/home/soc_labuser, shell=/bin/sh, from=/dev/pts/2
+Dec 18 06:10:48 monkey-pirate sudo[1773]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:10:48 monkey-pirate sudo[1784]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:10:48 monkey-pirate sudo[1784]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/sbin/usermod -aG sudo soc_labuser
+Dec 18 06:10:48 monkey-pirate usermod[1787]: add 'soc_labuser' to group 'sudo'
+Dec 18 06:10:48 monkey-pirate usermod[1787]: add 'soc_labuser' to shadow group 'sudo'
+Dec 18 06:10:48 monkey-pirate sudo[1784]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:10:48 monkey-pirate sudo[1794]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:10:48 monkey-pirate sudo[1794]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/gpasswd -d soc_labuser sudo
+Dec 18 06:10:48 monkey-pirate gpasswd[1797]: user soc_labuser removed by root from group sudo
+Dec 18 06:10:48 monkey-pirate sudo[1794]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:10:48 monkey-pirate sudo[1803]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:10:48 monkey-pirate sudo[1803]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/passwd -l soc_labuser
+Dec 18 06:10:48 monkey-pirate passwd[1806]: password for 'soc_labuser' changed by 'root'
+Dec 18 06:10:48 monkey-pirate sudo[1803]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:10:48 monkey-pirate sudo[1813]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:10:48 monkey-pirate sudo[1813]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/passwd -u soc_labuser
+Dec 18 06:10:48 monkey-pirate sudo[1813]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:10:48 monkey-pirate sudo[1819]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:10:48 monkey-pirate sudo[1819]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/touch /root/SOC-LAB-TEST.txt
+Dec 18 06:10:48 monkey-pirate sudo[1819]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:10:48 monkey-pirate sudo[1825]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:10:48 monkey-pirate sudo[1825]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/id
+Dec 18 06:10:48 monkey-pirate sudo[1825]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:10:48 monkey-pirate sudo[1831]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:10:48 monkey-pirate sudo[1831]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/whoami
+Dec 18 06:10:48 monkey-pirate sudo[1831]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:10:48 monkey-pirate sudo[1837]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:10:48 monkey-pirate sudo[1837]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/sbin/userdel -r soc_labuser
+Dec 18 06:10:49 monkey-pirate userdel[1840]: delete user 'soc_labuser'
+Dec 18 06:10:49 monkey-pirate userdel[1840]: removed group 'soc_labuser' owned by 'soc_labuser'
+Dec 18 06:10:49 monkey-pirate userdel[1840]: removed shadow group 'soc_labuser' owned by 'soc_labuser'
+Dec 18 06:10:49 monkey-pirate sudo[1837]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:10:49 monkey-pirate sudo[1847]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:10:49 monkey-pirate sudo[1847]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/rm -f /root/SOC-LAB-TEST.txt
+Dec 18 06:10:49 monkey-pirate sudo[1847]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:10:57 monkey-pirate sudo[1854]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:10:57 monkey-pirate sudo[1854]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/grep -E sshd|sudo:|useradd|usermod|gpasswd|passwd|userdel /var/log/auth.log
+Dec 18 06:10:57 monkey-pirate sudo[1854]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:11:20 monkey-pirate kernel: audit: type=1400 audit(1797574280.367:211): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1896 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:11:20 monkey-pirate kernel: audit: type=1400 audit(1797574280.367:213): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1896 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:11:20 monkey-pirate kernel: audit: type=1400 audit(1797574280.367:215): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1896 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:11:20 monkey-pirate kernel: audit: type=1400 audit(1797574280.367:217): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1896 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:11:20 monkey-pirate kernel: audit: type=1400 audit(1797574280.367:219): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1896 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:12:30 monkey-pirate kernel: audit: type=1400 audit(1797574350.207:221): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1969 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:12:30 monkey-pirate kernel: audit: type=1400 audit(1797574350.207:223): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1969 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:12:30 monkey-pirate kernel: audit: type=1400 audit(1797574350.207:225): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1969 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:12:30 monkey-pirate kernel: audit: type=1400 audit(1797574350.207:227): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1969 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:12:30 monkey-pirate kernel: audit: type=1400 audit(1797574350.207:229): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1969 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 07:05:28 monkey-pirate sudo[2195]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 07:05:28 monkey-pirate sudo[2195]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/id
+Dec 18 07:05:28 monkey-pirate sudo[2195]: pam_unix(sudo:session): session closed for user root
+Dec 18 07:06:16 monkey-pirate sudo[2219]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 07:06:16 monkey-pirate sudo[2219]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/grep -E sudo:|COMMAND=|authentication failure|pam_unix /var/log/auth.log
+Dec 18 07:06:16 monkey-pirate sudo[2219]: pam_unix(sudo:session): session closed for user root
+Dec 18 07:06:36 monkey-pirate kernel: audit: type=1400 audit(1797577596.319:231): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=2254 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 07:06:36 monkey-pirate kernel: audit: type=1400 audit(1797577596.319:233): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=2254 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 07:06:36 monkey-pirate kernel: audit: type=1400 audit(1797577596.319:235): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=2254 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 07:06:36 monkey-pirate kernel: audit: type=1400 audit(1797577596.319:237): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=2254 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 07:06:36 monkey-pirate kernel: audit: type=1400 audit(1797577596.319:239): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=2254 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 07:08:37 monkey-pirate sudo[2395]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 07:08:37 monkey-pirate sudo[2395]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/journalctl --since 2026-12-18 06:15:00 --no-pager
+Dec 18 07:08:37 monkey-pirate sudo[2395]: pam_unix(sudo:session): session closed for user root
+Dec 18 07:09:06 monkey-pirate sudo[2403]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 07:09:06 monkey-pirate sudo[2403]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh --since 2026-12-18 06:00:00 --no-pager
+Dec 18 07:09:06 monkey-pirate sudo[2403]: pam_unix(sudo:session): session closed for user root
+Dec 18 07:09:12 monkey-pirate sudo[2411]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 07:09:12 monkey-pirate sudo[2411]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/journalctl --since 2026-12-18 06:00:00 --no-pager
+Dec 18 07:09:12 monkey-pirate sudo[2411]: pam_unix(sudo:session): session closed for user root
+Dec 18 07:09:58 monkey-pirate sudo[2420]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 07:09:58 monkey-pirate sudo[2420]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/journalctl --since 2026-12-18 06:00:00 --until 2026-12-18 07:15:00 --no-pager

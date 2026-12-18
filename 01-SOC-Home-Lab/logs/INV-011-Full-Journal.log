@@ -1,0 +1,1421 @@
+Dec 18 06:01:13 monkey-pirate kernel: Booting Linux on physical CPU 0x0000000000 [0x610f0000]
+Dec 18 06:01:13 monkey-pirate kernel: Linux version 7.0.0-48-generic (buildd@bos03-arm64-072) (aarch64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #48-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 13:43:35 UTC 2026 (Ubuntu 7.0.0-48.48-generic 7.0.14)
+Dec 18 06:01:13 monkey-pirate kernel: KASLR enabled
+Dec 18 06:01:13 monkey-pirate kernel: efi: EFI v2.7 by EDK II
+Dec 18 06:01:13 monkey-pirate kernel: efi: SMBIOS 3.0=0xbf810000 MEMATTR=0xbe7fe118 ACPI 2.0=0xbc150018 MOKvar=0xbc060000 INITRD=0xbc483318 RNG=0xbc15e418 MEMRESERVE=0xbc483598 
+Dec 18 06:01:13 monkey-pirate kernel: random: crng init done
+Dec 18 06:01:13 monkey-pirate kernel: secureboot: Secure boot disabled
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: Early table checksum verification disabled
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: RSDP 0x00000000BC150018 000024 (v02 BOCHS )
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: XSDT 0x00000000BC15FE98 000064 (v01 BOCHS  BXPC     00000001      01000013)
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: FACP 0x00000000BC15FA98 000114 (v06 BOCHS  BXPC     00000001 BXPC 00000001)
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: DSDT 0x00000000BC157518 001464 (v02 BOCHS  BXPC     00000001 BXPC 00000001)
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: APIC 0x00000000BC15FC18 00010C (v04 BOCHS  BXPC     00000001 BXPC 00000001)
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: PPTT 0x00000000BC15FD98 000060 (v02 BOCHS  BXPC     00000001 BXPC 00000001)
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: GTDT 0x00000000BC15D898 000068 (v03 BOCHS  BXPC     00000001 BXPC 00000001)
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: MCFG 0x00000000BC15FF98 00003C (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: SPCR 0x00000000BC15E818 000050 (v02 BOCHS  BXPC     00000001 BXPC 00000001)
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: DBG2 0x00000000BC15E898 000057 (v00 BOCHS  BXPC     00000001 BXPC 00000001)
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: BGRT 0x00000000BC15E918 000038 (v01 INTEL  EDK2     00000002      01000013)
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: SPCR: console: pl011,mmio32,0x9000000,9600
+Dec 18 06:01:13 monkey-pirate kernel: NUMA: Faking a node at [mem 0x0000000040000000-0x00000000bfffffff]
+Dec 18 06:01:13 monkey-pirate kernel: NODE_DATA(0) allocated [mem 0xbfc0e440-0xbfc13fff]
+Dec 18 06:01:13 monkey-pirate kernel: cma: Reserved 32 MiB at 0x00000000ba000000
+Dec 18 06:01:13 monkey-pirate kernel: crashkernel reserved: 0x000000009c000000 - 0x00000000b0000000 (320 MB)
+Dec 18 06:01:13 monkey-pirate kernel: psci: probing for conduit method from ACPI.
+Dec 18 06:01:13 monkey-pirate kernel: psci: PSCIv1.1 detected in firmware.
+Dec 18 06:01:13 monkey-pirate kernel: psci: Using standard PSCI v0.2 function IDs
+Dec 18 06:01:13 monkey-pirate kernel: psci: Trusted OS migration not required
+Dec 18 06:01:13 monkey-pirate kernel: psci: SMC Calling Convention v1.0
+Dec 18 06:01:13 monkey-pirate kernel: Zone ranges:
+Dec 18 06:01:13 monkey-pirate kernel:   DMA      [mem 0x0000000040000000-0x00000000bfffffff]
+Dec 18 06:01:13 monkey-pirate kernel:   DMA32    empty
+Dec 18 06:01:13 monkey-pirate kernel:   Normal   empty
+Dec 18 06:01:13 monkey-pirate kernel:   Device   empty
+Dec 18 06:01:13 monkey-pirate kernel: Movable zone start for each node
+Dec 18 06:01:13 monkey-pirate kernel: Early memory node ranges
+Dec 18 06:01:13 monkey-pirate kernel:   node   0: [mem 0x0000000040000000-0x00000000bc05ffff]
+Dec 18 06:01:13 monkey-pirate kernel:   node   0: [mem 0x00000000bc060000-0x00000000bc06ffff]
+Dec 18 06:01:13 monkey-pirate kernel:   node   0: [mem 0x00000000bc070000-0x00000000bc15ffff]
+Dec 18 06:01:13 monkey-pirate kernel:   node   0: [mem 0x00000000bc160000-0x00000000bc47ffff]
+Dec 18 06:01:13 monkey-pirate kernel:   node   0: [mem 0x00000000bc480000-0x00000000bf75ffff]
+Dec 18 06:01:13 monkey-pirate kernel:   node   0: [mem 0x00000000bf760000-0x00000000bf7effff]
+Dec 18 06:01:13 monkey-pirate kernel:   node   0: [mem 0x00000000bf7f0000-0x00000000bf7fffff]
+Dec 18 06:01:13 monkey-pirate kernel:   node   0: [mem 0x00000000bf800000-0x00000000bf91ffff]
+Dec 18 06:01:13 monkey-pirate kernel:   node   0: [mem 0x00000000bf920000-0x00000000bfffffff]
+Dec 18 06:01:13 monkey-pirate kernel: Initmem setup node 0 [mem 0x0000000040000000-0x00000000bfffffff]
+Dec 18 06:01:13 monkey-pirate kernel: percpu: Embedded 57 pages/cpu s110488 r8192 d114792 u233472
+Dec 18 06:01:13 monkey-pirate kernel: pcpu-alloc: s110488 r8192 d114792 u233472 alloc=57*4096
+Dec 18 06:01:13 monkey-pirate kernel: pcpu-alloc: [0] 0 [0] 1 
+Dec 18 06:01:13 monkey-pirate kernel: Detected PIPT I-cache on CPU0
+Dec 18 06:01:13 monkey-pirate kernel: CPU features: detected: Address authentication (IMP DEF algorithm)
+Dec 18 06:01:13 monkey-pirate kernel: CPU features: detected: GICv3 CPU interface
+Dec 18 06:01:13 monkey-pirate kernel: CPU features: detected: Spectre-v4
+Dec 18 06:01:13 monkey-pirate kernel: CPU features: detected: Spectre-BHB
+Dec 18 06:01:13 monkey-pirate kernel: alternatives: applying boot alternatives
+Dec 18 06:01:13 monkey-pirate kernel: Kernel command line: BOOT_IMAGE=/vmlinuz-7.0.0-48-generic root=/dev/mapper/ubuntu--vg-ubuntu--lv ro console=tty0 crashkernel=2G-4G:320M,4G-32G:512M,32G-64G:1024M,64G-128G:2048M,128G-:4096M
+Dec 18 06:01:13 monkey-pirate kernel: printk: log buffer data + meta data: 262144 + 1114112 = 1376256 bytes
+Dec 18 06:01:13 monkey-pirate kernel: Dentry cache hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+Dec 18 06:01:13 monkey-pirate kernel: Inode-cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+Dec 18 06:01:13 monkey-pirate kernel: software IO TLB: SWIOTLB bounce buffer size adjusted to 2MB
+Dec 18 06:01:13 monkey-pirate kernel: software IO TLB: area num 2.
+Dec 18 06:01:13 monkey-pirate kernel: software IO TLB: mapped [mem 0x00000000bf460000-0x00000000bf660000] (2MB)
+Dec 18 06:01:13 monkey-pirate kernel: Fallback order for Node 0: 0 
+Dec 18 06:01:13 monkey-pirate kernel: Built 1 zonelists, mobility grouping on.  Total pages: 524288
+Dec 18 06:01:13 monkey-pirate kernel: Policy zone: DMA
+Dec 18 06:01:13 monkey-pirate kernel: mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+Dec 18 06:01:13 monkey-pirate kernel: SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+Dec 18 06:01:13 monkey-pirate kernel: ftrace: allocating 71051 entries in 278 pages
+Dec 18 06:01:13 monkey-pirate kernel: ftrace: allocated 278 pages with 4 groups
+Dec 18 06:01:13 monkey-pirate kernel: Dynamic Preempt: lazy
+Dec 18 06:01:13 monkey-pirate kernel: rcu: Preemptible hierarchical RCU implementation.
+Dec 18 06:01:13 monkey-pirate kernel: rcu:         RCU restricting CPUs from NR_CPUS=512 to nr_cpu_ids=2.
+Dec 18 06:01:13 monkey-pirate kernel:         Trampoline variant of Tasks RCU enabled.
+Dec 18 06:01:13 monkey-pirate kernel:         Rude variant of Tasks RCU enabled.
+Dec 18 06:01:13 monkey-pirate kernel:         Tracing variant of Tasks RCU enabled.
+Dec 18 06:01:13 monkey-pirate kernel: rcu: RCU calculated value of scheduler-enlistment delay is 100 jiffies.
+Dec 18 06:01:13 monkey-pirate kernel: rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=2
+Dec 18 06:01:13 monkey-pirate kernel: RCU Tasks: Setting shift to 1 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=2.
+Dec 18 06:01:13 monkey-pirate kernel: RCU Tasks Rude: Setting shift to 1 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=2.
+Dec 18 06:01:13 monkey-pirate kernel: NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+Dec 18 06:01:13 monkey-pirate kernel: GICv3: 988 SPIs implemented
+Dec 18 06:01:13 monkey-pirate kernel: GICv3: 0 Extended SPIs implemented
+Dec 18 06:01:13 monkey-pirate kernel: Root IRQ handler: gic_handle_irq
+Dec 18 06:01:13 monkey-pirate kernel: GICv3: GICv3 features: 16 PPIs, RSS
+Dec 18 06:01:13 monkey-pirate kernel: GICv3: GICD_CTLR.DS=1, SCR_EL3.FIQ=0
+Dec 18 06:01:13 monkey-pirate kernel: GICv3: CPU0: found redistributor 0 region 0:0x00000000080a0000
+Dec 18 06:01:13 monkey-pirate kernel: GICv2m: ACPI overriding V2M MSI_TYPER (base:80, num:64)
+Dec 18 06:01:13 monkey-pirate kernel: GICv2m: range[mem 0x08020000-0x08020fff], SPI[80:143]
+Dec 18 06:01:13 monkey-pirate kernel: rcu: srcu_init: Setting srcu_struct sizes based on contention.
+Dec 18 06:01:13 monkey-pirate kernel: clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1911260446275000 ns
+Dec 18 06:01:13 monkey-pirate kernel: arch_timer: cp15 timer running at 24.00MHz (virt).
+Dec 18 06:01:13 monkey-pirate kernel: clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x588fe9dc0, max_idle_ns: 440795202592 ns
+Dec 18 06:01:13 monkey-pirate kernel: sched_clock: 56 bits at 24MHz, resolution 41ns, wraps every 4398046511097ns
+Dec 18 06:01:13 monkey-pirate kernel: Console: colour dummy device 80x25
+Dec 18 06:01:13 monkey-pirate kernel: printk: legacy console [tty0] enabled
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: Core revision 20251212
+Dec 18 06:01:13 monkey-pirate kernel: Calibrating delay loop (skipped), value calculated using timer frequency.. 48.00 BogoMIPS (lpj=24000)
+Dec 18 06:01:13 monkey-pirate kernel: pid_max: default: 32768 minimum: 301
+Dec 18 06:01:13 monkey-pirate kernel: landlock: Up and running.
+Dec 18 06:01:13 monkey-pirate kernel: Yama: becoming mindful.
+Dec 18 06:01:13 monkey-pirate kernel: AppArmor: AppArmor initialized
+Dec 18 06:01:13 monkey-pirate kernel: AppArmor: AppArmor secmark mediation reserved: ready to be enabled
+Dec 18 06:01:13 monkey-pirate kernel: LSM support for eBPF active
+Dec 18 06:01:13 monkey-pirate kernel: Mount-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+Dec 18 06:01:13 monkey-pirate kernel: Mountpoint-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+Dec 18 06:01:13 monkey-pirate kernel: VFS: Finished mounting rootfs on nullfs
+Dec 18 06:01:13 monkey-pirate kernel: rcu: Hierarchical SRCU implementation.
+Dec 18 06:01:13 monkey-pirate kernel: rcu:         Max phase no-delay instances is 400.
+Dec 18 06:01:13 monkey-pirate kernel: Timer migration: 1 hierarchy levels; 8 children per group; 1 crossnode level
+Dec 18 06:01:13 monkey-pirate kernel: Remapping and enabling EFI services.
+Dec 18 06:01:13 monkey-pirate kernel: smp: Bringing up secondary CPUs ...
+Dec 18 06:01:13 monkey-pirate kernel: Detected PIPT I-cache on CPU1
+Dec 18 06:01:13 monkey-pirate kernel: GICv3: CPU1: found redistributor 1 region 0:0x00000000080c0000
+Dec 18 06:01:13 monkey-pirate kernel: CPU1: Booted secondary processor 0x0000000001 [0x610f0000]
+Dec 18 06:01:13 monkey-pirate kernel: smp: Brought up 1 node, 2 CPUs
+Dec 18 06:01:13 monkey-pirate kernel: SMP: Total of 2 processors activated.
+Dec 18 06:01:13 monkey-pirate kernel: CPU: All CPU(s) started at EL1
+Dec 18 06:01:13 monkey-pirate kernel: CPU features: detected: Branch Target Identification
+Dec 18 06:01:13 monkey-pirate kernel: CPU features: detected: ARMv8.4 Translation Table Level
+Dec 18 06:01:13 monkey-pirate kernel: CPU features: detected: Data cache clean to the PoU not required for I/D coherence
+Dec 18 06:01:13 monkey-pirate kernel: CPU features: detected: Common not Private translations
+Dec 18 06:01:13 monkey-pirate kernel: CPU features: detected: CRC32 instructions
+Dec 18 06:01:13 monkey-pirate kernel: CPU features: detected: Data cache clean to Point of Deep Persistence
+Dec 18 06:01:13 monkey-pirate kernel: CPU features: detected: Data cache clean to Point of Persistence
+Dec 18 06:01:13 monkey-pirate kernel: CPU features: detected: Data independent timing control (DIT)
+Dec 18 06:01:13 monkey-pirate kernel: CPU features: detected: E0PD
+Dec 18 06:01:13 monkey-pirate kernel: CPU features: detected: Generic authentication (IMP DEF algorithm)
+Dec 18 06:01:13 monkey-pirate kernel: CPU features: detected: RCpc load-acquire (LDAPR)
+Dec 18 06:01:13 monkey-pirate kernel: CPU features: detected: LSE atomic instructions
+Dec 18 06:01:13 monkey-pirate kernel: CPU features: detected: Privileged Access Never
+Dec 18 06:01:13 monkey-pirate kernel: CPU features: detected: PMUv3
+Dec 18 06:01:13 monkey-pirate kernel: CPU features: detected: RAS Extension Support
+Dec 18 06:01:13 monkey-pirate kernel: CPU features: detected: Speculation barrier (SB)
+Dec 18 06:01:13 monkey-pirate kernel: CPU features: detected: TLB range maintenance instructions
+Dec 18 06:01:13 monkey-pirate kernel: CPU features: detected: XNX
+Dec 18 06:01:13 monkey-pirate kernel: alternatives: applying system-wide alternatives
+Dec 18 06:01:13 monkey-pirate kernel: Memory: 645396K/2097152K available (27904K kernel code, 6306K rwdata, 20052K rodata, 15232K init, 1304K bss, 1412048K reserved, 32768K cma-reserved)
+Dec 18 06:01:13 monkey-pirate kernel: devtmpfs: initialized
+Dec 18 06:01:13 monkey-pirate kernel: setend instruction emulation is not supported on this system
+Dec 18 06:01:13 monkey-pirate kernel: posixtimers hash table entries: 1024 (order: 2, 16384 bytes, linear)
+Dec 18 06:01:13 monkey-pirate kernel: futex hash table entries: 512 (32768 bytes on 1 NUMA nodes, total 32 KiB, linear).
+Dec 18 06:01:13 monkey-pirate kernel: 2G module region forced by RANDOMIZE_MODULE_REGION_FULL
+Dec 18 06:01:13 monkey-pirate kernel: 0 pages in range for non-PLT usage
+Dec 18 06:01:13 monkey-pirate kernel: 506528 pages in range for PLT usage
+Dec 18 06:01:13 monkey-pirate kernel: SMBIOS 3.0.0 present.
+Dec 18 06:01:13 monkey-pirate kernel: DMI: QEMU QEMU Virtual Machine, BIOS 0.0.0 02/06/2015
+Dec 18 06:01:13 monkey-pirate kernel: DMI: Memory slots populated: 1/1
+Dec 18 06:01:13 monkey-pirate kernel: NET: Registered PF_NETLINK/PF_ROUTE protocol family
+Dec 18 06:01:13 monkey-pirate kernel: DMA: preallocated 128 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+Dec 18 06:01:13 monkey-pirate kernel: audit: initializing netlink subsys (disabled)
+Dec 18 06:01:13 monkey-pirate kernel: audit: type=2000 audit(0.003:1): state=initialized audit_enabled=0 res=1
+Dec 18 06:01:13 monkey-pirate kernel: thermal_sys: Registered thermal governor 'fair_share'
+Dec 18 06:01:13 monkey-pirate kernel: thermal_sys: Registered thermal governor 'bang_bang'
+Dec 18 06:01:13 monkey-pirate kernel: thermal_sys: Registered thermal governor 'step_wise'
+Dec 18 06:01:13 monkey-pirate kernel: thermal_sys: Registered thermal governor 'user_space'
+Dec 18 06:01:13 monkey-pirate kernel: thermal_sys: Registered thermal governor 'power_allocator'
+Dec 18 06:01:13 monkey-pirate kernel: cpuidle: using governor ladder
+Dec 18 06:01:13 monkey-pirate kernel: cpuidle: using governor menu
+Dec 18 06:01:13 monkey-pirate kernel: hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+Dec 18 06:01:13 monkey-pirate kernel: ASID allocator initialised with 256 entries
+Dec 18 06:01:13 monkey-pirate kernel: acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+Dec 18 06:01:13 monkey-pirate kernel: Serial: AMBA PL011 UART driver
+Dec 18 06:01:13 monkey-pirate kernel: HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+Dec 18 06:01:13 monkey-pirate kernel: HugeTLB: 0 KiB vmemmap can be freed for a 1.00 GiB page
+Dec 18 06:01:13 monkey-pirate kernel: HugeTLB: registered 32.0 MiB page size, pre-allocated 0 pages
+Dec 18 06:01:13 monkey-pirate kernel: HugeTLB: 0 KiB vmemmap can be freed for a 32.0 MiB page
+Dec 18 06:01:13 monkey-pirate kernel: HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+Dec 18 06:01:13 monkey-pirate kernel: HugeTLB: 0 KiB vmemmap can be freed for a 2.00 MiB page
+Dec 18 06:01:13 monkey-pirate kernel: HugeTLB: registered 64.0 KiB page size, pre-allocated 0 pages
+Dec 18 06:01:13 monkey-pirate kernel: HugeTLB: 0 KiB vmemmap can be freed for a 64.0 KiB page
+Dec 18 06:01:13 monkey-pirate kernel: fbcon: Taking over console
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: Added _OSI(Module Device)
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: Added _OSI(Processor Device)
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: Added _OSI(Processor Aggregator Device)
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: 1 ACPI AML tables successfully acquired and loaded
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: \_SB_: platform _OSC: OS support mask [006e6efe]
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: Interpreter enabled
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: Using GIC for interrupt routing
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: MCFG table detected, 1 entries
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: CPU0 has been hot-added
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: CPU1 has been hot-added
+Dec 18 06:01:13 monkey-pirate kernel: ARMH0011:00: ttyAMA0 at MMIO 0x9000000 (irq = 12, base_baud = 0) is a SBSA
+Dec 18 06:01:13 monkey-pirate kernel: printk: console [ttyAMA0] enabled
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: PCI: Interrupt link L000 configured for IRQ 35
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: PCI: Interrupt link L001 configured for IRQ 36
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: PCI: Interrupt link L002 configured for IRQ 37
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: PCI: Interrupt link L003 configured for IRQ 38
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-ff])
+Dec 18 06:01:13 monkey-pirate kernel: acpi PNP0A08:00: _OSC: OS supports [ExtendedConfig ASPM ClockPM Segments MSI EDR HPX-Type3]
+Dec 18 06:01:13 monkey-pirate kernel: acpi PNP0A08:00: _OSC: platform does not support [LTR DPC]
+Dec 18 06:01:13 monkey-pirate kernel: acpi PNP0A08:00: _OSC: OS now controls [PCIeHotplug SHPCHotplug PME AER PCIeCapability]
+Dec 18 06:01:13 monkey-pirate kernel: acpi PNP0A08:00: ECAM area [mem 0xd0000000-0xdfffffff] reserved by PNP0C02:00
+Dec 18 06:01:13 monkey-pirate kernel: acpi PNP0A08:00: ECAM at [mem 0xd0000000-0xdfffffff] for [bus 00-ff]
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: Remapped I/O 0x000000003eff0000 to [io  0x0000-0xffff window]
+Dec 18 06:01:13 monkey-pirate kernel: PCI host bridge to bus 0000:00
+Dec 18 06:01:13 monkey-pirate kernel: pci_bus 0000:00: root bus resource [mem 0x10000000-0x3efeffff window]
+Dec 18 06:01:13 monkey-pirate kernel: pci_bus 0000:00: root bus resource [io  0x0000-0xffff window]
+Dec 18 06:01:13 monkey-pirate kernel: pci_bus 0000:00: root bus resource [mem 0x800000000-0xfffffffff window]
+Dec 18 06:01:13 monkey-pirate kernel: pci_bus 0000:00: root bus resource [bus 00-ff]
+Dec 18 06:01:13 monkey-pirate kernel: PCI: OF: of_root node is NULL, cannot create PCI host bridge node
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:00.0: [1b36:0008] type 00 class 0x060000 conventional PCI endpoint
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:01.0: [1af4:1000] type 00 class 0x020000 conventional PCI endpoint
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:01.0: BAR 0 [io  0x0100-0x011f]
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:01.0: BAR 1 [mem 0x10049000-0x10049fff]
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:01.0: BAR 4 [mem 0x800000000-0x800003fff 64bit pref]
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:01.0: ROM [mem 0xfffc0000-0xffffffff pref]
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:02.0: [1af4:1050] type 00 class 0x038000 conventional PCI endpoint
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:02.0: BAR 1 [mem 0x10048000-0x10048fff]
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:02.0: BAR 4 [mem 0x800004000-0x800007fff 64bit pref]
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:03.0: [8086:2668] type 00 class 0x040300 conventional PCI endpoint
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:03.0: BAR 0 [mem 0x10040000-0x10043fff]
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:04.0: [1033:0194] type 00 class 0x0c0330 PCIe Root Complex Integrated Endpoint
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:04.0: BAR 0 [mem 0x80001c000-0x80001ffff 64bit]
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:04.0: enabling Extended Tags
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:05.0: [1b36:000d] type 00 class 0x0c0330 PCIe Root Complex Integrated Endpoint
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:05.0: BAR 0 [mem 0x800018000-0x80001bfff 64bit]
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:05.0: enabling Extended Tags
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:06.0: [1af4:1001] type 00 class 0x010000 conventional PCI endpoint
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:06.0: BAR 0 [io  0x0000-0x007f]
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:06.0: BAR 1 [mem 0x10047000-0x10047fff]
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:06.0: BAR 4 [mem 0x800008000-0x80000bfff 64bit pref]
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:07.0: [1af4:1003] type 00 class 0x078000 conventional PCI endpoint
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:07.0: BAR 0 [io  0x0080-0x00bf]
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:07.0: BAR 1 [mem 0x10046000-0x10046fff]
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:07.0: BAR 4 [mem 0x80000c000-0x80000ffff 64bit pref]
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:08.0: [1af4:1009] type 00 class 0x000200 conventional PCI endpoint
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:08.0: BAR 0 [io  0x00e0-0x00ff]
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:08.0: BAR 1 [mem 0x10045000-0x10045fff]
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:08.0: BAR 4 [mem 0x800010000-0x800013fff 64bit pref]
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:09.0: [1af4:1005] type 00 class 0x00ff00 conventional PCI endpoint
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:09.0: BAR 0 [io  0x00c0-0x00df]
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:09.0: BAR 1 [mem 0x10044000-0x10044fff]
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:09.0: BAR 4 [mem 0x800014000-0x800017fff 64bit pref]
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:01.0: ROM [mem 0x10000000-0x1003ffff pref]: assigned
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:01.0: BAR 4 [mem 0x800000000-0x800003fff 64bit pref]: assigned
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:02.0: BAR 4 [mem 0x800004000-0x800007fff 64bit pref]: assigned
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:03.0: BAR 0 [mem 0x10040000-0x10043fff]: assigned
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:04.0: BAR 0 [mem 0x800008000-0x80000bfff 64bit]: assigned
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:05.0: BAR 0 [mem 0x80000c000-0x80000ffff 64bit]: assigned
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:06.0: BAR 4 [mem 0x800010000-0x800013fff 64bit pref]: assigned
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:07.0: BAR 4 [mem 0x800014000-0x800017fff 64bit pref]: assigned
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:08.0: BAR 4 [mem 0x800018000-0x80001bfff 64bit pref]: assigned
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:09.0: BAR 4 [mem 0x80001c000-0x80001ffff 64bit pref]: assigned
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:01.0: BAR 1 [mem 0x10044000-0x10044fff]: assigned
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:02.0: BAR 1 [mem 0x10045000-0x10045fff]: assigned
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:06.0: BAR 1 [mem 0x10046000-0x10046fff]: assigned
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:07.0: BAR 1 [mem 0x10047000-0x10047fff]: assigned
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:08.0: BAR 1 [mem 0x10048000-0x10048fff]: assigned
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:09.0: BAR 1 [mem 0x10049000-0x10049fff]: assigned
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:06.0: BAR 0 [io  0x1000-0x107f]: assigned
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:07.0: BAR 0 [io  0x1080-0x10bf]: assigned
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:01.0: BAR 0 [io  0x10c0-0x10df]: assigned
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:08.0: BAR 0 [io  0x10e0-0x10ff]: assigned
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:09.0: BAR 0 [io  0x1100-0x111f]: assigned
+Dec 18 06:01:13 monkey-pirate kernel: pci_bus 0000:00: resource 4 [mem 0x10000000-0x3efeffff window]
+Dec 18 06:01:13 monkey-pirate kernel: pci_bus 0000:00: resource 5 [io  0x0000-0xffff window]
+Dec 18 06:01:13 monkey-pirate kernel: pci_bus 0000:00: resource 6 [mem 0x800000000-0xfffffffff window]
+Dec 18 06:01:13 monkey-pirate kernel: iommu: Default domain type: Translated
+Dec 18 06:01:13 monkey-pirate kernel: iommu: DMA domain TLB invalidation policy: strict mode
+Dec 18 06:01:13 monkey-pirate kernel: SCSI subsystem initialized
+Dec 18 06:01:13 monkey-pirate kernel: libata version 3.00 loaded.
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: bus type USB registered
+Dec 18 06:01:13 monkey-pirate kernel: usbcore: registered new interface driver usbfs
+Dec 18 06:01:13 monkey-pirate kernel: usbcore: registered new interface driver hub
+Dec 18 06:01:13 monkey-pirate kernel: usbcore: registered new device driver usb
+Dec 18 06:01:13 monkey-pirate kernel: pps_core: LinuxPPS API ver. 1 registered
+Dec 18 06:01:13 monkey-pirate kernel: pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+Dec 18 06:01:13 monkey-pirate kernel: PTP clock support registered
+Dec 18 06:01:13 monkey-pirate kernel: EDAC MC: Ver: 3.0.0
+Dec 18 06:01:13 monkey-pirate kernel: scmi_core: SCMI protocol bus registered
+Dec 18 06:01:13 monkey-pirate kernel: efivars: Registered efivars operations
+Dec 18 06:01:13 monkey-pirate kernel: NetLabel: Initializing
+Dec 18 06:01:13 monkey-pirate kernel: NetLabel:  domain hash size = 128
+Dec 18 06:01:13 monkey-pirate kernel: NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+Dec 18 06:01:13 monkey-pirate kernel: NetLabel:  unlabeled traffic allowed by default
+Dec 18 06:01:13 monkey-pirate kernel: mctp: management component transport protocol core
+Dec 18 06:01:13 monkey-pirate kernel: NET: Registered PF_MCTP protocol family
+Dec 18 06:01:13 monkey-pirate kernel: vgaarb: loaded
+Dec 18 06:01:13 monkey-pirate kernel: clocksource: Switched to clocksource arch_sys_counter
+Dec 18 06:01:13 monkey-pirate kernel: VFS: Disk quotas dquot_6.6.0
+Dec 18 06:01:13 monkey-pirate kernel: VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+Dec 18 06:01:13 monkey-pirate kernel: AppArmor: AppArmor Filesystem Enabled
+Dec 18 06:01:13 monkey-pirate kernel: acpi PNP0C02:00: Could not reserve [mem 0xd0000000-0xdfffffff window]
+Dec 18 06:01:13 monkey-pirate kernel: pnp: PnP ACPI init
+Dec 18 06:01:13 monkey-pirate kernel: pnp: PnP ACPI: found 0 devices
+Dec 18 06:01:13 monkey-pirate kernel: NET: Registered PF_INET protocol family
+Dec 18 06:01:13 monkey-pirate kernel: IP idents hash table entries: 32768 (order: 6, 262144 bytes, linear)
+Dec 18 06:01:13 monkey-pirate kernel: tcp_listen_portaddr_hash hash table entries: 1024 (order: 2, 16384 bytes, linear)
+Dec 18 06:01:13 monkey-pirate kernel: Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+Dec 18 06:01:13 monkey-pirate kernel: TCP established hash table entries: 16384 (order: 5, 131072 bytes, linear)
+Dec 18 06:01:13 monkey-pirate kernel: TCP bind hash table entries: 16384 (order: 7, 524288 bytes, linear)
+Dec 18 06:01:13 monkey-pirate kernel: TCP: Hash tables configured (established 16384 bind 16384)
+Dec 18 06:01:13 monkey-pirate kernel: MPTCP token hash table entries: 2048 (order: 4, 49152 bytes, linear)
+Dec 18 06:01:13 monkey-pirate kernel: UDP hash table entries: 1024 (order: 4, 65536 bytes, linear)
+Dec 18 06:01:13 monkey-pirate kernel: UDP-Lite hash table entries: 1024 (order: 4, 65536 bytes, linear)
+Dec 18 06:01:13 monkey-pirate kernel: NET: Registered PF_UNIX/PF_LOCAL protocol family
+Dec 18 06:01:13 monkey-pirate kernel: NET: Registered PF_XDP protocol family
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:04.0: enabling device (0000 -> 0002)
+Dec 18 06:01:13 monkey-pirate kernel: pci 0000:00:05.0: enabling device (0000 -> 0002)
+Dec 18 06:01:13 monkey-pirate kernel: PCI: CLS 0 bytes, default 64
+Dec 18 06:01:13 monkey-pirate kernel: Trying to unpack rootfs image as initramfs...
+Dec 18 06:01:13 monkey-pirate kernel: kvm [1]: HYP mode not available
+Dec 18 06:01:13 monkey-pirate kernel: Initialise system trusted keyrings
+Dec 18 06:01:13 monkey-pirate kernel: Key type blacklist registered
+Dec 18 06:01:13 monkey-pirate kernel: workingset: timestamp_bits=40 max_order=19 bucket_order=0
+Dec 18 06:01:13 monkey-pirate kernel: squashfs: version 4.0 (2009/01/31) Phillip Lougher
+Dec 18 06:01:13 monkey-pirate kernel: fuse: init (API version 7.45)
+Dec 18 06:01:13 monkey-pirate kernel: integrity: Platform Keyring initialized
+Dec 18 06:01:13 monkey-pirate kernel: integrity: Machine keyring initialized
+Dec 18 06:01:13 monkey-pirate kernel: Freeing initrd memory: 80824K
+Dec 18 06:01:13 monkey-pirate kernel: Key type asymmetric registered
+Dec 18 06:01:13 monkey-pirate kernel: Asymmetric key parser 'x509' registered
+Dec 18 06:01:13 monkey-pirate kernel: Block layer SCSI generic (bsg) driver version 0.4 loaded (major 241)
+Dec 18 06:01:13 monkey-pirate kernel: io scheduler mq-deadline registered
+Dec 18 06:01:13 monkey-pirate kernel: ledtrig-cpu: registered to indicate activity on CPUs
+Dec 18 06:01:13 monkey-pirate kernel: input: Power Button as /devices/platform/PNP0C0C:00/input/input0
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: button: Power Button [PWRB]
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: \_SB_.L001: Enabled at IRQ 36
+Dec 18 06:01:13 monkey-pirate kernel: virtio-pci 0000:00:01.0: enabling device (0000 -> 0003)
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: \_SB_.L002: Enabled at IRQ 37
+Dec 18 06:01:13 monkey-pirate kernel: virtio-pci 0000:00:06.0: enabling device (0005 -> 0007)
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: \_SB_.L003: Enabled at IRQ 38
+Dec 18 06:01:13 monkey-pirate kernel: virtio-pci 0000:00:07.0: enabling device (0000 -> 0003)
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: \_SB_.L000: Enabled at IRQ 35
+Dec 18 06:01:13 monkey-pirate kernel: virtio-pci 0000:00:08.0: enabling device (0000 -> 0003)
+Dec 18 06:01:13 monkey-pirate kernel: virtio-pci 0000:00:09.0: enabling device (0005 -> 0007)
+Dec 18 06:01:13 monkey-pirate kernel: Serial: 8250/16550 driver, 32 ports, IRQ sharing enabled
+Dec 18 06:01:13 monkey-pirate kernel: msm_serial: driver initialized
+Dec 18 06:01:13 monkey-pirate kernel: SuperH (H)SCI(F) driver initialized
+Dec 18 06:01:13 monkey-pirate kernel: loop: module loaded
+Dec 18 06:01:13 monkey-pirate kernel: virtio_blk virtio2: 2/0/0 default/read/poll queues
+Dec 18 06:01:13 monkey-pirate kernel: virtio_blk virtio2: [vda] 62914560 512-byte logical blocks (32.2 GB/30.0 GiB)
+Dec 18 06:01:13 monkey-pirate kernel:  vda: vda1 vda2 vda3
+Dec 18 06:01:13 monkey-pirate kernel: ACPI: bus type drm_connector registered
+Dec 18 06:01:13 monkey-pirate kernel: tun: Universal TUN/TAP device driver, 1.6
+Dec 18 06:01:13 monkey-pirate kernel: PPP generic driver version 2.4.2
+Dec 18 06:01:13 monkey-pirate kernel: xhci_hcd 0000:00:04.0: xHCI Host Controller
+Dec 18 06:01:13 monkey-pirate kernel: xhci_hcd 0000:00:04.0: new USB bus registered, assigned bus number 1
+Dec 18 06:01:13 monkey-pirate kernel: xhci_hcd 0000:00:04.0: hcc params 0x00087001 hci version 0x100 quirks 0x0000000000000014
+Dec 18 06:01:13 monkey-pirate kernel: xhci_hcd 0000:00:04.0: xHCI Host Controller
+Dec 18 06:01:13 monkey-pirate kernel: xhci_hcd 0000:00:04.0: new USB bus registered, assigned bus number 2
+Dec 18 06:01:13 monkey-pirate kernel: xhci_hcd 0000:00:04.0: Host supports USB 3.0 SuperSpeed
+Dec 18 06:01:13 monkey-pirate kernel: usb usb1: New USB device found, idVendor=1d6b, idProduct=0002, bcdDevice= 7.00
+Dec 18 06:01:13 monkey-pirate kernel: usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+Dec 18 06:01:13 monkey-pirate kernel: usb usb1: Product: xHCI Host Controller
+Dec 18 06:01:13 monkey-pirate kernel: usb usb1: Manufacturer: Linux 7.0.0-48-generic xhci-hcd
+Dec 18 06:01:13 monkey-pirate kernel: usb usb1: SerialNumber: 0000:00:04.0
+Dec 18 06:01:13 monkey-pirate kernel: hub 1-0:1.0: USB hub found
+Dec 18 06:01:13 monkey-pirate kernel: hub 1-0:1.0: 4 ports detected
+Dec 18 06:01:13 monkey-pirate kernel: usb usb2: We don't know the algorithms for LPM for this host, disabling LPM.
+Dec 18 06:01:13 monkey-pirate kernel: usb usb2: New USB device found, idVendor=1d6b, idProduct=0003, bcdDevice= 7.00
+Dec 18 06:01:13 monkey-pirate kernel: usb usb2: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+Dec 18 06:01:13 monkey-pirate kernel: usb usb2: Product: xHCI Host Controller
+Dec 18 06:01:13 monkey-pirate kernel: usb usb2: Manufacturer: Linux 7.0.0-48-generic xhci-hcd
+Dec 18 06:01:13 monkey-pirate kernel: usb usb2: SerialNumber: 0000:00:04.0
+Dec 18 06:01:13 monkey-pirate kernel: hub 2-0:1.0: USB hub found
+Dec 18 06:01:13 monkey-pirate kernel: hub 2-0:1.0: 4 ports detected
+Dec 18 06:01:13 monkey-pirate kernel: xhci_hcd 0000:00:05.0: xHCI Host Controller
+Dec 18 06:01:13 monkey-pirate kernel: xhci_hcd 0000:00:05.0: new USB bus registered, assigned bus number 3
+Dec 18 06:01:13 monkey-pirate kernel: xhci_hcd 0000:00:05.0: hcc params 0x00087001 hci version 0x100 quirks 0x0000000000000010
+Dec 18 06:01:13 monkey-pirate kernel: xhci_hcd 0000:00:05.0: xHCI Host Controller
+Dec 18 06:01:13 monkey-pirate kernel: xhci_hcd 0000:00:05.0: new USB bus registered, assigned bus number 4
+Dec 18 06:01:13 monkey-pirate kernel: xhci_hcd 0000:00:05.0: Host supports USB 3.0 SuperSpeed
+Dec 18 06:01:13 monkey-pirate kernel: usb usb3: New USB device found, idVendor=1d6b, idProduct=0002, bcdDevice= 7.00
+Dec 18 06:01:13 monkey-pirate kernel: usb usb3: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+Dec 18 06:01:13 monkey-pirate kernel: usb usb3: Product: xHCI Host Controller
+Dec 18 06:01:13 monkey-pirate kernel: usb usb3: Manufacturer: Linux 7.0.0-48-generic xhci-hcd
+Dec 18 06:01:13 monkey-pirate kernel: usb usb3: SerialNumber: 0000:00:05.0
+Dec 18 06:01:13 monkey-pirate kernel: hub 3-0:1.0: USB hub found
+Dec 18 06:01:13 monkey-pirate kernel: hub 3-0:1.0: 4 ports detected
+Dec 18 06:01:13 monkey-pirate kernel: usb usb4: We don't know the algorithms for LPM for this host, disabling LPM.
+Dec 18 06:01:13 monkey-pirate kernel: usb usb4: New USB device found, idVendor=1d6b, idProduct=0003, bcdDevice= 7.00
+Dec 18 06:01:13 monkey-pirate kernel: usb usb4: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+Dec 18 06:01:13 monkey-pirate kernel: usb usb4: Product: xHCI Host Controller
+Dec 18 06:01:13 monkey-pirate kernel: usb usb4: Manufacturer: Linux 7.0.0-48-generic xhci-hcd
+Dec 18 06:01:13 monkey-pirate kernel: usb usb4: SerialNumber: 0000:00:05.0
+Dec 18 06:01:13 monkey-pirate kernel: hub 4-0:1.0: USB hub found
+Dec 18 06:01:13 monkey-pirate kernel: hub 4-0:1.0: 4 ports detected
+Dec 18 06:01:13 monkey-pirate kernel: mousedev: PS/2 mouse device common for all mice
+Dec 18 06:01:13 monkey-pirate kernel: rtc-efi rtc-efi.0: registered as rtc0
+Dec 18 06:01:13 monkey-pirate kernel: rtc-efi rtc-efi.0: setting system clock to 2026-12-18T06:01:13 UTC (1797573673)
+Dec 18 06:01:13 monkey-pirate kernel: i2c_dev: i2c /dev entries driver
+Dec 18 06:01:13 monkey-pirate kernel: device-mapper: core: CONFIG_IMA_DISABLE_HTABLE is disabled. Duplicate IMA measurements will not be recorded in the IMA log.
+Dec 18 06:01:13 monkey-pirate kernel: device-mapper: uevent: version 1.0.3
+Dec 18 06:01:13 monkey-pirate kernel: device-mapper: ioctl: 4.50.0-ioctl (2025-04-28) initialised: dm-devel@lists.linux.dev
+Dec 18 06:01:13 monkey-pirate kernel: hw perfevents: enabled with armv8_pmuv3_0 PMU driver, 1 (0,80000000) counters available
+Dec 18 06:01:13 monkey-pirate kernel: drop_monitor: Initializing network drop monitor service
+Dec 18 06:01:13 monkey-pirate kernel: NET: Registered PF_INET6 protocol family
+Dec 18 06:01:13 monkey-pirate kernel: watchdog: NMI not fully supported
+Dec 18 06:01:13 monkey-pirate kernel: watchdog: Hard watchdog permanently disabled
+Dec 18 06:01:13 monkey-pirate kernel: Segment Routing with IPv6
+Dec 18 06:01:13 monkey-pirate kernel: In-situ OAM (IOAM) with IPv6
+Dec 18 06:01:13 monkey-pirate kernel: NET: Registered PF_PACKET protocol family
+Dec 18 06:01:13 monkey-pirate kernel: Key type dns_resolver registered
+Dec 18 06:01:13 monkey-pirate kernel: registered taskstats version 1
+Dec 18 06:01:13 monkey-pirate kernel: Loading compiled-in X.509 certificates
+Dec 18 06:01:13 monkey-pirate kernel: Loaded X.509 cert 'Build time autogenerated kernel key: 3937d707cb7208d89b294a96db4fd0f6e26dc4fa'
+Dec 18 06:01:13 monkey-pirate kernel: Loaded X.509 cert 'Canonical Ltd. Live Patch Signing 2025 Kmod: d541cef61dc7e793b7eb7e899970a2eef0b5dc8c'
+Dec 18 06:01:13 monkey-pirate kernel: Loaded X.509 cert 'Canonical Ltd. Live Patch Signing: 14df34d1a87cf37625abec039ef2bf521249b969'
+Dec 18 06:01:13 monkey-pirate kernel: Loaded X.509 cert 'Canonical Ltd. Kernel Module Signing 2025 Kmod: 4627603d2357a2a3f81006370894c221175893e9'
+Dec 18 06:01:13 monkey-pirate kernel: Loaded X.509 cert 'Canonical Ltd. Kernel Module Signing: 88f752e560a1e0737e31163a466ad7b70a850c19'
+Dec 18 06:01:13 monkey-pirate kernel: blacklist: Loading compiled-in revocation X.509 certificates
+Dec 18 06:01:13 monkey-pirate kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing: 61482aa2830d0ab2ad5af10b7250da9033ddcef0'
+Dec 18 06:01:13 monkey-pirate kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2017): 242ade75ac4a15e50d50c84b0d45ff3eae707a03'
+Dec 18 06:01:13 monkey-pirate kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (ESM 2018): 365188c1d374d6b07c3c8f240f8ef722433d6a8b'
+Dec 18 06:01:13 monkey-pirate kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2019): c0746fd6c5da3ae827864651ad66ae47fe24b3e8'
+Dec 18 06:01:13 monkey-pirate kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v1): a8d54bbb3825cfb94fa13c9f8a594a195c107b8d'
+Dec 18 06:01:13 monkey-pirate kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v2): 4cf046892d6fd3c9a5b03f98d845f90851dc6a8c'
+Dec 18 06:01:13 monkey-pirate kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v3): 100437bb6de6e469b581e61cd66bce3ef4ed53af'
+Dec 18 06:01:13 monkey-pirate kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (Ubuntu Core 2019): c1d57b8f6b743f23ee41f4f7ee292f06eecadfb9'
+Dec 18 06:01:13 monkey-pirate kernel: Demotion targets for Node 0: null
+Dec 18 06:01:13 monkey-pirate kernel: Key type .fscrypt registered
+Dec 18 06:01:13 monkey-pirate kernel: Key type fscrypt-provisioning registered
+Dec 18 06:01:13 monkey-pirate kernel: Key type big_key registered
+Dec 18 06:01:13 monkey-pirate kernel: Key type encrypted registered
+Dec 18 06:01:13 monkey-pirate kernel: AppArmor: AppArmor sha256 policy hashing enabled
+Dec 18 06:01:13 monkey-pirate kernel: integrity: secureboot mode disabled
+Dec 18 06:01:13 monkey-pirate kernel: ima: No TPM chip found, activating TPM-bypass!
+Dec 18 06:01:13 monkey-pirate kernel: Loading compiled-in module X.509 certificates
+Dec 18 06:01:13 monkey-pirate kernel: Loaded X.509 cert 'Build time autogenerated kernel key: 3937d707cb7208d89b294a96db4fd0f6e26dc4fa'
+Dec 18 06:01:13 monkey-pirate kernel: ima: Allocated hash algorithm: sha256
+Dec 18 06:01:13 monkey-pirate kernel: ima: No architecture policies found
+Dec 18 06:01:13 monkey-pirate kernel: evm: Initialising EVM extended attributes:
+Dec 18 06:01:13 monkey-pirate kernel: evm: security.selinux
+Dec 18 06:01:13 monkey-pirate kernel: evm: security.SMACK64
+Dec 18 06:01:13 monkey-pirate kernel: evm: security.SMACK64EXEC
+Dec 18 06:01:13 monkey-pirate kernel: evm: security.SMACK64TRANSMUTE
+Dec 18 06:01:13 monkey-pirate kernel: evm: security.SMACK64MMAP
+Dec 18 06:01:13 monkey-pirate kernel: evm: security.apparmor
+Dec 18 06:01:13 monkey-pirate kernel: evm: security.ima
+Dec 18 06:01:13 monkey-pirate kernel: evm: security.capability
+Dec 18 06:01:13 monkey-pirate kernel: evm: HMAC attrs: 0x1
+Dec 18 06:01:13 monkey-pirate kernel: clk: Disabling unused clocks
+Dec 18 06:01:13 monkey-pirate kernel: PM: genpd: Disabling unused power domains
+Dec 18 06:01:13 monkey-pirate kernel: Freeing unused kernel memory: 15232K
+Dec 18 06:01:13 monkey-pirate kernel: Checked W+X mappings: passed, no W+X pages found
+Dec 18 06:01:13 monkey-pirate kernel: Run /init as init process
+Dec 18 06:01:13 monkey-pirate kernel:   with arguments:
+Dec 18 06:01:13 monkey-pirate kernel:     /init
+Dec 18 06:01:13 monkey-pirate kernel:   with environment:
+Dec 18 06:01:13 monkey-pirate kernel:     HOME=/
+Dec 18 06:01:13 monkey-pirate kernel:     TERM=linux
+Dec 18 06:01:13 monkey-pirate systemd[1]: Inserted module 'autofs4'
+Dec 18 06:01:13 monkey-pirate systemd[1]: Successfully made /usr/ read-only.
+Dec 18 06:01:13 monkey-pirate systemd[1]: systemd 259.9-0ubuntu0.1 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +IPE +SMACK +SECCOMP +GCRYPT -GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +KMOD +LIBCRYPTSETUP +LIBCRYPTSETUP_PLUGINS +LIBFDISK +PCRE2 +PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD +BPF_FRAMEWORK +BTF -XKBCOMMON -UTMP +SYSVINIT +LIBARCHIVE)
+Dec 18 06:01:13 monkey-pirate systemd[1]: Detected virtualization qemu.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Detected architecture arm64.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Running in initrd.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Hostname set to <monkey-pirate>.
+Dec 18 06:01:13 monkey-pirate systemd[1]: bpf-restrict-fs: LSM BPF program attached
+Dec 18 06:01:13 monkey-pirate systemd[1]: Queued start job for default target initrd.target.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Started systemd-ask-password-console.path - Dispatch Password Requests to Console Directory Watch.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Expecting device dev-disk-by\x2duuid-941b6440\x2deba4\x2d45b1\x2dbf2f\x2dc17144ad95b0.device - /dev/disk/by-uuid/941b6440-eba4-45b1-bf2f-c17144ad95b0...
+Dec 18 06:01:13 monkey-pirate systemd[1]: Expecting device dev-disk-by\x2duuid-CCE7\x2dA01A.device - /dev/disk/by-uuid/CCE7-A01A...
+Dec 18 06:01:13 monkey-pirate systemd[1]: Expecting device dev-mapper-ubuntu\x2d\x2dvg\x2dubuntu\x2d\x2dlv.device - /dev/mapper/ubuntu--vg-ubuntu--lv...
+Dec 18 06:01:13 monkey-pirate systemd[1]: Reached target initrd-usr-fs.target - Initrd /usr File System.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Reached target paths.target - Path Units.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Reached target slices.target - Slice Units.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Reached target swap.target - Swaps.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Reached target timers.target - Timer Units.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Listening on systemd-journald-dev-log.socket - Journal Socket (/dev/log).
+Dec 18 06:01:13 monkey-pirate systemd[1]: Listening on systemd-journald.socket - Journal Sockets.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Listening on systemd-networkd.socket - Network Management Netlink Socket.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Listening on systemd-udevd-control.socket - udev Control Socket.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Listening on systemd-udevd-kernel.socket - udev Kernel Socket.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Reached target sockets.target - Socket Units.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Starting dracut-cmdline-ask.service - dracut ask for additional cmdline parameters...
+Dec 18 06:01:13 monkey-pirate systemd[1]: Starting kmod-static-nodes.service - Create List of Static Device Nodes...
+Dec 18 06:01:13 monkey-pirate systemd[1]: systemd-battery-check.service - Early Battery Level Check skipped, unmet condition check ConditionDirectoryNotEmpty=/sys/class/power_supply
+Dec 18 06:01:13 monkey-pirate systemd[1]: Starting systemd-journald.service - Journal Service...
+Dec 18 06:01:13 monkey-pirate systemd[1]: Starting systemd-modules-load.service - Load Kernel Modules...
+Dec 18 06:01:13 monkey-pirate systemd[1]: Starting systemd-network-generator.service - Generate Network Units from Kernel Command Line...
+Dec 18 06:01:13 monkey-pirate systemd[1]: systemd-pcrphase-initrd.service - TPM PCR Barrier (initrd) skipped, unmet condition check ConditionSecurity=measured-uki
+Dec 18 06:01:13 monkey-pirate systemd[1]: Finished kmod-static-nodes.service - Create List of Static Device Nodes.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Starting systemd-tmpfiles-setup-dev-early.service - Create Static Device Nodes in /dev gracefully...
+Dec 18 06:01:13 monkey-pirate systemd[1]: Finished systemd-modules-load.service - Load Kernel Modules.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Starting systemd-sysctl.service - Apply Kernel Variables...
+Dec 18 06:01:13 monkey-pirate systemd[1]: Finished systemd-network-generator.service - Generate Network Units from Kernel Command Line.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Finished systemd-tmpfiles-setup-dev-early.service - Create Static Device Nodes in /dev gracefully.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Finished dracut-cmdline-ask.service - dracut ask for additional cmdline parameters.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Finished systemd-sysctl.service - Apply Kernel Variables.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Reached target network-pre.target - Preparation for Network.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Listening on systemd-networkd-resolve-hook.socket - Network Management Resolve Hook Socket.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Starting dracut-cmdline.service - dracut cmdline hook...
+Dec 18 06:01:13 monkey-pirate systemd[1]: Starting systemd-tmpfiles-setup-dev.service - Create Static Device Nodes in /dev...
+Dec 18 06:01:13 monkey-pirate systemd-journald[106]: Collecting audit messages is disabled.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Finished systemd-tmpfiles-setup-dev.service - Create Static Device Nodes in /dev.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Reached target local-fs-pre.target - Preparation for Local File Systems.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Reached target local-fs.target - Local File Systems.
+Dec 18 06:01:13 monkey-pirate systemd-journald[106]: Journal started
+Dec 18 06:01:13 monkey-pirate systemd-journald[106]: Runtime Journal (/run/log/journal/e170c185927540b98b4ea1af547eddf3) is 4M, max 32.5M, 28.4M free.
+Dec 18 06:01:13 monkey-pirate systemd-modules-load[107]: Module 'i2c_dev' is built in
+Dec 18 06:01:13 monkey-pirate systemd[1]: Started systemd-journald.service - Journal Service.
+Dec 18 06:01:13 monkey-pirate dracut-cmdline[124]: dracut-110-11ubuntu0.1
+Dec 18 06:01:13 monkey-pirate dracut-cmdline[124]: Using kernel command line parameters:  rd.lvm.lv=ubuntu-vg/ubuntu-lv root=/dev/mapper/ubuntu--vg-ubuntu--lv rootfstype=ext4 rootflags=rw,relatime   BOOT_IMAGE=/vmlinuz-7.0.0-48-generic root=/dev/mapper/ubuntu--vg-ubuntu--lv ro console=tty0 crashkernel=2G-4G:320M,4G-32G:512M,32G-64G:1024M,64G-128G:2048M,128G-:4096M
+Dec 18 06:01:13 monkey-pirate systemd[1]: Starting systemd-tmpfiles-setup.service - Create System Files and Directories...
+Dec 18 06:01:13 monkey-pirate systemd-tmpfiles[176]: /usr/lib/tmpfiles.d/systemd.conf:33: Duplicate line for path "/var/lib/systemd", ignoring.
+Dec 18 06:01:13 monkey-pirate systemd-tmpfiles[176]: /usr/lib/tmpfiles.d/var.conf:14: Duplicate line for path "/var/log", ignoring.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Finished systemd-tmpfiles-setup.service - Create System Files and Directories.
+Dec 18 06:01:13 monkey-pirate dracut-cmdline[124]: Warning: Kernel command line option 'copymods' is deprecated, use 'rd.driver.export' instead.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Finished dracut-cmdline.service - dracut cmdline hook.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Starting dracut-pre-udev.service - dracut pre-udev hook...
+Dec 18 06:01:13 monkey-pirate systemd[1]: Finished dracut-pre-udev.service - dracut pre-udev hook.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Starting systemd-udevd.service - Rule-based Manager for Device Events and Files...
+Dec 18 06:01:13 monkey-pirate systemd-udevd[248]: Using default interface naming scheme 'v259'.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Started systemd-udevd.service - Rule-based Manager for Device Events and Files.
+Dec 18 06:01:13 monkey-pirate systemd[1]: dracut-pre-trigger.service - dracut pre-trigger hook skipped, no trigger condition checks were met.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Starting systemd-networkd.service - Network Management...
+Dec 18 06:01:13 monkey-pirate systemd[1]: Starting systemd-udev-trigger.service - Coldplug All udev Devices...
+Dec 18 06:01:13 monkey-pirate systemd-networkd[253]: Failed to open nftables netlink socket. IPMasquerade= and NFTSet= settings will not be applied. Ignoring: Protocol not supported
+Dec 18 06:01:13 monkey-pirate systemd-networkd[253]: lo: Link UP
+Dec 18 06:01:13 monkey-pirate systemd-networkd[253]: lo: Gained carrier
+Dec 18 06:01:13 monkey-pirate systemd[1]: Started systemd-networkd.service - Network Management.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Reached target network.target - Network.
+Dec 18 06:01:13 monkey-pirate systemd[1]: systemd-networkd-wait-online.service - Wait for Network to be Online skipped, unmet condition check ConditionPathExists=/run/networkd/initrd/neednet
+Dec 18 06:01:13 monkey-pirate kernel: usb 1-1: new high-speed USB device number 2 using xhci_hcd
+Dec 18 06:01:13 monkey-pirate systemd[1]: Finished systemd-udev-trigger.service - Coldplug All udev Devices.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Reached target sysinit.target - System Initialization.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Reached target basic.target - Basic System.
+Dec 18 06:01:13 monkey-pirate systemd[1]: System is tainted: unmerged-bin
+Dec 18 06:01:13 monkey-pirate systemd[1]: Starting dracut-initqueue.service - dracut initqueue hook...
+Dec 18 06:01:13 monkey-pirate systemd[1]: Created slice system-modprobe.slice - Slice /system/modprobe.
+Dec 18 06:01:13 monkey-pirate systemd[1]: modprobe@configfs.service - Load Kernel Module configfs skipped, unmet condition check ConditionKernelModuleLoaded=!configfs
+Dec 18 06:01:13 monkey-pirate systemd-networkd[253]: eth0: Interface name change detected, renamed to enp0s1.
+Dec 18 06:01:13 monkey-pirate kernel: virtio_net virtio0 enp0s1: renamed from eth0
+Dec 18 06:01:13 monkey-pirate systemd[1]: Found device dev-disk-by\x2duuid-CCE7\x2dA01A.device - /dev/disk/by-uuid/CCE7-A01A.
+Dec 18 06:01:13 monkey-pirate systemd[1]: Found device dev-disk-by\x2duuid-941b6440\x2deba4\x2d45b1\x2dbf2f\x2dc17144ad95b0.device - /dev/disk/by-uuid/941b6440-eba4-45b1-bf2f-c17144ad95b0.
+Dec 18 06:01:13 monkey-pirate kernel: usb 1-1: New USB device found, idVendor=0627, idProduct=0001, bcdDevice= 0.00
+Dec 18 06:01:13 monkey-pirate kernel: usb 1-1: New USB device strings: Mfr=1, Product=3, SerialNumber=10
+Dec 18 06:01:13 monkey-pirate kernel: usb 1-1: Product: QEMU USB Tablet
+Dec 18 06:01:13 monkey-pirate kernel: usb 1-1: Manufacturer: QEMU
+Dec 18 06:01:13 monkey-pirate kernel: usb 1-1: SerialNumber: 28754-0000:00:04.0-1
+Dec 18 06:01:13 monkey-pirate kernel: [drm] pci: virtio-gpu-pci detected at 0000:00:02.0
+Dec 18 06:01:13 monkey-pirate kernel: [drm] features: -virgl +edid -resource_blob -host_visible
+Dec 18 06:01:13 monkey-pirate kernel: [drm] features: -context_init
+Dec 18 06:01:13 monkey-pirate kernel: netfs: FS-Cache loaded
+Dec 18 06:01:13 monkey-pirate kernel: 9pnet: Installing 9P2000 support
+Dec 18 06:01:13 monkey-pirate kernel: [drm] number of scanouts: 1
+Dec 18 06:01:13 monkey-pirate kernel: [drm] number of cap sets: 0
+Dec 18 06:01:13 monkey-pirate kernel: virtio-pci 0000:00:02.0: [drm] Registered 1 planes with drm panic
+Dec 18 06:01:13 monkey-pirate kernel: [drm] Initialized virtio_gpu 0.1.0 for 0000:00:02.0 on minor 0
+Dec 18 06:01:13 monkey-pirate systemd-networkd[253]: enp0s1: Configuring with /run/systemd/network/zzzz-dracut-default.network.
+Dec 18 06:01:13 monkey-pirate systemd-networkd[253]: enp0s1: Link UP
+Dec 18 06:01:13 monkey-pirate systemd-networkd[253]: enp0s1: Gained carrier
+Dec 18 06:01:13 monkey-pirate kernel: Console: switching to colour frame buffer device 160x50
+Dec 18 06:01:13 monkey-pirate kernel: virtio-pci 0000:00:02.0: [drm] fb0: virtio_gpudrmfb frame buffer device
+Dec 18 06:01:13 monkey-pirate systemd-networkd[253]: enp0s1: DHCPv4 address 192.168.64.5/24, gateway 192.168.64.1 acquired from 192.168.64.1
+Dec 18 06:01:13 monkey-pirate kernel: usb 1-2: new high-speed USB device number 3 using xhci_hcd
+Dec 18 06:01:14 monkey-pirate kernel: usb 1-2: New USB device found, idVendor=0627, idProduct=0001, bcdDevice= 0.00
+Dec 18 06:01:14 monkey-pirate kernel: usb 1-2: New USB device strings: Mfr=1, Product=2, SerialNumber=9
+Dec 18 06:01:14 monkey-pirate kernel: usb 1-2: Product: QEMU USB Mouse
+Dec 18 06:01:14 monkey-pirate kernel: usb 1-2: Manufacturer: QEMU
+Dec 18 06:01:14 monkey-pirate kernel: usb 1-2: SerialNumber: 89126-0000:00:04.0-2
+Dec 18 06:01:14 monkey-pirate kernel: usb 1-3: new high-speed USB device number 4 using xhci_hcd
+Dec 18 06:01:14 monkey-pirate kernel: usb 1-3: New USB device found, idVendor=0627, idProduct=0001, bcdDevice= 0.00
+Dec 18 06:01:14 monkey-pirate kernel: usb 1-3: New USB device strings: Mfr=1, Product=4, SerialNumber=11
+Dec 18 06:01:14 monkey-pirate kernel: usb 1-3: Product: QEMU USB Keyboard
+Dec 18 06:01:14 monkey-pirate kernel: usb 1-3: Manufacturer: QEMU
+Dec 18 06:01:14 monkey-pirate kernel: usb 1-3: SerialNumber: 68284-0000:00:04.0-3
+Dec 18 06:01:14 monkey-pirate kernel: usb 1-4: new full-speed USB device number 5 using xhci_hcd
+Dec 18 06:01:14 monkey-pirate kernel: usb 1-4: New USB device found, idVendor=0409, idProduct=55aa, bcdDevice= 1.01
+Dec 18 06:01:14 monkey-pirate kernel: usb 1-4: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 18 06:01:14 monkey-pirate kernel: usb 1-4: Product: QEMU USB Hub
+Dec 18 06:01:14 monkey-pirate kernel: usb 1-4: Manufacturer: QEMU
+Dec 18 06:01:14 monkey-pirate kernel: usb 1-4: SerialNumber: 314159-0000:00:04.0-4
+Dec 18 06:01:14 monkey-pirate kernel: hub 1-4:1.0: USB hub found
+Dec 18 06:01:14 monkey-pirate kernel: hub 1-4:1.0: 8 ports detected
+Dec 18 06:01:14 monkey-pirate kernel: hid: raw HID events driver (C) Jiri Kosina
+Dec 18 06:01:14 monkey-pirate kernel: usbcore: registered new interface driver usbhid
+Dec 18 06:01:14 monkey-pirate kernel: usbhid: USB HID core driver
+Dec 18 06:01:14 monkey-pirate systemd[1]: Mounting sys-kernel-config.mount - Kernel Configuration File System...
+Dec 18 06:01:14 monkey-pirate kernel: input: QEMU QEMU USB Tablet as /devices/pci0000:00/0000:00:04.0/usb1/1-1/1-1:1.0/0003:0627:0001.0001/input/input1
+Dec 18 06:01:14 monkey-pirate kernel: hid-generic 0003:0627:0001.0001: input,hidraw0: USB HID v0.01 Mouse [QEMU QEMU USB Tablet] on usb-0000:00:04.0-1/input0
+Dec 18 06:01:14 monkey-pirate kernel: input: QEMU QEMU USB Mouse as /devices/pci0000:00/0000:00:04.0/usb1/1-2/1-2:1.0/0003:0627:0001.0002/input/input2
+Dec 18 06:01:14 monkey-pirate kernel: hid-generic 0003:0627:0001.0002: input,hidraw1: USB HID v0.01 Mouse [QEMU QEMU USB Mouse] on usb-0000:00:04.0-2/input0
+Dec 18 06:01:14 monkey-pirate kernel: input: QEMU QEMU USB Keyboard as /devices/pci0000:00/0000:00:04.0/usb1/1-3/1-3:1.0/0003:0627:0001.0003/input/input3
+Dec 18 06:01:14 monkey-pirate systemd[1]: Mounted sys-kernel-config.mount - Kernel Configuration File System.
+Dec 18 06:01:14 monkey-pirate kernel: hid-generic 0003:0627:0001.0003: input,hidraw2: USB HID v1.11 Keyboard [QEMU QEMU USB Keyboard] on usb-0000:00:04.0-3/input0
+Dec 18 06:01:14 monkey-pirate kernel: usb 1-4.1: new full-speed USB device number 6 using xhci_hcd
+Dec 18 06:01:14 monkey-pirate kernel: usb 1-4.1: not running at top speed; connect to a high speed hub
+Dec 18 06:01:14 monkey-pirate kernel: usb 1-4.1: New USB device found, idVendor=46f4, idProduct=0001, bcdDevice= 0.00
+Dec 18 06:01:14 monkey-pirate kernel: usb 1-4.1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 18 06:01:14 monkey-pirate kernel: usb 1-4.1: Product: QEMU USB HARDDRIVE
+Dec 18 06:01:14 monkey-pirate kernel: usb 1-4.1: Manufacturer: QEMU
+Dec 18 06:01:14 monkey-pirate kernel: usb 1-4.1: SerialNumber: 1-0000:00:04.0-4.1
+Dec 18 06:01:14 monkey-pirate kernel: usb-storage 1-4.1:1.0: USB Mass Storage device detected
+Dec 18 06:01:14 monkey-pirate kernel: scsi host0: usb-storage 1-4.1:1.0
+Dec 18 06:01:14 monkey-pirate kernel: usbcore: registered new interface driver usb-storage
+Dec 18 06:01:14 monkey-pirate kernel: usbcore: registered new interface driver uas
+Dec 18 06:01:15 monkey-pirate dracut-initqueue[350]: Scanning devices vda3 for LVM logical volumes ubuntu-vg/ubuntu-lv
+Dec 18 06:01:15 monkey-pirate dracut-initqueue[350]:   ubuntu-vg/ubuntu-lv linear
+Dec 18 06:01:15 monkey-pirate systemd[1]: Found device dev-mapper-ubuntu\x2d\x2dvg\x2dubuntu\x2d\x2dlv.device - /dev/mapper/ubuntu--vg-ubuntu--lv.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Reached target initrd-root-device.target - Initrd Root Device.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Finished dracut-initqueue.service - dracut initqueue hook.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Reached target remote-fs-pre.target - Preparation for Remote File Systems.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Reached target remote-fs.target - Remote File Systems.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting dracut-pre-mount.service - dracut pre-mount hook...
+Dec 18 06:01:15 monkey-pirate systemd[1]: Finished dracut-pre-mount.service - dracut pre-mount hook.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting systemd-fsck-root.service - File System Check on /dev/mapper/ubuntu--vg-ubuntu--lv...
+Dec 18 06:01:15 monkey-pirate systemd-fsck[402]: /dev/mapper/ubuntu--vg-ubuntu--lv: recovering journal
+Dec 18 06:01:15 monkey-pirate systemd-fsck[402]: /dev/mapper/ubuntu--vg-ubuntu--lv: clean, 128757/883008 files, 1716189/3531776 blocks
+Dec 18 06:01:15 monkey-pirate systemd[1]: Finished systemd-fsck-root.service - File System Check on /dev/mapper/ubuntu--vg-ubuntu--lv.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Mounting sysroot.mount - /sysroot...
+Dec 18 06:01:15 monkey-pirate systemd[1]: Mounted sysroot.mount - /sysroot.
+Dec 18 06:01:15 monkey-pirate kernel: EXT4-fs (dm-0): mounted filesystem 0a6f19ca-c6da-4421-a667-1c1de7c7ebc9 ro with ordered data mode. Quota mode: none.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Reached target initrd-root-fs.target - Initrd Root File System.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting initrd-parse-etc.service - Mountpoints Configured in the Real Root...
+Dec 18 06:01:15 monkey-pirate systemd[1]: initrd-parse-etc.service: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Finished initrd-parse-etc.service - Mountpoints Configured in the Real Root.
+Dec 18 06:01:15 monkey-pirate systemd[1]: initrd-parse-etc.service: Triggering OnSuccess= dependencies.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Reached target initrd-fs.target - Initrd File Systems.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Reached target initrd.target - Initrd Default Target.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting dracut-mount.service - dracut mount hook...
+Dec 18 06:01:15 monkey-pirate systemd[1]: Finished dracut-mount.service - dracut mount hook.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting dracut-pre-pivot.service - dracut pre-pivot and cleanup hook...
+Dec 18 06:01:15 monkey-pirate dracut-pre-pivot[450]: ln: failed to create symbolic link '/sysroot/media/root-ro': Read-only file system
+Dec 18 06:01:15 monkey-pirate dracut-pre-pivot[424]: Warning: /lib/modules/7.0.0-48-generic exists. To export modules set rd.driver.export=force!
+Dec 18 06:01:15 monkey-pirate systemd[1]: Finished dracut-pre-pivot.service - dracut pre-pivot and cleanup hook.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting initrd-cleanup.service - Cleaning Up and Shutting Down Daemons...
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped target network.target - Network.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped target timers.target - Timer Units.
+Dec 18 06:01:15 monkey-pirate systemd[1]: dracut-pre-pivot.service: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped dracut-pre-pivot.service - dracut pre-pivot and cleanup hook.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped target initrd.target - Initrd Default Target.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped target basic.target - Basic System.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped target initrd-root-device.target - Initrd Root Device.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped target initrd-usr-fs.target - Initrd /usr File System.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped target paths.target - Path Units.
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-ask-password-console.path: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped systemd-ask-password-console.path - Dispatch Password Requests to Console Directory Watch.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped target remote-fs.target - Remote File Systems.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped target remote-fs-pre.target - Preparation for Remote File Systems.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped target slices.target - Slice Units.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped target sockets.target - Socket Units.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped target sysinit.target - System Initialization.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped target swap.target - Swaps.
+Dec 18 06:01:15 monkey-pirate systemd[1]: dracut-mount.service: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped dracut-mount.service - dracut mount hook.
+Dec 18 06:01:15 monkey-pirate systemd[1]: dracut-pre-mount.service: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped dracut-pre-mount.service - dracut pre-mount hook.
+Dec 18 06:01:15 monkey-pirate systemd[1]: dracut-initqueue.service: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped dracut-initqueue.service - dracut initqueue hook.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopping systemd-networkd.service - Network Management...
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-tmpfiles-setup.service: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped systemd-tmpfiles-setup.service - Create System Files and Directories.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped target local-fs.target - Local File Systems.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped target local-fs-pre.target - Preparation for Local File Systems.
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-udev-trigger.service: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped systemd-udev-trigger.service - Coldplug All udev Devices.
+Dec 18 06:01:15 monkey-pirate systemd[1]: initrd-cleanup.service: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Finished initrd-cleanup.service - Cleaning Up and Shutting Down Daemons.
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-networkd.service: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped systemd-networkd.service - Network Management.
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-networkd-resolve-hook.socket: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Closed systemd-networkd-resolve-hook.socket - Network Management Resolve Hook Socket.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped target network-pre.target - Preparation for Network.
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-networkd.socket: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Closed systemd-networkd.socket - Network Management Netlink Socket.
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-sysctl.service: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped systemd-sysctl.service - Apply Kernel Variables.
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-modules-load.service: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped systemd-modules-load.service - Load Kernel Modules.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopping systemd-udevd.service - Rule-based Manager for Device Events and Files...
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-udevd.service: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped systemd-udevd.service - Rule-based Manager for Device Events and Files.
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-udevd-control.socket: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Closed systemd-udevd-control.socket - udev Control Socket.
+Dec 18 06:01:15 monkey-pirate systemd[1]: dracut-pre-udev.service: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped dracut-pre-udev.service - dracut pre-udev hook.
+Dec 18 06:01:15 monkey-pirate systemd[1]: dracut-cmdline.service: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped dracut-cmdline.service - dracut cmdline hook.
+Dec 18 06:01:15 monkey-pirate systemd[1]: dracut-cmdline-ask.service: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped dracut-cmdline-ask.service - dracut ask for additional cmdline parameters.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting initrd-udevadm-cleanup-db.service - Cleanup udev Database...
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-network-generator.service: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped systemd-network-generator.service - Generate Network Units from Kernel Command Line.
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-tmpfiles-setup-dev.service: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped systemd-tmpfiles-setup-dev.service - Create Static Device Nodes in /dev.
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-tmpfiles-setup-dev-early.service: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped systemd-tmpfiles-setup-dev-early.service - Create Static Device Nodes in /dev gracefully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: kmod-static-nodes.service: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped kmod-static-nodes.service - Create List of Static Device Nodes.
+Dec 18 06:01:15 monkey-pirate systemd[1]: initrd-udevadm-cleanup-db.service: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Finished initrd-udevadm-cleanup-db.service - Cleanup udev Database.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Reached target initrd-switch-root.target - Switch Root.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting initrd-switch-root.service - Switch Root...
+Dec 18 06:01:15 monkey-pirate systemd[1]: Switching root.
+Dec 18 06:01:15 monkey-pirate systemd-journald[106]: Journal stopped
+Dec 18 06:01:15 monkey-pirate systemd-journald[106]: Received SIGTERM from PID 1 (systemd).
+Dec 18 06:01:15 monkey-pirate kernel: NET: Registered PF_VSOCK protocol family
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd 259.9-0ubuntu0.1 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +IPE +SMACK +SECCOMP +GCRYPT -GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +KMOD +LIBCRYPTSETUP +LIBCRYPTSETUP_PLUGINS +LIBFDISK +PCRE2 +PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD +BPF_FRAMEWORK +BTF -XKBCOMMON -UTMP +SYSVINIT +LIBARCHIVE)
+Dec 18 06:01:15 monkey-pirate systemd[1]: Detected virtualization qemu.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Detected architecture arm64.
+Dec 18 06:01:15 monkey-pirate systemd[1]: bpf-restrict-fs: LSM BPF program attached
+Dec 18 06:01:15 monkey-pirate systemd[1]: /usr/lib/systemd/system/xfs_scrub_all.service:26: Support for option CPUAccounting= has been removed and it is ignored
+Dec 18 06:01:15 monkey-pirate systemd[1]: /usr/lib/systemd/system/system-xfs_scrub.slice:15: Support for option CPUAccounting= has been removed and it is ignored
+Dec 18 06:01:15 monkey-pirate systemd[1]: initrd-switch-root.service: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped initrd-switch-root.service - Switch Root.
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-journald.service: Scheduled restart job, restart counter is at 1.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Created slice system-serial\x2dgetty.slice - Slice /system/serial-getty.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Created slice system-systemd\x2dfsck.slice - Slice /system/systemd-fsck.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Created slice system-xfs_scrub.slice - xfs_scrub background service slice.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Created slice user.slice - User and Session Slice.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Started systemd-ask-password-wall.path - Forward Password Requests to Wall Directory Watch.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Set up automount proc-sys-fs-binfmt_misc.automount - Arbitrary Executable File Formats File System Automount Point.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Expecting device dev-disk-by\x2duuid-941b6440\x2deba4\x2d45b1\x2dbf2f\x2dc17144ad95b0.device - /dev/disk/by-uuid/941b6440-eba4-45b1-bf2f-c17144ad95b0...
+Dec 18 06:01:15 monkey-pirate systemd[1]: Expecting device dev-disk-by\x2duuid-CCE7\x2dA01A.device - /dev/disk/by-uuid/CCE7-A01A...
+Dec 18 06:01:15 monkey-pirate systemd[1]: Expecting device dev-ttyAMA0.device - /dev/ttyAMA0...
+Dec 18 06:01:15 monkey-pirate systemd[1]: Reached target imports.target - Image Downloads.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped target initrd-switch-root.target - Switch Root.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped target initrd-fs.target - Initrd File Systems.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Stopped target initrd-root-fs.target - Initrd Root File System.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Reached target integritysetup.target - Local Integrity Protected Volumes.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Reached target slices.target - Slice Units.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Reached target snapd.mounts-pre.target - Mounting snaps.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Reached target snapd.mounts.target - Mounted snaps.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Reached target time-set.target - System Time Set.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Reached target veritysetup.target - Local Verity Protected Volumes.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Listening on dm-event.socket - Device-mapper event daemon FIFOs.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Listening on lvm2-lvmpolld.socket - LVM2 poll daemon socket.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Listening on syslog.socket - Syslog Socket.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Listening on systemd-ask-password.socket - Query the User Interactively for a Password.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Listening on systemd-creds.socket - Credential Encryption/Decryption.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Listening on systemd-factory-reset.socket - Factory Reset Management.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Listening on systemd-mute-console.socket - Console Output Muting Service Socket.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Listening on systemd-networkd-varlink.socket - Network Management Varlink Socket.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Listening on systemd-networkd.socket - Network Management Netlink Socket.
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-pcrextend.socket - TPM PCR Measurements skipped, unmet condition check ConditionSecurity=measured-uki
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-pcrlock.socket - Make TPM PCR Policy skipped, unmet condition check ConditionSecurity=measured-uki
+Dec 18 06:01:15 monkey-pirate systemd[1]: Listening on systemd-resolved-monitor.socket - Resolve Monitor Varlink Socket.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Listening on systemd-resolved-varlink.socket - Resolve Service Varlink Socket.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Listening on systemd-udevd-control.socket - udev Control Socket.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Listening on systemd-udevd-varlink.socket - udev Varlink Socket.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Mounting dev-hugepages.mount - Huge Pages File System...
+Dec 18 06:01:15 monkey-pirate systemd[1]: Mounting dev-mqueue.mount - POSIX Message Queue File System...
+Dec 18 06:01:15 monkey-pirate systemd[1]: Mounting sys-kernel-debug.mount - Kernel Debug File System...
+Dec 18 06:01:15 monkey-pirate systemd[1]: Mounting sys-kernel-tracing.mount - Kernel Trace File System...
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting systemd-journald.service - Journal Service...
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting keyboard-setup.service - Set the console keyboard layout...
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting kmod-static-nodes.service - Create List of Static Device Nodes...
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting lvm2-monitor.service - Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling...
+Dec 18 06:01:15 monkey-pirate systemd[1]: modprobe@configfs.service - Load Kernel Module configfs skipped, unmet condition check ConditionKernelModuleLoaded=!configfs
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting modprobe@dm_multipath.service - Load Kernel Module dm_multipath...
+Dec 18 06:01:15 monkey-pirate systemd[1]: modprobe@drm.service - Load Kernel Module drm skipped, unmet condition check ConditionKernelModuleLoaded=!drm
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting modprobe@efi_pstore.service - Load Kernel Module efi_pstore...
+Dec 18 06:01:15 monkey-pirate systemd[1]: modprobe@fuse.service - Load Kernel Module fuse skipped, unmet condition check ConditionKernelModuleLoaded=!fuse
+Dec 18 06:01:15 monkey-pirate systemd[1]: Mounting sys-fs-fuse-connections.mount - FUSE Control File System...
+Dec 18 06:01:15 monkey-pirate systemd[1]: netplan-ovs-cleanup.service - OpenVSwitch configuration for cleanup skipped, unmet condition check ConditionFileIsExecutable=/usr/bin/ovs-vsctl
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-hibernate-clear.service - Clear Stale Hibernate Storage Info skipped, unmet condition check ConditionPathExists=/sys/firmware/efi/efivars/HibernateLocation-8cf2644b-4b0b-428f-9387-6d876050dc67
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting systemd-modules-load.service - Load Kernel Modules...
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-pcrmachine.service - TPM PCR Machine ID Measurement skipped, unmet condition check ConditionSecurity=measured-uki
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting systemd-remount-fs.service - Remount Root and Kernel File Systems...
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-tpm2-setup-early.service - Early TPM SRK Setup skipped, unmet condition check ConditionSecurity=measured-uki
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-pcrnvdone.service - TPM PCR NvPCR Initialization Separator skipped, unmet condition check ConditionPathExists=/etc/initrd-release
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-pcrproduct.service - TPM NvPCR Product ID Measurement skipped, unmet condition check ConditionSecurity=measured-uki
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting systemd-udev-load-credentials.service - Load udev Rules from Credentials...
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting systemd-udev-trigger.service - Coldplug All udev Devices...
+Dec 18 06:01:15 monkey-pirate systemd[1]: Mounted dev-hugepages.mount - Huge Pages File System.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Mounted dev-mqueue.mount - POSIX Message Queue File System.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Mounted sys-kernel-debug.mount - Kernel Debug File System.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Mounted sys-kernel-tracing.mount - Kernel Trace File System.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Finished keyboard-setup.service - Set the console keyboard layout.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Finished kmod-static-nodes.service - Create List of Static Device Nodes.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Mounted sys-fs-fuse-connections.mount - FUSE Control File System.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Finished systemd-modules-load.service - Load Kernel Modules.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting systemd-sysctl.service - Apply Kernel Variables...
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting systemd-tmpfiles-setup-dev-early.service - Create Static Device Nodes in /dev gracefully...
+Dec 18 06:01:15 monkey-pirate systemd[1]: modprobe@dm_multipath.service: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate kernel: pstore: Using crash dump compression: deflate
+Dec 18 06:01:15 monkey-pirate systemd[1]: Finished modprobe@dm_multipath.service - Load Kernel Module dm_multipath.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Finished systemd-udev-load-credentials.service - Load udev Rules from Credentials.
+Dec 18 06:01:15 monkey-pirate kernel: EXT4-fs (dm-0): re-mounted 0a6f19ca-c6da-4421-a667-1c1de7c7ebc9 r/w.
+Dec 18 06:01:15 monkey-pirate systemd-journald[514]: Collecting audit messages is disabled.
+Dec 18 06:01:15 monkey-pirate systemd-journald[514]: Journal started
+Dec 18 06:01:15 monkey-pirate systemd-journald[514]: Runtime Journal (/run/log/journal/e170c185927540b98b4ea1af547eddf3) is 4M, max 32.5M, 28.4M free.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Queued start job for default target graphical.target.
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-journald.service: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate systemd-modules-load[524]: Module 'i2c_dev' is built in
+Dec 18 06:01:15 monkey-pirate lvm[517]:   1 logical volume(s) in volume group "ubuntu-vg" monitored
+Dec 18 06:01:15 monkey-pirate systemd[1]: Started systemd-journald.service - Journal Service.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Finished systemd-remount-fs.service - Remount Root and Kernel File Systems.
+Dec 18 06:01:15 monkey-pirate systemd[1]: modprobe@efi_pstore.service: Deactivated successfully.
+Dec 18 06:01:15 monkey-pirate kernel: pstore: Registered efi_pstore as persistent store backend
+Dec 18 06:01:15 monkey-pirate systemd[1]: Finished modprobe@efi_pstore.service - Load Kernel Module efi_pstore.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Finished lvm2-monitor.service - Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Finished systemd-sysctl.service - Apply Kernel Variables.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Activating swap swap.img.swap - /swap.img...
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting multipathd.service - Device-Mapper Multipath Device Controller...
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-hwdb-update.service - Rebuild Hardware Database skipped, unmet condition check ConditionNeedsUpdate=/etc
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting systemd-journal-flush.service - Flush Journal to Persistent Storage...
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-pstore.service - Platform Persistent Storage Archival skipped, unmet condition check ConditionDirectoryNotEmpty=/sys/fs/pstore
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting systemd-random-seed.service - Load/Save OS Random Seed...
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-tpm2-setup.service - TPM SRK Setup skipped, unmet condition check ConditionSecurity=measured-uki
+Dec 18 06:01:15 monkey-pirate systemd[1]: Finished systemd-tmpfiles-setup-dev-early.service - Create Static Device Nodes in /dev gracefully.
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-sysusers.service - Create System Users skipped, no trigger condition checks were met.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting systemd-resolved.service - Network Name Resolution...
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting systemd-tmpfiles-setup-dev.service - Create Static Device Nodes in /dev...
+Dec 18 06:01:15 monkey-pirate systemd[1]: Activated swap swap.img.swap - /swap.img.
+Dec 18 06:01:15 monkey-pirate kernel: Adding 2097148k swap on /swap.img.  Priority:-1 extents:7 across:2351100k 
+Dec 18 06:01:15 monkey-pirate systemd[1]: Reached target swap.target - Swaps.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Finished systemd-random-seed.service - Load/Save OS Random Seed.
+Dec 18 06:01:15 monkey-pirate multipathd[551]: multipathd v0.14.3: start up
+Dec 18 06:01:15 monkey-pirate multipathd[551]: reconfigure: setting up paths and maps
+Dec 18 06:01:15 monkey-pirate systemd-journald[514]: Time spent on flushing to /var/log/journal/e170c185927540b98b4ea1af547eddf3 is 7.728ms for 803 entries.
+Dec 18 06:01:15 monkey-pirate systemd-journald[514]: System Journal (/var/log/journal/e170c185927540b98b4ea1af547eddf3) is 44.4M, max 1.3G, 1.2G free.
+Dec 18 06:01:15 monkey-pirate systemd-journald[514]: Received client request to flush runtime journal.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Started multipathd.service - Device-Mapper Multipath Device Controller.
+Dec 18 06:01:15 monkey-pirate systemd-journald[514]: File /var/log/journal/e170c185927540b98b4ea1af547eddf3/system.journal corrupted or uncleanly shut down, renaming and replacing.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Finished systemd-tmpfiles-setup-dev.service - Create Static Device Nodes in /dev.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Reached target local-fs-pre.target - Preparation for Local File Systems.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting systemd-udevd.service - Rule-based Manager for Device Events and Files...
+Dec 18 06:01:15 monkey-pirate systemd[1]: Finished systemd-journal-flush.service - Flush Journal to Persistent Storage.
+Dec 18 06:01:15 monkey-pirate systemd-resolved[555]: Positive Trust Anchors:
+Dec 18 06:01:15 monkey-pirate systemd-resolved[555]: . IN DS 20326 8 2 e06d44b80b8f1d39a95c0b0d7c65d08458e880409bbc683457104237c7f8ec8d
+Dec 18 06:01:15 monkey-pirate systemd-resolved[555]: . IN DS 38696 8 2 683d2d0acb8c9b712a1948b27f741219298d0a450d612c483af444a4c0fb2b16
+Dec 18 06:01:15 monkey-pirate systemd-resolved[555]: Negative trust anchors: home.arpa 10.in-addr.arpa 16.172.in-addr.arpa 17.172.in-addr.arpa 18.172.in-addr.arpa 19.172.in-addr.arpa 20.172.in-addr.arpa 21.172.in-addr.arpa 22.172.in-addr.arpa 23.172.in-addr.arpa 24.172.in-addr.arpa 25.172.in-addr.arpa 26.172.in-addr.arpa 27.172.in-addr.arpa 28.172.in-addr.arpa 29.172.in-addr.arpa 30.172.in-addr.arpa 31.172.in-addr.arpa 170.0.0.192.in-addr.arpa 171.0.0.192.in-addr.arpa 168.192.in-addr.arpa d.f.ip6.arpa ipv4only.arpa resolver.arpa corp home internal intranet lan local private test
+Dec 18 06:01:15 monkey-pirate systemd-udevd[568]: Using default interface naming scheme 'v259'.
+Dec 18 06:01:15 monkey-pirate systemd-resolved[555]: Using system hostname 'monkey-pirate'.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Started systemd-resolved.service - Network Name Resolution.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Reached target nss-lookup.target - Host and Network Name Lookups.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Started systemd-udevd.service - Rule-based Manager for Device Events and Files.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Finished systemd-udev-trigger.service - Coldplug All udev Devices.
+Dec 18 06:01:15 monkey-pirate systemd[1]: plymouth-start.service - Show Plymouth Boot Screen skipped, unmet condition check ConditionKernelCommandLine=splash
+Dec 18 06:01:15 monkey-pirate systemd[1]: Started systemd-ask-password-console.path - Dispatch Password Requests to Console Directory Watch.
+Dec 18 06:01:15 monkey-pirate systemd[1]: systemd-ask-password-plymouth.path - Forward Password Requests to Plymouth Directory Watch skipped, unmet condition check ConditionPathExists=/run/plymouth/pid
+Dec 18 06:01:15 monkey-pirate systemd[1]: Reached target cryptsetup.target - Local Encrypted Volumes.
+Dec 18 06:01:15 monkey-pirate systemd[1]: modprobe@configfs.service - Load Kernel Module configfs skipped, unmet condition check ConditionKernelModuleLoaded=!configfs
+Dec 18 06:01:15 monkey-pirate systemd[1]: modprobe@fuse.service - Load Kernel Module fuse skipped, unmet condition check ConditionKernelModuleLoaded=!fuse
+Dec 18 06:01:15 monkey-pirate systemd[1]: Condition check resulted in dev-ttyAMA0.device - /dev/ttyAMA0 being skipped.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Found device dev-disk-by\x2duuid-CCE7\x2dA01A.device - /dev/disk/by-uuid/CCE7-A01A.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting systemd-fsck@dev-disk-by\x2duuid-CCE7\x2dA01A.service - File System Check on /dev/disk/by-uuid/CCE7-A01A...
+Dec 18 06:01:15 monkey-pirate systemd[1]: Found device dev-disk-by\x2duuid-941b6440\x2deba4\x2d45b1\x2dbf2f\x2dc17144ad95b0.device - /dev/disk/by-uuid/941b6440-eba4-45b1-bf2f-c17144ad95b0.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Starting systemd-fsck@dev-disk-by\x2duuid-941b6440\x2deba4\x2d45b1\x2dbf2f\x2dc17144ad95b0.service - File System Check on /dev/disk/by-uuid/941b6440-eba4-45b1-bf2f-c17144ad95b0...
+Dec 18 06:01:15 monkey-pirate lvm[615]: PV /dev/vda3 online, VG ubuntu-vg is complete.
+Dec 18 06:01:15 monkey-pirate systemd-fsck[618]: fsck.fat 4.2 (2021-01-31)
+Dec 18 06:01:15 monkey-pirate systemd-fsck[618]: There are differences between boot sector and its backup.
+Dec 18 06:01:15 monkey-pirate systemd-fsck[618]: This is mostly harmless. Differences: (offset:original/backup)
+Dec 18 06:01:15 monkey-pirate systemd-fsck[618]:   65:01/00
+Dec 18 06:01:15 monkey-pirate systemd-fsck[618]:   Not automatically fixing this.
+Dec 18 06:01:15 monkey-pirate systemd-fsck[618]: Dirty bit is set. Fs was not properly unmounted and some data may be corrupt.
+Dec 18 06:01:15 monkey-pirate systemd-fsck[618]:  Automatically removing dirty bit.
+Dec 18 06:01:15 monkey-pirate systemd-fsck[618]: *** Filesystem was changed ***
+Dec 18 06:01:15 monkey-pirate systemd-fsck[618]: Writing changes.
+Dec 18 06:01:15 monkey-pirate systemd-fsck[618]: /dev/vda1: 11 files, 1670/274657 clusters
+Dec 18 06:01:15 monkey-pirate systemd[1]: Finished systemd-fsck@dev-disk-by\x2duuid-CCE7\x2dA01A.service - File System Check on /dev/disk/by-uuid/CCE7-A01A.
+Dec 18 06:01:15 monkey-pirate systemd[1]: Started lvm-activate-ubuntu-vg.service - [systemd-run] /usr/sbin/lvm vgchange -aay --autoactivation event ubuntu-vg.
+Dec 18 06:01:15 monkey-pirate systemd-fsck[621]: /dev/vda2: recovering journal
+Dec 18 06:01:15 monkey-pirate lvm[623]:   1 logical volume(s) in volume group "ubuntu-vg" now active
+Dec 18 06:01:15 monkey-pirate systemd-fsck[621]: /dev/vda2: clean, 284/131072 files, 56664/524288 blocks
+Dec 18 06:01:15 monkey-pirate kernel: scsi 0:0:0:0: CD-ROM            QEMU     QEMU CD-ROM      2.5+ PQ: 0 ANSI: 5
+Dec 18 06:01:15 monkey-pirate kernel: sr 0:0:0:0: [sr0] scsi3-mmc drive: 16x/50x cd/rw xa/form2 cdda tray
+Dec 18 06:01:15 monkey-pirate kernel: cdrom: Uniform CD-ROM driver Revision: 3.20
+Dec 18 06:01:15 monkey-pirate systemd[1]: Finished systemd-fsck@dev-disk-by\x2duuid-941b6440\x2deba4\x2d45b1\x2dbf2f\x2dc17144ad95b0.service - File System Check on /dev/disk/by-uuid/941b6440-eba4-45b1-bf2f-c17144ad95b0.
+Dec 18 06:01:16 monkey-pirate systemd[1]: lvm-activate-ubuntu-vg.service: Deactivated successfully.
+Dec 18 06:01:16 monkey-pirate kernel: sr 0:0:0:0: Attached scsi CD-ROM sr0
+Dec 18 06:01:16 monkey-pirate kernel: sr 0:0:0:0: Attached scsi generic sg0 type 5
+Dec 18 06:01:16 monkey-pirate systemd[1]: Condition check resulted in sys-devices-virtual-misc-rfkill.device - /sys/devices/virtual/misc/rfkill being skipped.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Listening on systemd-rfkill.socket - Load/Save RF Kill Switch Status /dev/rfkill Watch.
+Dec 18 06:01:16 monkey-pirate 55-scsi-sg3_id.rules[675]: WARNING: SCSI device sr0 has no device ID, consider changing .SCSI_ID_SERIAL_SRC in 00-scsi-sg3_config.rules
+Dec 18 06:01:16 monkey-pirate kernel: snd_hda_intel 0000:00:03.0: enabling device (0000 -> 0002)
+Dec 18 06:01:16 monkey-pirate kernel: snd_hda_intel 0000:00:03.0: Force to snoop mode by module option
+Dec 18 06:01:16 monkey-pirate 55-scsi-sg3_id.rules[685]: WARNING: SCSI device sr0 has no device ID, consider changing .SCSI_ID_SERIAL_SRC in 00-scsi-sg3_config.rules
+Dec 18 06:01:16 monkey-pirate kernel: snd_hda_codec_generic hdaudioC0D0: autoconfig for Generic: line_outs=1 (0x3/0x0/0x0/0x0/0x0) type:line
+Dec 18 06:01:16 monkey-pirate kernel: snd_hda_codec_generic hdaudioC0D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+Dec 18 06:01:16 monkey-pirate kernel: snd_hda_codec_generic hdaudioC0D0:    hp_outs=0 (0x0/0x0/0x0/0x0/0x0)
+Dec 18 06:01:16 monkey-pirate kernel: snd_hda_codec_generic hdaudioC0D0:    mono: mono_out=0x0
+Dec 18 06:01:16 monkey-pirate kernel: snd_hda_codec_generic hdaudioC0D0:    inputs:
+Dec 18 06:01:16 monkey-pirate kernel: snd_hda_codec_generic hdaudioC0D0:      Line=0x5
+Dec 18 06:01:16 monkey-pirate systemd[1]: Reached target sound.target - Sound Card.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Mounting boot.mount - /boot...
+Dec 18 06:01:16 monkey-pirate systemd[1]: tmp.mount: Directory /tmp to mount over is not empty, mounting anyway.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Mounting tmp.mount - Temporary Directory /tmp...
+Dec 18 06:01:16 monkey-pirate systemd[1]: Mounted tmp.mount - Temporary Directory /tmp.
+Dec 18 06:01:16 monkey-pirate kernel: EXT4-fs (vda2): mounted filesystem 941b6440-eba4-45b1-bf2f-c17144ad95b0 r/w with ordered data mode. Quota mode: none.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Mounted boot.mount - /boot.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Mounting boot-efi.mount - /boot/efi...
+Dec 18 06:01:16 monkey-pirate systemd[1]: Mounted boot-efi.mount - /boot/efi.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Reached target local-fs.target - Local File Systems.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Listening on systemd-sysext.socket - System Extension Image Management.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Starting apparmor.service - Load AppArmor profiles...
+Dec 18 06:01:16 monkey-pirate systemd[1]: Starting console-setup.service - Set console font and keymap...
+Dec 18 06:01:16 monkey-pirate systemd[1]: Starting finalrd.service - Create final runtime dir for shutdown pivot root...
+Dec 18 06:01:16 monkey-pirate systemd[1]: Starting kdump-tools.service - Kernel crash dump capture service...
+Dec 18 06:01:16 monkey-pirate systemd[1]: Starting netplan-configure.service - Netplan Backend Configuration...
+Dec 18 06:01:16 monkey-pirate systemd[1]: Starting plymouth-read-write.service - Tell Plymouth To Write Out Runtime Data...
+Dec 18 06:01:16 monkey-pirate systemd[1]: Starting systemd-binfmt.service - Set Up Additional Binary Formats...
+Dec 18 06:01:16 monkey-pirate systemd[1]: Starting systemd-tmpfiles-setup.service - Create System Files and Directories...
+Dec 18 06:01:16 monkey-pirate systemd[1]: Starting ufw.service - Uncomplicated firewall...
+Dec 18 06:01:16 monkey-pirate systemd[1]: Finished finalrd.service - Create final runtime dir for shutdown pivot root.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Finished console-setup.service - Set console font and keymap.
+Dec 18 06:01:16 monkey-pirate apparmor.systemd[707]: Restarting AppArmor
+Dec 18 06:01:16 monkey-pirate systemd[1]: Finished plymouth-read-write.service - Tell Plymouth To Write Out Runtime Data.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Finished ufw.service - Uncomplicated firewall.
+Dec 18 06:01:16 monkey-pirate apparmor.systemd[707]: Reloading AppArmor profiles
+Dec 18 06:01:16 monkey-pirate systemd[1]: proc-sys-fs-binfmt_misc.automount: Got automount request for /proc/sys/fs/binfmt_misc, triggered by 717 (systemd-binfmt)
+Dec 18 06:01:16 monkey-pirate systemd[1]: Mounting proc-sys-fs-binfmt_misc.mount - Arbitrary Executable File Formats File System...
+Dec 18 06:01:16 monkey-pirate systemd[1]: Mounted proc-sys-fs-binfmt_misc.mount - Arbitrary Executable File Formats File System.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Finished systemd-binfmt.service - Set Up Additional Binary Formats.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Finished systemd-tmpfiles-setup.service - Create System Files and Directories.
+Dec 18 06:01:16 monkey-pirate systemd[1]: ldconfig.service - Rebuild Dynamic Linker Cache skipped, no trigger condition checks were met.
+Dec 18 06:01:16 monkey-pirate systemd[1]: systemd-firstboot.service - Initial Setup skipped, unmet condition check ConditionFirstBoot=yes
+Dec 18 06:01:16 monkey-pirate systemd[1]: first-boot-complete.target - First Boot Complete skipped, unmet condition check ConditionFirstBoot=yes
+Dec 18 06:01:16 monkey-pirate systemd[1]: systemd-journal-catalog-update.service - Rebuild Journal Catalog skipped, unmet condition check ConditionNeedsUpdate=/var
+Dec 18 06:01:16 monkey-pirate systemd[1]: systemd-machine-id-commit.service - Save Transient machine-id to Disk skipped, unmet condition check ConditionPathIsMountPoint=/etc/machine-id
+Dec 18 06:01:16 monkey-pirate systemd[1]: systemd-update-done.service - Update is Completed skipped, no trigger condition checks were met.
+Dec 18 06:01:16 monkey-pirate systemd[1]: vgauth.service - Authentication service for virtual machines hosted on VMware skipped, unmet condition check ConditionVirtualization=vmware
+Dec 18 06:01:16 monkey-pirate systemd[1]: open-vm-tools.service - Service for virtual machines hosted on VMware skipped, unmet condition check ConditionVirtualization=vmware
+Dec 18 06:01:16 monkey-pirate kernel: audit: type=1400 audit(1797573676.785:2): apparmor="STATUS" operation="profile_load" profile="unconfined" name="1password" pid=744 comm="apparmor_parser"
+Dec 18 06:01:16 monkey-pirate kernel: audit: type=1400 audit(1797573676.786:3): apparmor="STATUS" operation="profile_load" profile="unconfined" name="Discord" pid=745 comm="apparmor_parser"
+Dec 18 06:01:16 monkey-pirate kernel: audit: type=1400 audit(1797573676.787:4): apparmor="STATUS" operation="profile_load" profile="unconfined" name=4D6F6E676F444220436F6D70617373 pid=748 comm="apparmor_parser"
+Dec 18 06:01:16 monkey-pirate kernel: audit: type=1400 audit(1797573676.789:5): apparmor="STATUS" operation="profile_load" profile="unconfined" name="QtWebEngineProcess" pid=749 comm="apparmor_parser"
+Dec 18 06:01:16 monkey-pirate systemd[1]: Finished kdump-tools.service - Kernel crash dump capture service.
+Dec 18 06:01:16 monkey-pirate kernel: audit: type=1400 audit(1797573676.795:6): apparmor="STATUS" operation="profile_load" profile="unconfined" name="alsamixer" pid=751 comm="apparmor_parser"
+Dec 18 06:01:16 monkey-pirate kernel: audit: type=1400 audit(1797573676.796:7): apparmor="STATUS" operation="profile_load" profile="unconfined" name="babeld" pid=758 comm="apparmor_parser"
+Dec 18 06:01:16 monkey-pirate kernel: audit: type=1400 audit(1797573676.796:8): apparmor="STATUS" operation="profile_load" profile="unconfined" name="Xorg" pid=750 comm="apparmor_parser"
+Dec 18 06:01:16 monkey-pirate kernel: audit: type=1400 audit(1797573676.796:9): apparmor="STATUS" operation="profile_load" profile="unconfined" name="Xorg_wrap" pid=750 comm="apparmor_parser"
+Dec 18 06:01:16 monkey-pirate kernel: audit: type=1400 audit(1797573676.797:10): apparmor="STATUS" operation="profile_load" profile="unconfined" name="balena-etcher" pid=759 comm="apparmor_parser"
+Dec 18 06:01:16 monkey-pirate systemd[1]: Finished netplan-configure.service - Netplan Backend Configuration.
+Dec 18 06:01:16 monkey-pirate (udev-worker)[755]: enp0s1: Could not set WakeOnLan to off, ignoring: Operation not supported
+Dec 18 06:01:16 monkey-pirate systemd[1]: Reached target network-pre.target - Preparation for Network.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Listening on systemd-networkd-resolve-hook.socket - Network Management Resolve Hook Socket.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Starting systemd-networkd.service - Network Management...
+Dec 18 06:01:16 monkey-pirate kernel: cfg80211: Loading compiled-in X.509 certificates for regulatory database
+Dec 18 06:01:16 monkey-pirate kernel: Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+Dec 18 06:01:16 monkey-pirate kernel: Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+Dec 18 06:01:16 monkey-pirate systemd-networkd[772]: lo: Link UP
+Dec 18 06:01:16 monkey-pirate systemd-networkd[772]: lo: Gained carrier
+Dec 18 06:01:16 monkey-pirate systemd-networkd[772]: enp0s1: Link UP
+Dec 18 06:01:16 monkey-pirate systemd-networkd[772]: enp0s1: Gained carrier
+Dec 18 06:01:16 monkey-pirate systemd-networkd[772]: enp0s1: Gained IPv6LL
+Dec 18 06:01:16 monkey-pirate systemd[1]: Started systemd-networkd.service - Network Management.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Reached target network.target - Network.
+Dec 18 06:01:16 monkey-pirate systemd-networkd[772]: enp0s1: Configuring with /run/systemd/network/10-netplan-enp0s1.network.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Starting systemd-networkd-persistent-storage.service - Enable Persistent Storage in systemd-networkd...
+Dec 18 06:01:16 monkey-pirate systemd[1]: Starting systemd-networkd-wait-online.service - Wait for Network to be Online...
+Dec 18 06:01:16 monkey-pirate systemd-networkd[772]: enp0s1: DHCPv4 address 192.168.64.4/24, gateway 192.168.64.1 acquired from 192.168.64.1
+Dec 18 06:01:16 monkey-pirate systemd[1]: Finished systemd-networkd-persistent-storage.service - Enable Persistent Storage in systemd-networkd.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Finished systemd-networkd-wait-online.service - Wait for Network to be Online.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Reached target network-online.target - Network is Online.
+Dec 18 06:01:16 monkey-pirate systemd[1]: open-iscsi.service - Login to default iSCSI targets skipped, no trigger condition checks were met.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Reached target remote-fs-pre.target - Preparation for Remote File Systems.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Reached target remote-fs.target - Remote File Systems.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Starting blk-availability.service - Availability of block devices...
+Dec 18 06:01:16 monkey-pirate systemd[1]: Finished blk-availability.service - Availability of block devices.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Finished apparmor.service - Load AppArmor profiles.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Starting snapd.apparmor.service - Load AppArmor profiles managed internally by snapd...
+Dec 18 06:01:16 monkey-pirate snapd-apparmor[928]: main.go:142: No profiles to load
+Dec 18 06:01:16 monkey-pirate systemd[1]: Finished snapd.apparmor.service - Load AppArmor profiles managed internally by snapd.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Reached target sysinit.target - System Initialization.
+Dec 18 06:01:16 monkey-pirate systemd[1]: apport-autoreport.path - Process error reports when automatic reporting is enabled (file watch) skipped, unmet condition check ConditionPathExists=/var/lib/apport/autoreport
+Dec 18 06:01:16 monkey-pirate systemd[1]: apport-autoreport.timer - Process error reports when automatic reporting is enabled (timer based) skipped, unmet condition check ConditionPathExists=/var/lib/apport/autoreport
+Dec 18 06:01:16 monkey-pirate systemd[1]: Started apt-daily.timer - Daily apt download activities.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Started apt-daily-upgrade.timer - Daily apt upgrade and clean activities.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Started dpkg-db-backup.timer - Daily dpkg database backup timer.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Started e2scrub_all.timer - Periodic ext4 Online Metadata Check for All Filesystems.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Started fstrim.timer - Discard unused filesystem blocks once a week.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Started fwupd-refresh.timer - Refresh fwupd metadata regularly.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Started logrotate.timer - Daily rotation of log files.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Started man-db.timer - Daily man-db regeneration.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Started motd-news.timer - Message of the Day.
+Dec 18 06:01:16 monkey-pirate systemd[1]: snapd.snap-repair.timer - Timer to automatically fetch and run repair assertions skipped, no trigger condition checks were met.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Started sysstat-collect.timer - Run system activity accounting tool every 10 minutes.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Started sysstat-rotate.timer - Rotate daily system activity data file at midnight.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Started sysstat-summary.timer - Generate summary of yesterday's process accounting.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Started systemd-tmpfiles-clean.timer - Daily Cleanup of Temporary Directories.
+Dec 18 06:01:16 monkey-pirate systemd[1]: ua-timer.timer - Ubuntu Pro Timer for running repeated jobs skipped, unmet condition check ConditionPathExists=/var/lib/ubuntu-advantage/private/machine-token.json
+Dec 18 06:01:16 monkey-pirate systemd[1]: Started update-notifier-download.timer - Download data for packages that failed at package install time.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Started update-notifier-motd.timer - Check to see whether there is a new version of Ubuntu available.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Started xfs_scrub_all.timer - Periodic XFS Online Metadata Check for All Filesystems.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Reached target boot-complete.target - Boot Completion Check.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Reached target paths.target - Path Units.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Reached target timers.target - Timer Units.
+Dec 18 06:01:16 monkey-pirate systemd[1]: apport-forward.socket - Unix socket for apport crash forwarding skipped, unmet condition check ConditionVirtualization=container
+Dec 18 06:01:16 monkey-pirate systemd[1]: Listening on dbus.socket - D-Bus System Message Bus Socket.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Listening on iscsid.socket - Open-iSCSI iscsid Socket.
+Dec 18 06:01:16 monkey-pirate systemd[1]: Starting lxd-installer.socket - Helper to install lxd snap on demand...
+Dec 18 06:01:16 monkey-pirate systemd[1]: Listening on polkit-agent-helper.socket - Authorization Manager Agent Helper.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Starting snapd.socket - Socket activation for snappy daemon...
+Dec 18 06:01:17 monkey-pirate systemd[1]: Listening on ssh.socket - OpenBSD Secure Shell server socket.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Listening on sshd-unix-local.socket - OpenSSH Server Socket (systemd-ssh-generator, AF_UNIX Local).
+Dec 18 06:01:17 monkey-pirate systemd[1]: Listening on systemd-hostnamed.socket - Hostname Service Socket.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Listening on systemd-logind-varlink.socket - User Login Management Varlink Socket.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Listening on uuidd.socket - UUID daemon activation socket.
+Dec 18 06:01:17 monkey-pirate systemd[1]: systemd-pcrphase-sysinit.service - TPM PCR Barrier (Initialization) skipped, unmet condition check ConditionSecurity=measured-uki
+Dec 18 06:01:17 monkey-pirate systemd[1]: Listening on lxd-installer.socket - Helper to install lxd snap on demand.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Listening on snapd.socket - Socket activation for snappy daemon.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Reached target sockets.target - Socket Units.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Reached target basic.target - Basic System.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Starting apport.service - automatic crash report generation...
+Dec 18 06:01:17 monkey-pirate systemd[1]: Starting chrony.service - chrony, an NTP client/server...
+Dec 18 06:01:17 monkey-pirate systemd[1]: Started cron.service - Regular background program processing daemon.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Starting dbus.service - D-Bus System Message Bus...
+Dec 18 06:01:17 monkey-pirate (cron)[943]: cron.service: Referenced but unset environment variable evaluates to an empty string: EXTRA_OPTS
+Dec 18 06:01:17 monkey-pirate systemd[1]: Started dmesg.service - Save initial kernel messages after boot.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Starting dracut-shutdown.service - Restore /run/initramfs on shutdown...
+Dec 18 06:01:17 monkey-pirate systemd[1]: Starting e2scrub_reap.service - Remove Stale Online ext4 Metadata Check Snapshots...
+Dec 18 06:01:17 monkey-pirate cron[943]: (CRON) INFO (pidfile fd = 3)
+Dec 18 06:01:17 monkey-pirate systemd[1]: getty-static.service - getty on tty2-tty6 if dbus and logind are not available skipped, unmet condition check ConditionPathExists=!/usr/bin/dbus-daemon
+Dec 18 06:01:17 monkey-pirate systemd[1]: Starting grub2-common.service - Record successful boot for GRUB...
+Dec 18 06:01:17 monkey-pirate cron[943]: (CRON) INFO (Running @reboot jobs)
+Dec 18 06:01:17 monkey-pirate systemd[1]: Starting multipathd-queueing.service - Enable queuing for multipath maps...
+Dec 18 06:01:17 monkey-pirate systemd[1]: Starting networkd-dispatcher.service - Dispatcher daemon for systemd-networkd...
+Dec 18 06:01:17 monkey-pirate systemd[1]: Starting polkit.service - Authorization Manager...
+Dec 18 06:01:17 monkey-pirate systemd[1]: Starting rsyslog.service - System Logging Service...
+Dec 18 06:01:17 monkey-pirate systemd[1]: secureboot-db.service - Secure Boot updates for DB and DBX skipped, unmet condition check ConditionPathExists=/sys/firmware/efi/efivars/db-d719b2cb-3d3a-4596-a3bc-dad00e67656f
+Dec 18 06:01:17 monkey-pirate systemd[1]: snapd.core-fixup.service - Automatically repair incorrect owner/permissions on core devices skipped, no trigger condition checks were met.
+Dec 18 06:01:17 monkey-pirate systemd[1]: snapd.recovery-chooser-trigger.service - Wait for the Ubuntu Core chooser trigger skipped, unmet condition check ConditionKernelCommandLine=snapd_recovery_mode
+Dec 18 06:01:17 monkey-pirate systemd[1]: Reached target getty-pre.target - Preparation for Logins.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Starting snapd.seeded.service - Wait until snapd is fully seeded...
+Dec 18 06:01:17 monkey-pirate systemd[1]: Starting snapd.service - Snap Daemon...
+Dec 18 06:01:17 monkey-pirate systemd[1]: sshd-keygen.service - Generate sshd host keys on first boot skipped, unmet condition check ConditionFirstBoot=yes
+Dec 18 06:01:17 monkey-pirate systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Dec 18 06:01:17 monkey-pirate systemd[1]: Starting sysstat.service - Resets System Activity Logs...
+Dec 18 06:01:17 monkey-pirate systemd[1]: Starting systemd-logind.service - User Login Management...
+Dec 18 06:01:17 monkey-pirate systemd[1]: systemd-pcrphase.service - TPM PCR Barrier (User) skipped, unmet condition check ConditionSecurity=measured-uki
+Dec 18 06:01:17 monkey-pirate systemd[1]: Starting systemd-user-sessions.service - Permit User Sessions...
+Dec 18 06:01:17 monkey-pirate systemd[1]: ua-reboot-cmds.service - Ubuntu Pro reboot cmds skipped, unmet condition check ConditionPathExists=/var/lib/ubuntu-advantage/private/machine-token.json
+Dec 18 06:01:17 monkey-pirate systemd[1]: ubuntu-advantage.service - Ubuntu Pro Background Auto Attach skipped, no trigger condition checks were met.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Starting udisks2.service - Disk Manager...
+Dec 18 06:01:17 monkey-pirate systemd[1]: Finished dracut-shutdown.service - Restore /run/initramfs on shutdown.
+Dec 18 06:01:17 monkey-pirate systemd[1]: e2scrub_reap.service: Deactivated successfully.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Finished e2scrub_reap.service - Remove Stale Online ext4 Metadata Check Snapshots.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Finished multipathd-queueing.service - Enable queuing for multipath maps.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Finished systemd-user-sessions.service - Permit User Sessions.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Starting plymouth-quit-wait.service - Hold until boot process finishes up...
+Dec 18 06:01:17 monkey-pirate systemd[1]: Starting plymouth-quit.service - Terminate Plymouth Boot Screen...
+Dec 18 06:01:17 monkey-pirate systemd[1]: Finished sysstat.service - Resets System Activity Logs.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Finished plymouth-quit-wait.service - Hold until boot process finishes up.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Started serial-getty@ttyAMA0.service - Serial Getty on ttyAMA0.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Starting setvtrgb.service - Set console scheme...
+Dec 18 06:01:17 monkey-pirate systemd[1]: Finished plymouth-quit.service - Terminate Plymouth Boot Screen.
+Dec 18 06:01:17 monkey-pirate systemd-logind[963]: New seat seat0.
+Dec 18 06:01:17 monkey-pirate sshd[987]: Server listening on 0.0.0.0 port 22.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Dec 18 06:01:17 monkey-pirate sshd[987]: Server listening on :: port 22.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Finished setvtrgb.service - Set console scheme.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Created slice system-getty.slice - Slice /system/getty.
+Dec 18 06:01:17 monkey-pirate systemd-logind[963]: Watching system buttons on /dev/input/event3 (QEMU QEMU USB Keyboard)
+Dec 18 06:01:17 monkey-pirate systemd-logind[963]: Watching system buttons on /dev/input/event0 (Power Button)
+Dec 18 06:01:17 monkey-pirate dbus-daemon[944]: [system] AppArmor D-Bus mediation is enabled
+Dec 18 06:01:17 monkey-pirate systemd[1]: Started getty@tty1.service - Getty on tty1.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Reached target getty.target - Login Prompts.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Started systemd-logind.service - User Login Management.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Started dbus.service - D-Bus System Message Bus.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Started unattended-upgrades.service - Unattended Upgrades Shutdown.
+Dec 18 06:01:17 monkey-pirate dbus-daemon[944]: [system] Successfully activated service 'org.freedesktop.systemd1'
+Dec 18 06:01:17 monkey-pirate chronyd[1034]: chronyd version 4.8 starting (+CMDMON +REFCLOCK +RTC +PRIVDROP +SCFILTER +SIGND +NTS +SECHASH +IPV6 -DEBUG)
+Dec 18 06:01:17 monkey-pirate chronyd[1034]: Loaded 0 symmetric keys
+Dec 18 06:01:17 monkey-pirate systemd[1]: Started chrony.service - chrony, an NTP client/server.
+Dec 18 06:01:17 monkey-pirate chronyd[1034]: Using leap second list /usr/share/zoneinfo/leap-seconds.list
+Dec 18 06:01:17 monkey-pirate chronyd[1034]: Loaded seccomp filter (level 1)
+Dec 18 06:01:17 monkey-pirate chronyd[1034]: Added pool 1.ntp.ubuntu.com
+Dec 18 06:01:17 monkey-pirate chronyd[1034]: Added pool 2.ntp.ubuntu.com
+Dec 18 06:01:17 monkey-pirate chronyd[1034]: Added pool 3.ntp.ubuntu.com
+Dec 18 06:01:17 monkey-pirate chronyd[1034]: Added pool 4.ntp.ubuntu.com
+Dec 18 06:01:17 monkey-pirate chronyd[1034]: Added pool ntp-bootstrap.ubuntu.com
+Dec 18 06:01:17 monkey-pirate systemd[1]: grub2-common.service: Deactivated successfully.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Finished grub2-common.service - Record successful boot for GRUB.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Starting grub-initrd-fallback.service - GRUB failed boot detection...
+Dec 18 06:01:17 monkey-pirate polkitd[952]: Started polkitd version 127
+Dec 18 06:01:17 monkey-pirate dbus-daemon[944]: [system] Activating via systemd: service name='org.freedesktop.PolicyKit1' unit='polkit.service' requested by ':1.4' (uid=0 pid=966 comm="/usr/libexec/udisks2/udisksd" label="unconfined")
+Dec 18 06:01:17 monkey-pirate systemd[1]: Started rsyslog.service - System Logging Service.
+Dec 18 06:01:17 monkey-pirate snapd[956]: seclog.go:107: security logger enabled
+Dec 18 06:01:17 monkey-pirate rsyslogd[1041]: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2512.0]
+Dec 18 06:01:17 monkey-pirate rsyslogd[1041]: rsyslogd's groupid changed to 103
+Dec 18 06:01:17 monkey-pirate rsyslogd[1041]: rsyslogd's userid changed to 100
+Dec 18 06:01:17 monkey-pirate rsyslogd[1041]: [origin software="rsyslogd" swVersion="8.2512.0" x-pid="1041" x-info="https://www.rsyslog.com"] start
+Dec 18 06:01:17 monkey-pirate systemd[1]: Started polkit.service - Authorization Manager.
+Dec 18 06:01:17 monkey-pirate dbus-daemon[944]: [system] Successfully activated service 'org.freedesktop.PolicyKit1'
+Dec 18 06:01:17 monkey-pirate systemd[1]: Starting ModemManager.service - Modem Manager...
+Dec 18 06:01:17 monkey-pirate systemd[1]: Started udisks2.service - Disk Manager.
+Dec 18 06:01:17 monkey-pirate systemd[1]: grub-initrd-fallback.service: Deactivated successfully.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Finished grub-initrd-fallback.service - GRUB failed boot detection.
+Dec 18 06:01:17 monkey-pirate ModemManager[1067]: <msg> ModemManager (version 1.25.95) starting in system bus...
+Dec 18 06:01:17 monkey-pirate networkd-dispatcher[951]: No valid path found for iwconfig
+Dec 18 06:01:17 monkey-pirate networkd-dispatcher[951]: No valid path found for iw
+Dec 18 06:01:17 monkey-pirate snapd[956]: overlord.go:316: Acquiring state lock file
+Dec 18 06:01:17 monkey-pirate snapd[956]: overlord.go:321: Acquired state lock file
+Dec 18 06:01:17 monkey-pirate unattended-upgrade-shutdown[1013]: /usr/share/unattended-upgrades/unattended-upgrade-shutdown:250: PyGIDeprecationWarning: GLib.unix_signal_add is deprecated; use GLibUnix.signal_add instead
+Dec 18 06:01:17 monkey-pirate unattended-upgrade-shutdown[1013]:   GLib.unix_signal_add(GLib.PRIORITY_DEFAULT, sig,
+Dec 18 06:01:17 monkey-pirate snapd[956]: daemon.go:421: started snapd/2.78+ubuntu26.04 (series 16; classic) ubuntu/26.04 (arm64) linux/7.0.0-48-generic.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Started networkd-dispatcher.service - Dispatcher daemon for systemd-networkd.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Finished apport.service - automatic crash report generation.
+Dec 18 06:01:17 monkey-pirate kernel: loop0: detected capacity change from 0 to 8
+Dec 18 06:01:17 monkey-pirate snapd[956]: daemon.go:515: adjusting startup timeout by 30s (pessimistic estimate of 30s plus 5s per snap)
+Dec 18 06:01:17 monkey-pirate kernel: NET: Registered PF_QIPCRTR protocol family
+Dec 18 06:01:17 monkey-pirate snapd[956]: backends.go:70: AppArmor status: apparmor is enabled and all features are available
+Dec 18 06:01:17 monkey-pirate systemd[1]: Started ModemManager.service - Modem Manager.
+Dec 18 06:01:17 monkey-pirate snapd[956]: backend.go:147: reloading profiles for snap-confine
+Dec 18 06:01:17 monkey-pirate snapd[956]: standby.go:95: will consider standby after: 5s
+Dec 18 06:01:17 monkey-pirate systemd[1]: Started snapd.service - Snap Daemon.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Finished snapd.seeded.service - Wait until snapd is fully seeded.
+Dec 18 06:01:17 monkey-pirate systemd[1]: snapd.autoimport.service - Auto import assertions from block devices skipped, no trigger condition checks were met.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Reached target multi-user.target - Multi-User System.
+Dec 18 06:01:17 monkey-pirate dbus-daemon[944]: [system] Activating via systemd: service name='org.freedesktop.timedate1' unit='dbus-org.freedesktop.timedate1.service' requested by ':1.10' (uid=0 pid=956 comm="/usr/lib/snapd/snapd" label="unconfined")
+Dec 18 06:01:17 monkey-pirate systemd[1]: Reached target graphical.target - Graphical Interface.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Startup finished in 246ms (kernel) + 1.928s (initrd) + 2.013s (userspace) = 4.188s.
+Dec 18 06:01:17 monkey-pirate systemd[1]: Starting systemd-timedated.service - Time & Date Service...
+Dec 18 06:01:17 monkey-pirate systemd[1]: Started systemd-timedated.service - Time & Date Service.
+Dec 18 06:01:17 monkey-pirate dbus-daemon[944]: [system] Successfully activated service 'org.freedesktop.timedate1'
+Dec 18 06:01:17 monkey-pirate systemd[1]: dmesg.service: Deactivated successfully.
+Dec 18 06:01:18 monkey-pirate chronyd[1034]: Could not connect to [2620:2d:4000:1::2123]:4460 (1.ntp.ubuntu.com) : No route to host
+Dec 18 06:01:18 monkey-pirate chronyd[1034]: Could not connect to [2620:2d:4002:1::2123]:4460 (3.ntp.ubuntu.com) : No route to host
+Dec 18 06:01:19 monkey-pirate snapd[956]: snapmgr.go:1675: performing periodic snap downloads cache cleanup
+Dec 18 06:01:19 monkey-pirate snapd[956]: snapmgr.go:1685: cannot clean store downloads cache: open /var/lib/snapd/cache: no such file or directory
+Dec 18 06:01:19 monkey-pirate snapd[956]: autorepair.go:324: WARNING: the system booted with an old initrd without unlocked status reporting
+Dec 18 06:01:21 monkey-pirate ModemManager[1067]: <msg> [base-manager] couldn't check support for device '/sys/devices/pci0000:00/0000:00:01.0': not supported by any plugin
+Dec 18 06:01:22 monkey-pirate snapd[956]: standby.go:101: standby conditions met, initiating standby...
+Dec 18 06:01:22 monkey-pirate snapd[956]: hookmgr.go:219: gracefully waiting for running hooks
+Dec 18 06:01:22 monkey-pirate snapd[956]: hookmgr.go:221: done waiting for running hooks
+Dec 18 06:01:25 monkey-pirate snapd[956]: standby.go:121: standby monitoring stop requested
+Dec 18 06:01:25 monkey-pirate snapd[956]: overlord.go:577: Released state lock file
+Dec 18 06:01:25 monkey-pirate snapd[956]: seclog.go:122: security logger disabled
+Dec 18 06:01:25 monkey-pirate snapd[956]: daemon stop requested to wait for socket activation
+Dec 18 06:01:25 monkey-pirate systemd[1]: snapd.service: Deactivated successfully.
+Dec 18 06:01:26 monkey-pirate chronyd[1034]: Selected source 185.125.190.123 (2.ntp.ubuntu.com)
+Dec 18 06:01:26 monkey-pirate chronyd[1034]: System clock TAI offset set to 37 seconds
+Dec 18 06:01:32 monkey-pirate login[1009]: pam_unix(login:session): session opened for user monkey-god(uid=1000) by monkey-god(uid=0)
+Dec 18 06:01:32 monkey-pirate systemd[1]: Created slice user-1000.slice - User Slice of UID 1000.
+Dec 18 06:01:32 monkey-pirate systemd-logind[963]: New session '1' of user 'monkey-god' with class 'user' and type 'tty'.
+Dec 18 06:01:32 monkey-pirate systemd[1]: Starting user-runtime-dir@1000.service - User Runtime Directory /run/user/1000...
+Dec 18 06:01:32 monkey-pirate systemd-user-runtime-dir[1264]: Successfully configured disk quota for UID 1000 on /tmp to 650.7M
+Dec 18 06:01:32 monkey-pirate systemd-user-runtime-dir[1264]: Successfully configured disk quota for UID 1000 on /dev/shm to 650.7M
+Dec 18 06:01:32 monkey-pirate systemd[1]: Finished user-runtime-dir@1000.service - User Runtime Directory /run/user/1000.
+Dec 18 06:01:32 monkey-pirate systemd[1]: Starting user@1000.service - User Manager for UID 1000...
+Dec 18 06:01:32 monkey-pirate 55-scsi-sg3_id.rules[1281]: WARNING: SCSI device sr0 has no device ID, consider changing .SCSI_ID_SERIAL_SRC in 00-scsi-sg3_config.rules
+Dec 18 06:01:32 monkey-pirate (systemd)[1278]: pam_unix(systemd-user:session): session opened for user monkey-god(uid=1000) by monkey-god(uid=0)
+Dec 18 06:01:32 monkey-pirate systemd-logind[963]: New session '2' of user 'monkey-god' with class 'manager' and type 'unspecified'.
+Dec 18 06:01:32 monkey-pirate systemd[1278]: Queued start job for default target default.target.
+Dec 18 06:01:32 monkey-pirate systemd-journald[514]: File /var/log/journal/e170c185927540b98b4ea1af547eddf3/user-1000.journal corrupted or uncleanly shut down, renaming and replacing.
+Dec 18 06:01:32 monkey-pirate systemd[1278]: Created slice app.slice - User Application Slice.
+Dec 18 06:01:32 monkey-pirate systemd[1278]: Started launchpadlib-cache-clean.timer - Clean up old files in the Launchpadlib cache.
+Dec 18 06:01:32 monkey-pirate systemd[1278]: Reached target paths.target - Paths.
+Dec 18 06:01:32 monkey-pirate systemd[1278]: Reached target timers.target - Timers.
+Dec 18 06:01:32 monkey-pirate systemd[1278]: Starting dbus.socket - D-Bus User Message Bus Socket...
+Dec 18 06:01:32 monkey-pirate systemd[1278]: Listening on dirmngr.socket - GnuPG network certificate management daemon.
+Dec 18 06:01:32 monkey-pirate systemd[1278]: Listening on gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+Dec 18 06:01:32 monkey-pirate systemd[1278]: Listening on gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+Dec 18 06:01:32 monkey-pirate systemd[1278]: Starting gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation)...
+Dec 18 06:01:32 monkey-pirate systemd[1278]: Starting gpg-agent.socket - GnuPG cryptographic agent and passphrase cache...
+Dec 18 06:01:32 monkey-pirate systemd[1278]: Listening on keyboxd.socket - GnuPG public key management service.
+Dec 18 06:01:32 monkey-pirate systemd[1278]: Listening on pk-debconf-helper.socket - debconf communication socket.
+Dec 18 06:01:32 monkey-pirate systemd[1278]: Listening on snapd.session-agent.socket - REST API socket for snapd user session agent.
+Dec 18 06:01:32 monkey-pirate systemd[1278]: Starting ssh-agent.socket - OpenSSH Agent socket...
+Dec 18 06:01:32 monkey-pirate systemd[1278]: Listening on systemd-ask-password.socket - Query the User Interactively for a Password.
+Dec 18 06:01:32 monkey-pirate systemd[1278]: Listening on dbus.socket - D-Bus User Message Bus Socket.
+Dec 18 06:01:32 monkey-pirate systemd[1278]: Listening on ssh-agent.socket - OpenSSH Agent socket.
+Dec 18 06:01:32 monkey-pirate systemd[1278]: Listening on gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+Dec 18 06:01:32 monkey-pirate systemd[1278]: Listening on gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+Dec 18 06:01:32 monkey-pirate systemd[1278]: Reached target sockets.target - Sockets.
+Dec 18 06:01:32 monkey-pirate systemd[1278]: Reached target basic.target - Basic System.
+Dec 18 06:01:32 monkey-pirate systemd[1278]: Reached target default.target - Main User Target.
+Dec 18 06:01:32 monkey-pirate systemd[1278]: Startup finished in 70ms.
+Dec 18 06:01:32 monkey-pirate systemd[1]: Started user@1000.service - User Manager for UID 1000.
+Dec 18 06:01:32 monkey-pirate systemd[1]: Started session-1.scope - Session 1 of User monkey-god.
+Dec 18 06:01:39 monkey-pirate sshd-session[1327]: Accepted password for monkey-god from 192.168.64.1 port 49485 ssh2
+Dec 18 06:01:39 monkey-pirate sshd-session[1327]: pam_unix(sshd:session): session opened for user monkey-god(uid=1000) by monkey-god(uid=0)
+Dec 18 06:01:39 monkey-pirate systemd-logind[963]: New session '3' of user 'monkey-god' with class 'user' and type 'tty'.
+Dec 18 06:01:39 monkey-pirate systemd[1]: Started session-3.scope - Session 3 of User monkey-god.
+Dec 18 06:01:47 monkey-pirate systemd[1]: systemd-timedated.service: Deactivated successfully.
+Dec 18 06:01:52 monkey-pirate sudo[1406]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:01:52 monkey-pirate sudo[1406]: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/grep -E Failed password|Accepted password /var/log/auth.log
+Dec 18 06:01:52 monkey-pirate sudo[1406]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:02:05 monkey-pirate sudo[1414]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:02:05 monkey-pirate sudo[1414]: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/grep -E Failed password|Accepted password /var/log/auth.log
+Dec 18 06:02:05 monkey-pirate sudo[1414]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:02:31 monkey-pirate chronyd[1034]: Selected source 185.125.190.122 (1.ntp.ubuntu.com)
+Dec 18 06:03:31 monkey-pirate sshd-session[1435]: Accepted password for monkey-god from 192.168.64.4 port 52356 ssh2
+Dec 18 06:03:31 monkey-pirate sshd-session[1435]: pam_unix(sshd:session): session opened for user monkey-god(uid=1000) by monkey-god(uid=0)
+Dec 18 06:03:31 monkey-pirate systemd-logind[963]: New session '4' of user 'monkey-god' with class 'user' and type 'tty'.
+Dec 18 06:03:31 monkey-pirate systemd[1]: Started session-4.scope - Session 4 of User monkey-god.
+Dec 18 06:03:31 monkey-pirate kernel: kauditd_printk_skb: 175 callbacks suppressed
+Dec 18 06:03:31 monkey-pirate kernel: audit: type=1400 audit(1797573811.548:186): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=1456 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:03:31 monkey-pirate kernel: audit: type=1400 audit(1797573811.548:187): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1456 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:03:31 monkey-pirate kernel: audit: type=1400 audit(1797573811.548:188): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=1456 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:03:31 monkey-pirate kernel: audit: type=1400 audit(1797573811.548:189): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1456 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:03:31 monkey-pirate kernel: audit: type=1400 audit(1797573811.548:190): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=1456 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:03:31 monkey-pirate kernel: audit: type=1400 audit(1797573811.548:191): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1456 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:03:31 monkey-pirate kernel: audit: type=1400 audit(1797573811.549:192): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=1456 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:03:31 monkey-pirate kernel: audit: type=1400 audit(1797573811.549:193): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1456 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:03:31 monkey-pirate sshd-session[1493]: Received disconnect from 192.168.64.4 port 52356:11: disconnected by user
+Dec 18 06:03:31 monkey-pirate sshd-session[1493]: Disconnected from user monkey-god 192.168.64.4 port 52356
+Dec 18 06:03:31 monkey-pirate sshd-session[1435]: pam_unix(sshd:session): session closed for user monkey-god
+Dec 18 06:03:31 monkey-pirate systemd[1]: session-4.scope: Deactivated successfully.
+Dec 18 06:03:31 monkey-pirate systemd-logind[963]: Session 4 logged out. Waiting for processes to exit.
+Dec 18 06:03:31 monkey-pirate systemd-logind[963]: Removed session 4.
+Dec 18 06:04:46 monkey-pirate sshd-session[1497]: Accepted password for monkey-god from 192.168.64.1 port 49487 ssh2
+Dec 18 06:04:46 monkey-pirate sshd-session[1497]: pam_unix(sshd:session): session opened for user monkey-god(uid=1000) by monkey-god(uid=0)
+Dec 18 06:04:46 monkey-pirate systemd-logind[963]: New session '5' of user 'monkey-god' with class 'user' and type 'tty'.
+Dec 18 06:04:46 monkey-pirate systemd[1]: Started session-5.scope - Session 5 of User monkey-god.
+Dec 18 06:04:47 monkey-pirate kernel: audit: type=1400 audit(1797573887.042:194): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=1518 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:04:47 monkey-pirate kernel: audit: type=1400 audit(1797573887.042:195): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1518 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:04:47 monkey-pirate kernel: audit: type=1400 audit(1797573887.042:196): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=1518 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:04:47 monkey-pirate kernel: audit: type=1400 audit(1797573887.042:197): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1518 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:04:47 monkey-pirate kernel: audit: type=1400 audit(1797573887.042:198): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=1518 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:04:47 monkey-pirate kernel: audit: type=1400 audit(1797573887.042:199): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1518 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:04:47 monkey-pirate kernel: audit: type=1400 audit(1797573887.042:200): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=1518 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:04:47 monkey-pirate kernel: audit: type=1400 audit(1797573887.042:201): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1518 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:04:47 monkey-pirate sshd-session[1555]: Received disconnect from 192.168.64.1 port 49487:11: disconnected by user
+Dec 18 06:04:47 monkey-pirate sshd-session[1555]: Disconnected from user monkey-god 192.168.64.1 port 49487
+Dec 18 06:04:47 monkey-pirate sshd-session[1497]: pam_unix(sshd:session): session closed for user monkey-god
+Dec 18 06:04:47 monkey-pirate systemd[1]: session-5.scope: Deactivated successfully.
+Dec 18 06:04:47 monkey-pirate systemd-logind[963]: Session 5 logged out. Waiting for processes to exit.
+Dec 18 06:04:47 monkey-pirate systemd-logind[963]: Removed session 5.
+Dec 18 06:06:38 monkey-pirate systemd[1278]: launchpadlib-cache-clean.service - Clean up old files in the Launchpadlib cache skipped, unmet condition check ConditionPathExists=/home/monkey-god/.launchpadlib/api.launchpad.net/cache
+Dec 18 06:06:38 monkey-pirate systemd[1]: Starting update-notifier-download.service - Download data for packages that failed at package install time...
+Dec 18 06:06:38 monkey-pirate systemd[1]: update-notifier-download.service: Deactivated successfully.
+Dec 18 06:06:38 monkey-pirate systemd[1]: Finished update-notifier-download.service - Download data for packages that failed at package install time.
+Dec 18 06:08:05 monkey-pirate sudo[1565]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:08:05 monkey-pirate sudo[1565]: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/grep sudo: /var/log/auth.log
+Dec 18 06:08:05 monkey-pirate sudo[1565]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:08:33 monkey-pirate sudo[1573]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:08:33 monkey-pirate sudo[1573]: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/touch /root/SOC-PRIVILEGE-TEST.txt
+Dec 18 06:08:33 monkey-pirate sudo[1573]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:08:38 monkey-pirate sudo[1581]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:08:38 monkey-pirate sudo[1581]: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/grep SOC-PRIVILEGE-TEST /var/log/auth.log
+Dec 18 06:08:38 monkey-pirate sudo[1581]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:08:51 monkey-pirate sudo[1588]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:08:51 monkey-pirate sudo[1588]: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/grep COMMAND= /var/log/auth.log
+Dec 18 06:08:51 monkey-pirate sudo[1588]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:09:59 monkey-pirate sshd-session[1597]: Accepted password for monkey-god from 127.0.0.1 port 35406 ssh2
+Dec 18 06:09:59 monkey-pirate sshd-session[1597]: pam_unix(sshd:session): session opened for user monkey-god(uid=1000) by monkey-god(uid=0)
+Dec 18 06:09:59 monkey-pirate systemd-logind[963]: New session '6' of user 'monkey-god' with class 'user' and type 'tty'.
+Dec 18 06:09:59 monkey-pirate systemd[1]: Started session-6.scope - Session 6 of User monkey-god.
+Dec 18 06:09:59 monkey-pirate kernel: audit: type=1400 audit(1797574199.484:202): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=1619 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:09:59 monkey-pirate kernel: audit: type=1400 audit(1797574199.484:203): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1619 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:09:59 monkey-pirate kernel: audit: type=1400 audit(1797574199.484:204): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=1619 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:09:59 monkey-pirate kernel: audit: type=1400 audit(1797574199.484:205): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1619 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:09:59 monkey-pirate kernel: audit: type=1400 audit(1797574199.484:206): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=1619 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:09:59 monkey-pirate kernel: audit: type=1400 audit(1797574199.484:207): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1619 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:09:59 monkey-pirate kernel: audit: type=1400 audit(1797574199.484:208): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=1619 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:09:59 monkey-pirate kernel: audit: type=1400 audit(1797574199.484:209): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1619 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:10:13 monkey-pirate unix_chkpwd[1686]: password check failed for user (monkey-god)
+Dec 18 06:10:13 monkey-pirate sshd-session[1684]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=monkey-god
+Dec 18 06:10:15 monkey-pirate sshd-session[1684]: Failed password for monkey-god from 127.0.0.1 port 38818 ssh2
+Dec 18 06:10:22 monkey-pirate unix_chkpwd[1687]: password check failed for user (monkey-god)
+Dec 18 06:10:22 monkey-pirate systemd[1]: Starting sysstat-collect.service - system activity accounting tool...
+Dec 18 06:10:22 monkey-pirate systemd[1]: sysstat-collect.service: Deactivated successfully.
+Dec 18 06:10:22 monkey-pirate systemd[1]: Finished sysstat-collect.service - system activity accounting tool.
+Dec 18 06:10:24 monkey-pirate sshd-session[1684]: Failed password for monkey-god from 127.0.0.1 port 38818 ssh2
+Dec 18 06:10:30 monkey-pirate sshd-session[1684]: Accepted password for monkey-god from 127.0.0.1 port 38818 ssh2
+Dec 18 06:10:30 monkey-pirate sshd-session[1684]: pam_unix(sshd:session): session opened for user monkey-god(uid=1000) by monkey-god(uid=0)
+Dec 18 06:10:30 monkey-pirate systemd-logind[963]: New session '7' of user 'monkey-god' with class 'user' and type 'tty'.
+Dec 18 06:10:30 monkey-pirate systemd[1]: Started session-7.scope - Session 7 of User monkey-god.
+Dec 18 06:10:35 monkey-pirate sshd-session[1684]: syslogin_perform_logout: logout() returned an error
+Dec 18 06:10:35 monkey-pirate sshd-session[1741]: Received disconnect from 127.0.0.1 port 38818:11: disconnected by user
+Dec 18 06:10:35 monkey-pirate sshd-session[1741]: Disconnected from user monkey-god 127.0.0.1 port 38818
+Dec 18 06:10:35 monkey-pirate sshd-session[1684]: pam_unix(sshd:session): session closed for user monkey-god
+Dec 18 06:10:35 monkey-pirate systemd-logind[963]: Session 7 logged out. Waiting for processes to exit.
+Dec 18 06:10:35 monkey-pirate systemd[1]: session-7.scope: Deactivated successfully.
+Dec 18 06:10:35 monkey-pirate systemd-logind[963]: Removed session 7.
+Dec 18 06:10:48 monkey-pirate sudo[1773]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:10:48 monkey-pirate sudo[1773]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/sbin/useradd -m soc_labuser
+Dec 18 06:10:48 monkey-pirate useradd[1777]: new group: name=soc_labuser, GID=1001
+Dec 18 06:10:48 monkey-pirate useradd[1777]: new user: name=soc_labuser, UID=1001, GID=1001, home=/home/soc_labuser, shell=/bin/sh, from=/dev/pts/2
+Dec 18 06:10:48 monkey-pirate sudo[1773]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:10:48 monkey-pirate sudo[1784]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:10:48 monkey-pirate sudo[1784]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/sbin/usermod -aG sudo soc_labuser
+Dec 18 06:10:48 monkey-pirate usermod[1787]: add 'soc_labuser' to group 'sudo'
+Dec 18 06:10:48 monkey-pirate usermod[1787]: add 'soc_labuser' to shadow group 'sudo'
+Dec 18 06:10:48 monkey-pirate sudo[1784]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:10:48 monkey-pirate sudo[1794]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:10:48 monkey-pirate sudo[1794]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/gpasswd -d soc_labuser sudo
+Dec 18 06:10:48 monkey-pirate gpasswd[1797]: user soc_labuser removed by root from group sudo
+Dec 18 06:10:48 monkey-pirate sudo[1794]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:10:48 monkey-pirate sudo[1803]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:10:48 monkey-pirate sudo[1803]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/passwd -l soc_labuser
+Dec 18 06:10:48 monkey-pirate passwd[1806]: password for 'soc_labuser' changed by 'root'
+Dec 18 06:10:48 monkey-pirate sudo[1803]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:10:48 monkey-pirate sudo[1813]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:10:48 monkey-pirate sudo[1813]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/passwd -u soc_labuser
+Dec 18 06:10:48 monkey-pirate sudo[1813]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:10:48 monkey-pirate sudo[1819]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:10:48 monkey-pirate sudo[1819]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/touch /root/SOC-LAB-TEST.txt
+Dec 18 06:10:48 monkey-pirate sudo[1819]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:10:48 monkey-pirate sudo[1825]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:10:48 monkey-pirate sudo[1825]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/id
+Dec 18 06:10:48 monkey-pirate sudo[1825]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:10:48 monkey-pirate sudo[1831]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:10:48 monkey-pirate sudo[1831]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/whoami
+Dec 18 06:10:48 monkey-pirate sudo[1831]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:10:48 monkey-pirate sudo[1837]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:10:48 monkey-pirate sudo[1837]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/sbin/userdel -r soc_labuser
+Dec 18 06:10:49 monkey-pirate userdel[1840]: delete user 'soc_labuser'
+Dec 18 06:10:49 monkey-pirate userdel[1840]: removed group 'soc_labuser' owned by 'soc_labuser'
+Dec 18 06:10:49 monkey-pirate userdel[1840]: removed shadow group 'soc_labuser' owned by 'soc_labuser'
+Dec 18 06:10:49 monkey-pirate sudo[1837]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:10:49 monkey-pirate sudo[1847]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:10:49 monkey-pirate sudo[1847]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/rm -f /root/SOC-LAB-TEST.txt
+Dec 18 06:10:49 monkey-pirate sudo[1847]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:10:57 monkey-pirate sudo[1854]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 06:10:57 monkey-pirate sudo[1854]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/grep -E sshd|sudo:|useradd|usermod|gpasswd|passwd|userdel /var/log/auth.log
+Dec 18 06:10:57 monkey-pirate sudo[1854]: pam_unix(sudo:session): session closed for user root
+Dec 18 06:11:20 monkey-pirate sshd-session[1874]: Accepted password for monkey-god from 192.168.64.4 port 39372 ssh2
+Dec 18 06:11:20 monkey-pirate sshd-session[1874]: pam_unix(sshd:session): session opened for user monkey-god(uid=1000) by monkey-god(uid=0)
+Dec 18 06:11:20 monkey-pirate systemd-logind[963]: New session '8' of user 'monkey-god' with class 'user' and type 'tty'.
+Dec 18 06:11:20 monkey-pirate systemd[1]: Started session-8.scope - Session 8 of User monkey-god.
+Dec 18 06:11:20 monkey-pirate kernel: audit: type=1400 audit(1797574280.367:210): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=1896 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:11:20 monkey-pirate kernel: audit: type=1400 audit(1797574280.367:211): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1896 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:11:20 monkey-pirate kernel: audit: type=1400 audit(1797574280.367:212): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=1896 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:11:20 monkey-pirate kernel: audit: type=1400 audit(1797574280.367:213): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1896 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:11:20 monkey-pirate kernel: audit: type=1400 audit(1797574280.367:214): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=1896 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:11:20 monkey-pirate kernel: audit: type=1400 audit(1797574280.367:215): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1896 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:11:20 monkey-pirate kernel: audit: type=1400 audit(1797574280.367:216): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=1896 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:11:20 monkey-pirate kernel: audit: type=1400 audit(1797574280.367:217): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1896 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:11:20 monkey-pirate kernel: audit: type=1400 audit(1797574280.367:218): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=1896 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:11:20 monkey-pirate kernel: audit: type=1400 audit(1797574280.367:219): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1896 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:11:20 monkey-pirate sshd-session[1933]: Received disconnect from 192.168.64.4 port 39372:11: disconnected by user
+Dec 18 06:11:20 monkey-pirate sshd-session[1933]: Disconnected from user monkey-god 192.168.64.4 port 39372
+Dec 18 06:11:20 monkey-pirate sshd-session[1874]: pam_unix(sshd:session): session closed for user monkey-god
+Dec 18 06:11:20 monkey-pirate systemd[1]: session-8.scope: Deactivated successfully.
+Dec 18 06:11:20 monkey-pirate systemd-logind[963]: Session 8 logged out. Waiting for processes to exit.
+Dec 18 06:11:20 monkey-pirate systemd-logind[963]: Removed session 8.
+Dec 18 06:12:30 monkey-pirate sshd-session[1948]: Accepted password for monkey-god from 192.168.64.1 port 49490 ssh2
+Dec 18 06:12:30 monkey-pirate sshd-session[1948]: pam_unix(sshd:session): session opened for user monkey-god(uid=1000) by monkey-god(uid=0)
+Dec 18 06:12:30 monkey-pirate systemd-logind[963]: New session '9' of user 'monkey-god' with class 'user' and type 'tty'.
+Dec 18 06:12:30 monkey-pirate systemd[1]: Started session-9.scope - Session 9 of User monkey-god.
+Dec 18 06:12:30 monkey-pirate kernel: audit: type=1400 audit(1797574350.207:220): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=1969 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:12:30 monkey-pirate kernel: audit: type=1400 audit(1797574350.207:221): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1969 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:12:30 monkey-pirate kernel: audit: type=1400 audit(1797574350.207:222): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=1969 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:12:30 monkey-pirate kernel: audit: type=1400 audit(1797574350.207:223): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1969 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:12:30 monkey-pirate kernel: audit: type=1400 audit(1797574350.207:224): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=1969 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:12:30 monkey-pirate kernel: audit: type=1400 audit(1797574350.207:225): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1969 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:12:30 monkey-pirate kernel: audit: type=1400 audit(1797574350.207:226): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=1969 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:12:30 monkey-pirate kernel: audit: type=1400 audit(1797574350.207:227): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1969 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:12:30 monkey-pirate kernel: audit: type=1400 audit(1797574350.207:228): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=1969 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:12:30 monkey-pirate kernel: audit: type=1400 audit(1797574350.207:229): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=1969 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 06:12:30 monkey-pirate sshd-session[2006]: Received disconnect from 192.168.64.1 port 49490:11: disconnected by user
+Dec 18 06:12:30 monkey-pirate sshd-session[2006]: Disconnected from user monkey-god 192.168.64.1 port 49490
+Dec 18 06:12:30 monkey-pirate systemd[1]: session-9.scope: Deactivated successfully.
+Dec 18 06:12:30 monkey-pirate sshd-session[1948]: pam_unix(sshd:session): session closed for user monkey-god
+Dec 18 06:12:30 monkey-pirate systemd-logind[963]: Session 9 logged out. Waiting for processes to exit.
+Dec 18 06:12:30 monkey-pirate systemd-logind[963]: Removed session 9.
+Dec 18 06:16:38 monkey-pirate systemd[1]: Starting systemd-tmpfiles-clean.service - Cleanup of Temporary Directories...
+Dec 18 06:16:38 monkey-pirate systemd[1]: systemd-tmpfiles-clean.service: Deactivated successfully.
+Dec 18 06:16:38 monkey-pirate systemd[1]: Finished systemd-tmpfiles-clean.service - Cleanup of Temporary Directories.
+Dec 18 06:17:01 monkey-pirate CRON[2013]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Dec 18 06:17:01 monkey-pirate CRON[2015]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Dec 18 06:17:01 monkey-pirate CRON[2013]: pam_unix(cron:session): session closed for user root
+Dec 18 06:20:25 monkey-pirate systemd[1]: Starting sysstat-collect.service - system activity accounting tool...
+Dec 18 06:20:25 monkey-pirate systemd[1]: sysstat-collect.service: Deactivated successfully.
+Dec 18 06:20:25 monkey-pirate systemd[1]: Finished sysstat-collect.service - system activity accounting tool.
+Dec 18 06:25:01 monkey-pirate CRON[2028]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Dec 18 06:25:01 monkey-pirate CRON[2030]: (root) CMD (test -x /usr/sbin/anacron || { cd / && run-parts --report /etc/cron.daily; })
+Dec 18 06:25:01 monkey-pirate CRON[2028]: pam_unix(cron:session): session closed for user root
+Dec 18 06:26:13 monkey-pirate chronyd[1034]: Selected source 185.125.190.123 (2.ntp.ubuntu.com)
+Dec 18 06:30:25 monkey-pirate systemd[1]: Starting sysstat-collect.service - system activity accounting tool...
+Dec 18 06:30:25 monkey-pirate systemd[1]: sysstat-collect.service: Deactivated successfully.
+Dec 18 06:30:25 monkey-pirate systemd[1]: Finished sysstat-collect.service - system activity accounting tool.
+Dec 18 06:40:25 monkey-pirate systemd[1]: Starting sysstat-collect.service - system activity accounting tool...
+Dec 18 06:40:25 monkey-pirate systemd[1]: sysstat-collect.service: Deactivated successfully.
+Dec 18 06:40:25 monkey-pirate systemd[1]: Finished sysstat-collect.service - system activity accounting tool.
+Dec 18 06:50:23 monkey-pirate systemd[1]: Starting sysstat-collect.service - system activity accounting tool...
+Dec 18 06:50:24 monkey-pirate systemd[1]: sysstat-collect.service: Deactivated successfully.
+Dec 18 06:50:24 monkey-pirate systemd[1]: Finished sysstat-collect.service - system activity accounting tool.
+Dec 18 06:51:12 monkey-pirate systemd[1]: Starting apt-daily-upgrade.service - Daily apt upgrade and clean activities...
+Dec 18 06:51:12 monkey-pirate systemd[1]: apt-daily-upgrade.service: Deactivated successfully.
+Dec 18 06:51:12 monkey-pirate systemd[1]: Finished apt-daily-upgrade.service - Daily apt upgrade and clean activities.
+Dec 18 06:51:12 monkey-pirate systemd[1]: apt-daily-upgrade.service: Consumed 284ms CPU time over 329ms wall clock time, 71.2M memory peak.
+Dec 18 06:55:18 monkey-pirate systemd[1]: Starting fwupd-refresh.service - Refresh fwupd metadata and update motd...
+Dec 18 06:55:18 monkey-pirate dbus-daemon[944]: [system] Activating via systemd: service name='org.freedesktop.fwupd' unit='fwupd.service' requested by ':1.14' (uid=985 pid=2142 comm="/usr/bin/fwupdmgr refresh" label="unconfined")
+Dec 18 06:55:18 monkey-pirate systemd[1]: Starting modprobe@sd_mod.service - Load Kernel Module sd_mod...
+Dec 18 06:55:18 monkey-pirate systemd[1]: modprobe@sd_mod.service: Deactivated successfully.
+Dec 18 06:55:18 monkey-pirate systemd[1]: Finished modprobe@sd_mod.service - Load Kernel Module sd_mod.
+Dec 18 06:55:18 monkey-pirate systemd[1]: Starting fwupd.service - Firmware update daemon...
+Dec 18 06:55:18 monkey-pirate fwupd[2150]: 06:55:18.758 FuMain               fwupd 2.1.6 ready for requests (locale en_US.UTF-8)
+Dec 18 06:55:18 monkey-pirate dbus-daemon[944]: [system] Successfully activated service 'org.freedesktop.fwupd'
+Dec 18 06:55:18 monkey-pirate systemd[1]: Started fwupd.service - Firmware update daemon.
+Dec 18 06:55:18 monkey-pirate systemd[1]: fwupd-refresh.service: Deactivated successfully.
+Dec 18 06:55:18 monkey-pirate systemd[1]: Finished fwupd-refresh.service - Refresh fwupd metadata and update motd.
+Dec 18 07:00:19 monkey-pirate systemd[1]: Starting sysstat-collect.service - system activity accounting tool...
+Dec 18 07:00:19 monkey-pirate systemd[1]: fwupd.service: Deactivated successfully.
+Dec 18 07:00:19 monkey-pirate systemd[1]: sysstat-collect.service: Deactivated successfully.
+Dec 18 07:00:19 monkey-pirate systemd[1]: Finished sysstat-collect.service - system activity accounting tool.
+Dec 18 07:05:28 monkey-pirate sudo[2195]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 07:05:28 monkey-pirate sudo[2195]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/id
+Dec 18 07:05:28 monkey-pirate sudo[2195]: pam_unix(sudo:session): session closed for user root
+Dec 18 07:06:16 monkey-pirate sudo[2219]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 07:06:16 monkey-pirate sudo[2219]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/grep -E sudo:|COMMAND=|authentication failure|pam_unix /var/log/auth.log
+Dec 18 07:06:16 monkey-pirate sudo[2219]: pam_unix(sudo:session): session closed for user root
+Dec 18 07:06:36 monkey-pirate sshd-session[2233]: Accepted password for monkey-god from 192.168.64.4 port 46480 ssh2
+Dec 18 07:06:36 monkey-pirate sshd-session[2233]: pam_unix(sshd:session): session opened for user monkey-god(uid=1000) by monkey-god(uid=0)
+Dec 18 07:06:36 monkey-pirate systemd-logind[963]: New session '12' of user 'monkey-god' with class 'user' and type 'tty'.
+Dec 18 07:06:36 monkey-pirate systemd[1]: Started session-12.scope - Session 12 of User monkey-god.
+Dec 18 07:06:36 monkey-pirate kernel: audit: type=1400 audit(1797577596.319:230): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=2254 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 07:06:36 monkey-pirate kernel: audit: type=1400 audit(1797577596.319:231): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=2254 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 07:06:36 monkey-pirate kernel: audit: type=1400 audit(1797577596.319:232): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=2254 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 07:06:36 monkey-pirate kernel: audit: type=1400 audit(1797577596.319:233): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=2254 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 07:06:36 monkey-pirate kernel: audit: type=1400 audit(1797577596.319:234): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=2254 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 07:06:36 monkey-pirate kernel: audit: type=1400 audit(1797577596.319:235): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=2254 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 07:06:36 monkey-pirate kernel: audit: type=1400 audit(1797577596.319:236): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=2254 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 07:06:36 monkey-pirate kernel: audit: type=1400 audit(1797577596.319:237): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=2254 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 07:06:36 monkey-pirate kernel: audit: type=1400 audit(1797577596.319:238): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=2254 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 07:06:36 monkey-pirate kernel: audit: type=1400 audit(1797577596.319:239): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=2254 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 18 07:06:36 monkey-pirate sshd-session[2334]: Received disconnect from 192.168.64.4 port 46480:11: disconnected by user
+Dec 18 07:06:36 monkey-pirate sshd-session[2334]: Disconnected from user monkey-god 192.168.64.4 port 46480
+Dec 18 07:06:36 monkey-pirate sshd-session[2233]: pam_unix(sshd:session): session closed for user monkey-god
+Dec 18 07:06:36 monkey-pirate systemd[1]: session-12.scope: Deactivated successfully.
+Dec 18 07:06:36 monkey-pirate systemd-logind[963]: Session 12 logged out. Waiting for processes to exit.
+Dec 18 07:06:36 monkey-pirate systemd-logind[963]: Removed session 12.
+Dec 18 07:07:19 monkey-pirate sshd-session[2339]: Accepted password for monkey-god from 192.168.64.1 port 49532 ssh2
+Dec 18 07:07:19 monkey-pirate sshd-session[2339]: pam_unix(sshd:session): session opened for user monkey-god(uid=1000) by monkey-god(uid=0)
+Dec 18 07:07:19 monkey-pirate systemd-logind[963]: New session '13' of user 'monkey-god' with class 'user' and type 'tty'.
+Dec 18 07:07:19 monkey-pirate systemd[1]: Started session-13.scope - Session 13 of User monkey-god.
+Dec 18 07:07:19 monkey-pirate sshd-session[2389]: Received disconnect from 192.168.64.1 port 49532:11: disconnected by user
+Dec 18 07:07:19 monkey-pirate sshd-session[2389]: Disconnected from user monkey-god 192.168.64.1 port 49532
+Dec 18 07:07:19 monkey-pirate sshd-session[2339]: pam_unix(sshd:session): session closed for user monkey-god
+Dec 18 07:07:19 monkey-pirate systemd[1]: session-13.scope: Deactivated successfully.
+Dec 18 07:07:19 monkey-pirate systemd-logind[963]: Session 13 logged out. Waiting for processes to exit.
+Dec 18 07:07:19 monkey-pirate systemd-logind[963]: Removed session 13.
+Dec 18 07:08:37 monkey-pirate sudo[2395]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 07:08:37 monkey-pirate sudo[2395]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/journalctl --since 2026-12-18 06:15:00 --no-pager
+Dec 18 07:08:37 monkey-pirate sudo[2395]: pam_unix(sudo:session): session closed for user root
+Dec 18 07:09:06 monkey-pirate sudo[2403]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 07:09:06 monkey-pirate sudo[2403]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh --since 2026-12-18 06:00:00 --no-pager
+Dec 18 07:09:06 monkey-pirate sudo[2403]: pam_unix(sudo:session): session closed for user root
+Dec 18 07:09:12 monkey-pirate sudo[2411]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 07:09:12 monkey-pirate sudo[2411]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/journalctl --since 2026-12-18 06:00:00 --no-pager
+Dec 18 07:09:12 monkey-pirate sudo[2411]: pam_unix(sudo:session): session closed for user root
+Dec 18 07:09:58 monkey-pirate sudo[2420]: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+Dec 18 07:09:58 monkey-pirate sudo[2420]: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/journalctl --since 2026-12-18 06:00:00 --until 2026-12-18 07:15:00 --no-pager
