@@ -1,0 +1,7 @@
+2026-12-12T10:26:50.788710+00:00 monkey-pirate sshd-session[1751]: Accepted password for monkey-god from 192.168.64.1 port 49187 ssh2
+2026-12-18T05:24:07.545812+00:00 monkey-pirate sshd-session[2211]: Accepted password for monkey-god from 192.168.64.1 port 49473 ssh2
+2026-12-18T05:29:07.301161+00:00 monkey-pirate sshd-session[2330]: Failed password for monkey-god from 192.168.64.1 port 49475 ssh2
+2026-12-18T05:38:37.071289+00:00 monkey-pirate sshd-session[2391]: Accepted password for monkey-god from 192.168.64.1 port 49477 ssh2
+2026-12-18T05:39:49.719744+00:00 monkey-pirate sshd-session[2477]: Failed password for monkey-god from 192.168.64.1 port 49479 ssh2
+2026-12-18T05:41:59.444127+00:00 monkey-pirate sshd-session[2496]: Accepted password for monkey-god from 192.168.64.1 port 49480 ssh2
+2026-12-18T06:01:39.909053+00:00 monkey-pirate sshd-session[1327]: Accepted password for monkey-god from 192.168.64.1 port 49485 ssh2
