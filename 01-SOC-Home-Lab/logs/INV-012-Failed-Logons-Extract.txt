@@ -1,0 +1,20 @@
+INV-012 | WINDOWS FAILED LOGON EVIDENCE
+Source: Windows Security Event ID 4625
+
+Event 1
+Time: 12/18/2026 12:47:36
+Account: monkey
+Logon Type: 2 (Interactive)
+Status: 0xC000006D
+SubStatus: 0xC000006A (Bad password)
+
+Event 2
+Time: 12/18/2026 01:46:56
+Account: SOC-LabUser
+Logon Type: 2 (Interactive)
+Status: 0xC000006D
+SubStatus: 0xC000006A (Bad password)
+
+Assessment:
+Two failed interactive logon attempts were recorded.
+The cause of the SOC-LabUser attempt is unconfirmed.

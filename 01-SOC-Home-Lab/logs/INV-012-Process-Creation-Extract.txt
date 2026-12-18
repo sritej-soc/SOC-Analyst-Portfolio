@@ -1,0 +1,18 @@
+INV-012 | WINDOWS PROCESS CREATION
+Source: Windows Security Event ID 4688
+
+Observed process:
+sppsvc.exe
+Path: C:\Windows\System32\sppsvc.exe
+
+Creator security context:
+SID: S-1-5-18 (SYSTEM)
+Account: WIN-6PLRQ0T7QRR$
+
+Token elevation:
+TokenElevationTypeDefault (1)
+
+Assessment:
+This record shows a process created under the SYSTEM
+security context. The event alone does not establish
+malicious execution.

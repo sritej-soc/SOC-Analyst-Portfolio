@@ -1,0 +1,17 @@
+INV-012 | POWERSHELL SCRIPT BLOCK EVIDENCE
+Source: Windows PowerShell Event ID 4104
+
+Timestamp: 12/18/2026 03:49:39
+
+Observed script content:
+Windows networking CIM module code.
+
+Referenced classes:
+MSFT_NetAdapterUroSettingData
+MSFT_NetAdapterUsoSettingData
+
+Assessment:
+The captured content appears consistent with
+Windows networking module code.
+No malicious command is established by
+these script-block excerpts alone.
