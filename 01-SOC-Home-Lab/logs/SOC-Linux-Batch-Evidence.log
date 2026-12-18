@@ -1,0 +1,184 @@
+2026-12-12T10:21:13.370244+00:00 monkey-pirate passwd[958]: password for 'monkey-god' changed by 'root'
+2026-12-12T10:21:13.370355+00:00 monkey-pirate sshd[1004]: Server listening on 0.0.0.0 port 22.
+2026-12-12T10:21:13.370356+00:00 monkey-pirate sshd[1004]: Server listening on :: port 22.
+2026-12-12T10:23:34.903530+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-12T10:23:34.905505+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/tty1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/apt update
+2026-12-12T10:23:37.643599+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-12T10:23:37.647457+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-12T10:23:37.647532+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/tty1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/apt install openssh-server -y
+2026-12-12T10:23:38.039524+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-12T10:24:18.035248+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-12T10:24:18.036380+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/tty1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/systemctl enable --now ssh
+2026-12-12T10:24:18.472874+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-12T10:26:50.788710+00:00 monkey-pirate sshd-session[1751]: Accepted password for monkey-god from 192.168.64.1 port 49187 ssh2
+2026-12-12T10:26:50.795823+00:00 monkey-pirate sshd-session[1751]: pam_unix(sshd:session): session opened for user monkey-god(uid=1000) by monkey-god(uid=0)
+2026-12-12T10:30:14.828383+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-12T10:30:14.829011+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/apt update
+2026-12-12T10:30:17.464230+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-12T10:30:17.467874+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-12T10:30:17.467935+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/apt upgrade -y
+2026-12-12T10:31:54.825142+00:00 monkey-pirate sshd[1004]: Received signal 15; terminating.
+2026-12-12T10:31:54.893619+00:00 monkey-pirate sshd[24878]: Server listening on 0.0.0.0 port 22.
+2026-12-12T10:31:54.893726+00:00 monkey-pirate sshd[24878]: Server listening on :: port 22.
+2026-12-12T10:31:57.423172+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-12T10:34:12.713029+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-12T10:34:12.715928+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/apt install -y curl wget git nano vim net-tools iproute2 dnsutils traceroute whois nmap tcpdump tshark python3 python3-pip python3-venv htop tree unzip
+2026-12-12T10:41:10.894865+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-12T10:42:44.142057+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-12T10:42:44.145631+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/apt install -y wireshark
+2026-12-12T10:45:11.566788+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-14T07:03:13.498722+00:00 monkey-pirate sshd[998]: Server listening on 0.0.0.0 port 22.
+2026-12-14T07:03:13.498723+00:00 monkey-pirate sshd[998]: Server listening on :: port 22.
+2026-12-18T05:00:54.494765+00:00 monkey-pirate sshd[1016]: Server listening on 0.0.0.0 port 22.
+2026-12-18T05:00:54.494769+00:00 monkey-pirate sshd[1016]: Server listening on :: port 22.
+2026-12-18T05:23:27.058968+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T05:23:27.063493+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/tty1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/systemctl status ssh
+2026-12-18T05:23:27.082605+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T05:24:07.545812+00:00 monkey-pirate sshd-session[2211]: Accepted password for monkey-god from 192.168.64.1 port 49473 ssh2
+2026-12-18T05:24:07.547527+00:00 monkey-pirate sshd-session[2211]: pam_unix(sshd:session): session opened for user monkey-god(uid=1000) by monkey-god(uid=0)
+2026-12-18T05:26:37.232432+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T05:26:37.238201+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh --since today
+2026-12-18T05:26:52.768491+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T05:26:55.594307+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T05:26:55.594611+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/tail -n 20 /var/log/auth.log
+2026-12-18T05:26:55.604510+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T05:29:05.473947+00:00 monkey-pirate sshd-session[2330]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.1  user=monkey-god
+2026-12-18T05:29:07.301161+00:00 monkey-pirate sshd-session[2330]: Failed password for monkey-god from 192.168.64.1 port 49475 ssh2
+2026-12-18T05:29:13.984977+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T05:29:13.985872+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/grep -i Failed password /var/log/auth.log
+2026-12-18T05:29:13.988905+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T05:31:04.428484+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T05:31:04.432627+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/cp /var/log/auth.log /tmp/INV-009-Linux-Auth.log
+2026-12-18T05:31:04.432724+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T05:31:05.865823+00:00 monkey-pirate sshd[1016]: Timeout before authentication for connection from 192.168.64.1 to 192.168.64.4, pid = 2330
+2026-12-18T05:32:51.482843+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T05:32:51.487559+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/grep -i Failed password /var/log/auth.log
+2026-12-18T05:32:51.490749+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T05:36:12.122697+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T05:36:12.138919+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/cp /tmp/INV-009-Linux-Auth.log /home/monkey-god/INV-009-Linux-Auth.log
+2026-12-18T05:36:12.139055+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T05:36:12.147090+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T05:36:12.147274+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/chown monkey-god:monkey-god /home/monkey-god/INV-009-Linux-Auth.log
+2026-12-18T05:36:12.153836+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T05:38:09.212065+00:00 monkey-pirate sshd-session[2270]: Received disconnect from 192.168.64.1 port 49473:11: disconnected by user
+2026-12-18T05:38:09.229688+00:00 monkey-pirate sshd-session[2270]: Disconnected from user monkey-god 192.168.64.1 port 49473
+2026-12-18T05:38:09.232160+00:00 monkey-pirate sshd-session[2211]: pam_unix(sshd:session): session closed for user monkey-god
+2026-12-18T05:38:09.242308+00:00 monkey-pirate sshd-session[2211]: syslogin_perform_logout: logout() returned an error
+2026-12-18T05:38:37.071289+00:00 monkey-pirate sshd-session[2391]: Accepted password for monkey-god from 192.168.64.1 port 49477 ssh2
+2026-12-18T05:38:37.073097+00:00 monkey-pirate sshd-session[2391]: pam_unix(sshd:session): session opened for user monkey-god(uid=1000) by monkey-god(uid=0)
+2026-12-18T05:39:48.238777+00:00 monkey-pirate sshd-session[2477]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.1  user=monkey-god
+2026-12-18T05:39:49.719744+00:00 monkey-pirate sshd-session[2477]: Failed password for monkey-god from 192.168.64.1 port 49479 ssh2
+2026-12-18T05:40:25.809825+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T05:40:25.810705+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/grep Failed password /var/log/auth.log
+2026-12-18T05:40:25.814594+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T05:41:20.692542+00:00 monkey-pirate sshd[1016]: Timeout before authentication for connection from 192.168.64.1 to 192.168.64.4, pid = 2477
+2026-12-18T05:41:59.444127+00:00 monkey-pirate sshd-session[2496]: Accepted password for monkey-god from 192.168.64.1 port 49480 ssh2
+2026-12-18T05:41:59.445814+00:00 monkey-pirate sshd-session[2496]: pam_unix(sshd:session): session opened for user monkey-god(uid=1000) by monkey-god(uid=0)
+2026-12-18T05:42:48.418364+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T05:42:48.422192+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/grep Accepted password /var/log/auth.log
+2026-12-18T05:42:48.422556+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T05:44:41.457012+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T05:44:41.461320+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/grep -E Failed password|Accepted password /var/log/auth.log
+2026-12-18T05:44:41.464066+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T05:47:09.060118+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T05:47:09.069834+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/cp /var/log/auth.log /tmp/INV-009-Linux-Auth.log
+2026-12-18T05:47:09.069922+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T05:47:09.075407+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T05:47:09.075559+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/cp /tmp/INV-009-Linux-Auth.log /home/monkey-god/INV-009-Linux-Auth.log
+2026-12-18T05:47:09.077524+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T05:47:09.083069+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T05:47:09.083161+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/chown monkey-god:monkey-god /home/monkey-god/INV-009-Linux-Auth.log
+2026-12-18T05:47:09.086958+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T05:48:49.009363+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T05:48:49.017621+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/cp /var/log/auth.log /tmp/INV-009-Linux-Auth.log
+2026-12-18T05:48:49.017827+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T05:48:53.439339+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T05:48:53.439627+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/cp /tmp/INV-009-Linux-Auth.log /home/monkey-god/INV-009-Linux-Auth.log
+2026-12-18T05:48:53.443544+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T05:48:57.521571+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T05:48:57.522648+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/chown monkey-god:monkey-god /home/monkey-god/INV-009-Linux-Auth.log
+2026-12-18T05:48:57.533168+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T06:01:17.269924+00:00 monkey-pirate sshd[987]: Server listening on 0.0.0.0 port 22.
+2026-12-18T06:01:17.269926+00:00 monkey-pirate sshd[987]: Server listening on :: port 22.
+2026-12-18T06:01:39.909053+00:00 monkey-pirate sshd-session[1327]: Accepted password for monkey-god from 192.168.64.1 port 49485 ssh2
+2026-12-18T06:01:39.910411+00:00 monkey-pirate sshd-session[1327]: pam_unix(sshd:session): session opened for user monkey-god(uid=1000) by monkey-god(uid=0)
+2026-12-18T06:01:52.876138+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T06:01:52.876298+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/grep -E Failed password|Accepted password /var/log/auth.log
+2026-12-18T06:01:52.879673+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T06:02:05.943198+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T06:02:05.943458+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/grep -E Failed password|Accepted password /var/log/auth.log
+2026-12-18T06:02:05.946785+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T06:03:31.372943+00:00 monkey-pirate sshd-session[1435]: Accepted password for monkey-god from 192.168.64.4 port 52356 ssh2
+2026-12-18T06:03:31.375531+00:00 monkey-pirate sshd-session[1435]: pam_unix(sshd:session): session opened for user monkey-god(uid=1000) by monkey-god(uid=0)
+2026-12-18T06:03:31.603799+00:00 monkey-pirate sshd-session[1493]: Received disconnect from 192.168.64.4 port 52356:11: disconnected by user
+2026-12-18T06:03:31.603999+00:00 monkey-pirate sshd-session[1493]: Disconnected from user monkey-god 192.168.64.4 port 52356
+2026-12-18T06:03:31.604039+00:00 monkey-pirate sshd-session[1435]: pam_unix(sshd:session): session closed for user monkey-god
+2026-12-18T06:04:46.863250+00:00 monkey-pirate sshd-session[1497]: Accepted password for monkey-god from 192.168.64.1 port 49487 ssh2
+2026-12-18T06:04:46.864985+00:00 monkey-pirate sshd-session[1497]: pam_unix(sshd:session): session opened for user monkey-god(uid=1000) by monkey-god(uid=0)
+2026-12-18T06:04:47.097265+00:00 monkey-pirate sshd-session[1555]: Received disconnect from 192.168.64.1 port 49487:11: disconnected by user
+2026-12-18T06:04:47.097542+00:00 monkey-pirate sshd-session[1555]: Disconnected from user monkey-god 192.168.64.1 port 49487
+2026-12-18T06:04:47.097575+00:00 monkey-pirate sshd-session[1497]: pam_unix(sshd:session): session closed for user monkey-god
+2026-12-18T06:08:05.412955+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T06:08:05.414451+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/grep sudo: /var/log/auth.log
+2026-12-18T06:08:05.415300+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T06:08:33.112512+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T06:08:33.118691+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/touch /root/SOC-PRIVILEGE-TEST.txt
+2026-12-18T06:08:33.127527+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T06:08:38.547619+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T06:08:38.549413+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/grep SOC-PRIVILEGE-TEST /var/log/auth.log
+2026-12-18T06:08:38.562494+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T06:08:51.642183+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T06:08:51.644040+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/0 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/grep COMMAND= /var/log/auth.log
+2026-12-18T06:08:51.646396+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T06:09:59.320827+00:00 monkey-pirate sshd-session[1597]: Accepted password for monkey-god from 127.0.0.1 port 35406 ssh2
+2026-12-18T06:09:59.323067+00:00 monkey-pirate sshd-session[1597]: pam_unix(sshd:session): session opened for user monkey-god(uid=1000) by monkey-god(uid=0)
+2026-12-18T06:10:13.326566+00:00 monkey-pirate sshd-session[1684]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=monkey-god
+2026-12-18T06:10:15.373064+00:00 monkey-pirate sshd-session[1684]: Failed password for monkey-god from 127.0.0.1 port 38818 ssh2
+2026-12-18T06:10:24.585782+00:00 monkey-pirate sshd-session[1684]: Failed password for monkey-god from 127.0.0.1 port 38818 ssh2
+2026-12-18T06:10:30.854452+00:00 monkey-pirate sshd-session[1684]: Accepted password for monkey-god from 127.0.0.1 port 38818 ssh2
+2026-12-18T06:10:30.856142+00:00 monkey-pirate sshd-session[1684]: pam_unix(sshd:session): session opened for user monkey-god(uid=1000) by monkey-god(uid=0)
+2026-12-18T06:10:35.755734+00:00 monkey-pirate sshd-session[1684]: syslogin_perform_logout: logout() returned an error
+2026-12-18T06:10:35.756484+00:00 monkey-pirate sshd-session[1741]: Received disconnect from 127.0.0.1 port 38818:11: disconnected by user
+2026-12-18T06:10:35.757735+00:00 monkey-pirate sshd-session[1741]: Disconnected from user monkey-god 127.0.0.1 port 38818
+2026-12-18T06:10:35.757822+00:00 monkey-pirate sshd-session[1684]: pam_unix(sshd:session): session closed for user monkey-god
+2026-12-18T06:10:48.901880+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T06:10:48.902518+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/sbin/useradd -m soc_labuser
+2026-12-18T06:10:48.923026+00:00 monkey-pirate useradd[1777]: new group: name=soc_labuser, GID=1001
+2026-12-18T06:10:48.923341+00:00 monkey-pirate useradd[1777]: new user: name=soc_labuser, UID=1001, GID=1001, home=/home/soc_labuser, shell=/bin/sh, from=/dev/pts/2
+2026-12-18T06:10:48.936897+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T06:10:48.941855+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T06:10:48.941991+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/sbin/usermod -aG sudo soc_labuser
+2026-12-18T06:10:48.945718+00:00 monkey-pirate usermod[1787]: add 'soc_labuser' to group 'sudo'
+2026-12-18T06:10:48.945794+00:00 monkey-pirate usermod[1787]: add 'soc_labuser' to shadow group 'sudo'
+2026-12-18T06:10:48.949043+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T06:10:48.953559+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T06:10:48.953714+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/gpasswd -d soc_labuser sudo
+2026-12-18T06:10:48.959760+00:00 monkey-pirate gpasswd[1797]: user soc_labuser removed by root from group sudo
+2026-12-18T06:10:48.960012+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T06:10:48.964053+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T06:10:48.964134+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/passwd -l soc_labuser
+2026-12-18T06:10:48.968332+00:00 monkey-pirate passwd[1806]: password for 'soc_labuser' changed by 'root'
+2026-12-18T06:10:48.968548+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T06:10:48.972976+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T06:10:48.973049+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/passwd -u soc_labuser
+2026-12-18T06:10:48.974701+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T06:10:48.978568+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T06:10:48.978658+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/touch /root/SOC-LAB-TEST.txt
+2026-12-18T06:10:48.981021+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T06:10:48.984393+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T06:10:48.984462+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/id 
+2026-12-18T06:10:48.985949+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T06:10:48.989516+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T06:10:48.989631+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/whoami 
+2026-12-18T06:10:48.991285+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T06:10:48.994590+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T06:10:48.994673+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/sbin/userdel -r soc_labuser
+2026-12-18T06:10:49.001904+00:00 monkey-pirate userdel[1840]: delete user 'soc_labuser'
+2026-12-18T06:10:49.002396+00:00 monkey-pirate userdel[1840]: removed group 'soc_labuser' owned by 'soc_labuser'
+2026-12-18T06:10:49.002449+00:00 monkey-pirate userdel[1840]: removed shadow group 'soc_labuser' owned by 'soc_labuser'
+2026-12-18T06:10:49.010595+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T06:10:49.014133+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T06:10:49.014190+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/rm -f /root/SOC-LAB-TEST.txt
+2026-12-18T06:10:49.014892+00:00 monkey-pirate sudo: pam_unix(sudo:session): session closed for user root
+2026-12-18T06:10:57.976239+00:00 monkey-pirate sudo: pam_unix(sudo:session): session opened for user root(uid=0) by monkey-god(uid=1000)
+2026-12-18T06:10:57.976465+00:00 monkey-pirate sudo: monkey-god : TTY=/dev/pts/1 ; PWD=/home/monkey-god ; USER=root ; COMMAND=/usr/bin/grep -E sshd|sudo:|useradd|usermod|gpasswd|passwd|userdel /var/log/auth.log
