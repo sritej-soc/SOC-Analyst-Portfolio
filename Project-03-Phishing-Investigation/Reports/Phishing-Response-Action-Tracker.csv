@@ -1,0 +1,9 @@
+Incident_ID,Action,Responsible_Team,Priority,Status,Notes
+PHISH-2026-001,Validate original email,Email Security,L1,Pending,Synthetic scenario; no production mailbox access
+PHISH-2026-001,Determine message delivery scope,Email Security,L2,Pending,Check original mail gateway telemetry
+PHISH-2026-001,Confirm whether recipient clicked URL,SOC L2,High,Pending,No user interaction evidence available
+PHISH-2026-001,Investigate possible credential exposure,Identity Team,High,Pending,Only if user interaction is established
+PHISH-2026-001,Obtain and analyse original attachment,Endpoint Security,L2,Pending,Metadata only; no real attachment supplied
+PHISH-2026-001,Search for related email messages,Email Security,L2,Pending,Search by validated indicators
+PHISH-2026-001,Assess URL or domain blocking,Security Operations,L2,Pending,Only after validation and authorisation
+PHISH-2026-001,Record final incident disposition,SOC L2,Medium,Pending,Await investigation results

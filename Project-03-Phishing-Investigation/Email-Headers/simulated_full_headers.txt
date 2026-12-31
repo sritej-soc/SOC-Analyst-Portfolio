@@ -1,0 +1,21 @@
+SIMULATED EMAIL HEADER EVIDENCE
+TRAINING DATA ONLY — NOT A REAL EMAIL DELIVERY RECORD
+
+From: Microsoft Security <security-alert@micros0ft-support.example>
+To: john.doe@example.com
+Reply-To: account-recovery@external-mail.example
+Return-Path: <bounce@external-mail.example>
+Subject: Urgent: Your Microsoft 365 Account Will Be Suspended
+Date: Thu, 31 Dec 2026 09:15:00 +0000
+Message-ID: <training-001@micros0ft-support.example>
+
+Received: from mail.external-mail.example (192.0.2.25)
+ by mail.example.net with ESMTP;
+ Thu, 31 Dec 2026 09:15:05 +0000
+
+Authentication-Results: mail.example.net;
+ spf=fail smtp.mailfrom=external-mail.example;
+ dkim=fail header.d=micros0ft-support.example;
+ dmarc=fail header.from=micros0ft-support.example
+
+X-Mailer: Synthetic Training Mailer

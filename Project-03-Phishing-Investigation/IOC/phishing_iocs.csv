@@ -1,0 +1,7 @@
+Type,Indicator,Source,Assessment,Environment
+Email Address,security-alert@micros0ft-support.example,Email From Header,Suspicious,TRAINING
+Email Address,account-recovery@external-mail.example,Reply-To Header,Suspicious,TRAINING
+Domain,micros0ft-support.example,Email Sender Domain,Potential Lookalike,TRAINING
+Domain,external-mail.example,Reply-To Domain,Requires Investigation,TRAINING
+URL,https://login-micros0ft-support.example/verify,Email Body,Suspicious,TRAINING
+IP Address,192.0.2.25,Simulated Received Header,Documentation Address,TRAINING

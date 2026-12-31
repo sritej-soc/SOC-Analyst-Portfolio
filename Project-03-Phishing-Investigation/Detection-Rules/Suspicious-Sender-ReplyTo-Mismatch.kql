@@ -1,0 +1,22 @@
+// Detection: Sender and Reply-To domain mismatch
+// Platform: Microsoft Defender XDR Advanced Hunting
+// Purpose: Identify messages where the reply destination
+// uses a different domain from the visible sender.
+
+EmailEvents
+| extend SenderDomain = tostring(split(SenderFromAddress, "@")[1])
+| extend MailFromDomain = tostring(split(SenderMailFromAddress, "@")[1])
+| where isnotempty(SenderDomain)
+| where isnotempty(MailFromDomain)
+| where SenderDomain != MailFromDomain
+| project Timestamp,
+          NetworkMessageId,
+          SenderFromAddress,
+          SenderMailFromAddress,
+          RecipientEmailAddress,
+          Subject,
+          SenderDomain,
+          MailFromDomain,
+          DeliveryAction,
+          DeliveryLocation
+| order by Timestamp desc

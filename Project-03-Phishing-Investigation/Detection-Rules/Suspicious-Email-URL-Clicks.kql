@@ -1,0 +1,16 @@
+// Detection: User interaction with a suspicious email URL
+// Platform: Microsoft Defender XDR Advanced Hunting
+// Purpose: Correlate email URL clicks with suspicious URL keywords.
+
+UrlClickEvents
+| extend LowerURL = tolower(Url)
+| where LowerURL contains "login"
+    or LowerURL contains "verify"
+    or LowerURL contains "password"
+| project Timestamp,
+          AccountUpn,
+          Url,
+          ActionType,
+          NetworkMessageId,
+          Workload
+| order by Timestamp desc

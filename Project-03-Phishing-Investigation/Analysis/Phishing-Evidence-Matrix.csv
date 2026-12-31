@@ -1,0 +1,9 @@
+Evidence Category,Observation,Source,Assessment
+Sender Identity,Lookalike sender domain,Email header,Suspicious
+Reply Destination,Different Reply-To domain,Email header,Suspicious
+SPF,Simulated FAIL,Authentication Results,Suspicious
+DKIM,Simulated FAIL,Authentication Results,Suspicious
+DMARC,Simulated FAIL,Authentication Results,Suspicious
+URL,Character substitution in hostname,Email body,Potential impersonation
+Attachment,Verification-themed ZIP archive,Attachment metadata,Requires investigation
+Email Body,Urgency and account suspension threat,Email body,Social engineering indicators

@@ -1,0 +1,18 @@
+// Detection: Suspicious URLs found in email
+// Platform: Microsoft Defender XDR Advanced Hunting
+// Purpose: Identify URLs containing suspicious account-verification
+// or credential-related wording.
+
+EmailUrlInfo
+| extend LowerURL = tolower(Url)
+| where LowerURL contains "login"
+    or LowerURL contains "verify"
+    or LowerURL contains "password"
+    or LowerURL contains "account"
+    or LowerURL contains "security"
+| project Timestamp,
+          NetworkMessageId,
+          Url,
+          UrlDomain,
+          UrlLocation
+| order by Timestamp desc

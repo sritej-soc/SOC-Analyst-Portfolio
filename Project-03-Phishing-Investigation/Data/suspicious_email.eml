@@ -1,0 +1,25 @@
+From: Microsoft Security <security-alert@micros0ft-support.example>
+To: john.doe@example.com
+Reply-To: account-recovery@external-mail.example
+Subject: Urgent: Your Microsoft 365 Account Will Be Suspended
+Date: Thu, 31 Dec 2026 09:15:00 +0000
+Message-ID: <training-001@micros0ft-support.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Dear John,
+
+We detected unusual activity associated with your Microsoft 365 account.
+
+Your account may be suspended unless you verify your identity immediately.
+
+Review your account security here:
+
+https://login-micros0ft-support.example/verify
+
+Failure to complete verification may result in restricted account access.
+
+Regards,
+Microsoft Account Security Team
+
+This is a synthetic training email created for a cybersecurity portfolio project.

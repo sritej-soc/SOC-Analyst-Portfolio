@@ -1,0 +1,17 @@
+// Detection: Email authentication failures
+// Platform: Microsoft Defender XDR Advanced Hunting
+// Purpose: Identify email messages with SPF, DKIM or DMARC failures.
+
+EmailEvents
+| extend AuthDetails = tostring(AuthenticationDetails)
+| where AuthDetails contains "fail"
+| project Timestamp,
+          NetworkMessageId,
+          SenderFromAddress,
+          SenderMailFromAddress,
+          RecipientEmailAddress,
+          Subject,
+          AuthenticationDetails,
+          DeliveryAction,
+          DeliveryLocation
+| order by Timestamp desc

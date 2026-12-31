@@ -1,0 +1,19 @@
+// Detection: Similar email sent to multiple recipients
+// Platform: Microsoft Defender XDR Advanced Hunting
+// Purpose: Identify sender and subject combinations
+// reaching multiple recipients within a one-hour window.
+
+EmailEvents
+| summarize
+    RecipientCount = dcount(RecipientEmailAddress),
+    Recipients = make_set(RecipientEmailAddress),
+    MessageCount = count()
+    by SenderFromAddress, Subject, bin(Timestamp, 1h)
+| where RecipientCount >= 3
+| project Timestamp,
+          SenderFromAddress,
+          Subject,
+          RecipientCount,
+          MessageCount,
+          Recipients
+| order by RecipientCount desc
