@@ -1,0 +1,13 @@
+Timestamp,Source,Host,User,Event_Type,Event_Detail,Assessment
+2026-12-31T09:00:00Z,Application,WEB-APP-01,Unknown,HTTP_Request,Suspicious request containing a JNDI lookup pattern,Investigation Lead
+2026-12-31T09:00:04Z,Network,WEB-APP-01,Unknown,Outbound_Connection,Unexpected outbound LDAP connection to 192.0.2.80:389,Investigation Lead
+2026-12-31T09:00:09Z,Endpoint,WEB-APP-01,svc_web,Process_Creation,java.exe spawned powershell.exe,Investigation Lead
+2026-12-31T09:00:15Z,Endpoint,WEB-APP-01,svc_web,PowerShell_Execution,PowerShell executed a simulated download command,Investigation Lead
+2026-12-31T09:00:22Z,File,WEB-APP-01,svc_web,File_Creation,update.tmp created in application temporary directory,Investigation Lead
+2026-12-31T09:01:10Z,Endpoint,WEB-APP-01,svc_web,Process_Creation,update.tmp launched as a simulated process,Investigation Lead
+2026-12-31T09:04:00Z,Identity,WEB-APP-01,admin,Authentication,Successful privileged logon from an unusual source,Investigation Lead
+2026-12-31T09:05:00Z,Identity,DC-01,admin,Authentication,Privileged account authenticated to domain controller,Investigation Lead
+2026-12-31T09:06:00Z,Endpoint,DC-01,admin,Account_Change,New privileged domain account created,Investigation Lead
+2026-12-31T09:08:00Z,Network,WEB-APP-01,svc_web,Outbound_Connection,Unexpected outbound HTTPS connection to 192.0.2.81:443,Investigation Lead
+2026-12-31T09:10:00Z,Endpoint,WEB-APP-01,svc_web,Process_Creation,ngrok.exe execution observed,Investigation Lead
+2026-12-31T09:12:00Z,Endpoint,WEB-APP-01,svc_web,Resource_Activity,Unusual sustained CPU activity associated with an unknown process,Investigation Lead

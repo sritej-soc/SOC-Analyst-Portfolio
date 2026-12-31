@@ -1,0 +1,9 @@
+// Hunt: Remote interactive logons for lateral movement investigation
+// ATT&CK: T1021.001
+DeviceLogonEvents
+| where Timestamp > ago(7d)
+| where LogonType =~ "RemoteInteractive"
+| project Timestamp, DeviceName, AccountDomain, AccountName,
+          ActionType, LogonType, RemoteIP, RemoteDeviceName,
+          IsLocalAdmin, FailureReason
+| order by Timestamp desc

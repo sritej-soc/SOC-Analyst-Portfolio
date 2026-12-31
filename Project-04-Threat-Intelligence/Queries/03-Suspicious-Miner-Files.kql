@@ -1,0 +1,12 @@
+// Hunt: Files with names associated with cryptocurrency mining
+// ATT&CK: T1496.001 - Compute Hijacking
+
+DeviceFileEvents
+| where Timestamp > ago(30d)
+| where FileName contains "xmrig"
+    or FileName contains "miner"
+    or FileName contains "mining"
+| project Timestamp, DeviceName, ActionType, FileName,
+          FolderPath, SHA1, SHA256, InitiatingProcessFileName,
+          InitiatingProcessCommandLine
+| order by Timestamp desc

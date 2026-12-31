@@ -1,0 +1,2 @@
+Case_ID,Status,Owner,Priority,Last_Action,Next_Action,Closure_Condition
+TI-LOG4-001,Escalated,SOC L2,P1,L1 evidence correlation and handover,L2 validation of exploitation and scope,Close only after investigation and documented disposition

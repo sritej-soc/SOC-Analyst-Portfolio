@@ -1,0 +1,7 @@
+Record_ID,Intelligence_Item,Recipient,Reason_for_Sharing,Required_Action,Delivery_Channel,Status
+DIS-001,Log4Shell Threat Intelligence Brief,SOC L1 Analysts,Support monitoring and initial triage,Review detection opportunities and escalation criteria,Internal SOC Knowledge Base,Prepared
+DIS-002,Log4Shell Threat Intelligence Brief,SOC L2 and Incident Response,Support deeper investigation,Review exploitation behaviours and investigation leads,Internal SOC Knowledge Base,Prepared
+DIS-003,Log4Shell Vulnerability Advisory,Application Teams,Identify vulnerable application dependencies,Validate versions and plan remediation,Security Advisory,Prepared
+DIS-004,Log4Shell Vulnerability Advisory,Infrastructure Teams,Identify exposed and vulnerable systems,Validate assets and coordinate remediation,Security Advisory,Prepared
+DIS-005,Remediation Tracker,Vulnerability Management,Track asset-level remediation,Assign owners and verify completion,Remediation Tracking System,Prepared
+DIS-006,Executive Management Summary,Security Management,Communicate risk and operational priorities,Review risk and remediation status,Management Report,Prepared

@@ -14,41 +14,77 @@ This portfolio documents my lab work, investigation methodology, evidence, detec
 
 ### Project 01 — SOC Monitoring and Incident Investigation
 
-**Status: Initial local simulation published**
+**Status: Published**
 
-A local SOC workflow simulation using synthetic Windows Security events. The project demonstrates how an L1 analyst can identify repeated authentication failures followed by a successful login, review the related evidence, create a simulated alert, and document investigation and escalation.
+A local SOC workflow simulation using synthetic Windows Security events. Demonstrates authentication-failure analysis, alert creation, investigation, escalation and reporting.
 
 **Topics and deliverables**
-- Synthetic Windows Security event dataset (including Event IDs 4625 and 4624).
-- Microsoft Sentinel-compatible KQL detection and investigation queries.
-- Local Python detection simulation and JSON alert output.
+- Synthetic Windows Security event dataset.
+- Microsoft Sentinel-compatible KQL queries.
+- Python detection simulation and JSON alert.
 - Alert acknowledgement workflow.
-- Incident report, L2 escalation report, and shift handover.
-- SOC metrics and client reporting examples.
-- Simulated log-source health checks and onboarding documentation.
-- MITRE ATT&CK mapping for potential brute-force and valid-account activity.
+- Incident and L2 escalation reports.
+- Shift handover and SOC metrics.
+- Simulated health checks and onboarding documentation.
 
 [Open Project 01](./Project-01-SOC-Monitoring/)
 
-**Scope note:** This project uses synthetic data. The KQL files are authored for Microsoft Sentinel but have not been executed in a live Sentinel workspace. The Python detection and health-check scripts run locally; they are not a production SIEM or real log-ingestion service.
-
 ### Project 02 — Windows Endpoint Security Investigation
 
-**Planned**
+**Status: Published**
 
-A controlled endpoint investigation covering Windows security telemetry, process execution, PowerShell activity, suspicious behaviour indicators, event correlation, investigation timelines, and reporting.
+A simulated endpoint investigation covering suspicious PowerShell execution, process relationships, file creation, registry persistence, network activity and evidence correlation.
+
+**Topics and deliverables**
+- Synthetic Windows and Sysmon-style telemetry.
+- Process tree and timeline analysis.
+- PowerShell investigation.
+- Persistence investigation.
+- MITRE ATT&CK mapping.
+- Defender XDR hunting queries.
+- Incident and L2 escalation reports.
+
+[Open Project 02](./Project-02-Windows-Endpoint-Investigation/)
 
 ### Project 03 — Phishing Email Investigation and Response
 
-**Planned**
+**Status: Published**
 
-A defensive email investigation covering message-header review, sender and domain analysis, URL and attachment triage, indicators of compromise, user impact assessment, and response recommendations.
+A simulated phishing investigation covering email headers, sender identity, suspicious URLs, attachment metadata, social engineering, IOC assessment and response planning.
+
+**Topics and deliverables**
+- Email-header analysis.
+- Sender and Reply-To investigation.
+- URL and domain triage.
+- Attachment metadata assessment.
+- IOC register.
+- Email detection queries.
+- Evidence correlation and incident reporting.
+- L2 escalation and response playbook.
+
+[Open Project 03](./Project-03-Phishing-Investigation/)
 
 ### Project 04 — Threat Intelligence and Vulnerability Advisory
 
-**Planned**
+**Status: Prepared for publication**
 
-A threat-intelligence workflow covering vulnerability research, CVE and CISA KEV review, threat-actor and campaign research, IOC analysis, MITRE ATT&CK mapping, detection guidance, and mitigation recommendations.
+A Log4Shell (CVE-2021-44228) case study demonstrating vulnerability research, CISA KEV assessment, asset prioritisation, threat campaign research, IOC analysis, ATT&CK mapping and detection engineering.
+
+**Topics and deliverables**
+- CVE, CVSS, CWE and CPE research.
+- CISA Known Exploited Vulnerabilities assessment.
+- Fictional enterprise asset inventory.
+- Automated vulnerability assessment using Python.
+- IOC assessment and threat campaign profile.
+- MITRE ATT&CK mapping.
+- Five Microsoft Defender XDR KQL hunting queries.
+- Multi-source synthetic evidence correlation.
+- SOC L1 investigation and L2 escalation.
+- Remediation tracker and verification plan.
+- Threat intelligence brief and vulnerability advisory.
+- Executive management summary.
+
+[Open Project 04](./Project-04-Threat-Intelligence/)
 
 ## Investigation Approach
 
@@ -64,16 +100,18 @@ For each lab, I aim to:
 
 ## Tools and Technologies
 
-Tools used or explored across the portfolio include Python, Windows Event Logs, Sysmon, PowerShell, Linux authentication logs, KQL, MITRE ATT&CK, CSV, JSON, Git, and GitHub. Additional tools will be listed in each project only when actually used.
+Tools used or explored across the portfolio include Python, Windows Event Logs, Sysmon, PowerShell, Linux authentication logs, KQL, MITRE ATT&CK, CSV, JSON, Git and GitHub.
+
+Additional tools are listed in individual projects only when actually used.
 
 ## Evidence and Accuracy
 
-- Lab data is synthetic or generated in a controlled environment and is labelled accordingly.
+- Lab data is synthetic or generated in a controlled environment and labelled accordingly.
 - Reserved documentation IP addresses are not represented as real attacker infrastructure.
-- Queries are distinguished from queries that have actually been executed.
+- Authored queries are distinguished from queries executed in live environments.
 - Simulated workflows are not represented as production integrations.
 - Investigation conclusions are limited to the evidence available.
 
 ## Portfolio Goal
 
-To demonstrate foundational SOC Analyst L1 capabilities through repeatable labs, structured alert triage, evidence-based investigation, accurate documentation, and clear communication.
+To demonstrate foundational SOC Analyst L1 capabilities through repeatable labs, structured alert triage, evidence-based investigation, accurate documentation and clear communication.

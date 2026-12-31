@@ -1,0 +1,7 @@
+Indicator_ID,CVE_ID,Indicator_Type,Indicator,Description,Source,Confidence,Environment,Assessment
+LOG4-001,CVE-2021-44228,Behavioural,Unexpected outbound LDAP from Java application,Investigate unusual LDAP connections from Log4j-dependent applications,CISA Joint Advisory,High,Training,Detection Lead
+LOG4-002,CVE-2021-44228,Behavioural,Unexpected outbound RMI activity,Investigate unexpected RMI-related connections from vulnerable application servers,CISA Joint Advisory,High,Training,Detection Lead
+LOG4-003,CVE-2021-44228,Behavioural,Suspicious JNDI lookup activity,Review application logs for suspicious JNDI lookup interactions,CERT-In Advisory,High,Training,Detection Lead
+LOG4-004,CVE-2021-44228,Behavioural,Unexpected configuration modification,Review unexplained configuration changes on potentially affected systems,CISA Joint Advisory,Medium,Training,Detection Lead
+LOG4-005,CVE-2021-44228,Behavioural,Unexpected process execution by Java application,Investigate unusual child processes and post-exploitation activity,CISA Joint Advisory,Medium,Training,Hunting Lead
+LOG4-006,CVE-2021-44228,Asset Indicator,Vulnerable log4j-core component,Identify affected component versions in software inventory,Apache and NVD,High,Training,Vulnerability Indicator

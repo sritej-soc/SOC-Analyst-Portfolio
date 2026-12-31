@@ -1,0 +1,13 @@
+Tactic,Technique,Technique_ID,Reported_Behaviour,Evidence_Source,Potential_Telemetry,Analyst_Action
+Initial Access,Exploit Public-Facing Application,T1190,Log4Shell exploitation of unpatched VMware Horizon, CISA-FBI AA22-320A,Application logs and vulnerability inventory,Validate exposure and inspect suspicious requests
+Execution,PowerShell,T1059.001,PowerShell payload execution,CISA-FBI AA22-320A,PowerShell logs and process telemetry,Review command line and parent-child process relationships
+Defense Evasion,Impair Defenses,T1562.001,Windows Defender exclusion and disabling,CISA-FBI AA22-320A,Defender configuration events and EDR alerts,Validate security setting changes
+Command and Control,Ingress Tool Transfer,T1105,Payload and tool downloads,CISA-FBI AA22-320A,Proxy firewall DNS and endpoint telemetry,Investigate unexpected downloads
+Defense Evasion,Indicator Removal: File Deletion,T1070.004,PowerShell script deletion,CISA-FBI AA22-320A,File telemetry and EDR events,Review file creation and deletion sequence
+Persistence,Create Account: Local Account,T1136.001,Local account creation,CISA-FBI AA22-320A,Windows Security account-management events,Validate account creation and owner
+Persistence,Scheduled Task/Job: Scheduled Task,T1053.005,Scheduled task used to execute payload,CISA-FBI AA22-320A,Task Scheduler and process telemetry,Inspect task action trigger and account
+Lateral Movement,Remote Services: Remote Desktop Protocol,T1021.001,RDP used to access other hosts,CISA-FBI AA22-320A,Windows logon and RDP telemetry,Correlate source and destination hosts
+Defense Evasion,Valid Accounts: Default Accounts,T1078.001,DefaultAccount used for access,CISA-FBI AA22-320A,Windows authentication logs,Validate account legitimacy and activity
+Persistence,Create Account: Domain Account,T1136.002,Rogue domain administrator account created,CISA-FBI AA22-320A,Domain controller account-management events,Escalate and validate privileged account creation
+Command and Control,Proxy,T1090,Ngrok used to proxy RDP sessions,CISA-FBI AA22-320A,Process and outbound network telemetry,Investigate unexpected tunnelling
+Impact,Resource Hijacking: Compute Hijacking,T1496.001,XMRig cryptocurrency mining,CISA-FBI AA22-320A and MITRE ATT&CK,Process resource and network telemetry,Investigate miner execution and affected assets

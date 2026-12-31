@@ -1,0 +1,12 @@
+// Hunt: Java applications making unusual outbound LDAP or RMI-related connections
+// Context: Investigate possible post-exploitation activity associated with Log4Shell.
+// Port matches are hunting heuristics, not proof of exploitation.
+
+DeviceNetworkEvents
+| where Timestamp > ago(7d)
+| where InitiatingProcessFileName in~ ("java.exe", "javaw.exe")
+| where RemotePort in (389, 636, 1099, 1389, 1098, 4444)
+| project Timestamp, DeviceName, InitiatingProcessFileName,
+          InitiatingProcessCommandLine, RemoteIP, RemotePort,
+          RemoteUrl, Protocol, ActionType
+| order by Timestamp desc

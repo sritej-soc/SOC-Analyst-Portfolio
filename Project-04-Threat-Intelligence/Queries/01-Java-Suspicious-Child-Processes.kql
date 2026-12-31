@@ -1,0 +1,11 @@
+// Hunt: Java applications spawning suspicious command interpreters
+// ATT&CK: T1059.001
+DeviceProcessEvents
+| where Timestamp > ago(7d)
+| where InitiatingProcessFileName in~ ("java.exe", "javaw.exe")
+| where FileName in~ ("powershell.exe", "cmd.exe", "wscript.exe", "cscript.exe", "rundll32.exe")
+| project Timestamp, DeviceName, AccountName,
+          ParentProcess = InitiatingProcessFileName,
+          FileName, ProcessCommandLine,
+          InitiatingProcessCommandLine
+| order by Timestamp desc

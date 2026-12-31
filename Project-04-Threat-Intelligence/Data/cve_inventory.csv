@@ -1,0 +1,2 @@
+CVE_ID,Vulnerability,Vendor,Product,Component,CVSS,Severity,KEV_Status,Published_Date,Research_Status
+CVE-2021-44228,Log4Shell,Apache,Log4j 2,log4j-core,10.0,Critical,Listed,2021-12-10,Researched

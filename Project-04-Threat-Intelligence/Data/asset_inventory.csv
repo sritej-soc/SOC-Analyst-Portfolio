@@ -1,0 +1,7 @@
+Asset_ID,Hostname,Asset_Type,Application,Component,Component_Version,Internet_Facing,Business_Criticality,Environment,Owner
+AST-001,WEB-APP-01,Application Server,Customer Portal,log4j-core,2.14.1,Yes,Critical,Production,Application Team
+AST-002,API-SRV-01,Application Server,Internal API,log4j-core,2.12.1,No,High,Production,Application Team
+AST-003,DEV-APP-01,Development Server,Development Portal,log4j-core,2.17.1,No,Low,Development,Development Team
+AST-004,WEB-APP-02,Application Server,Public Website,log4j-core,2.14.1,Yes,High,Production,Application Team
+AST-005,DB-SRV-01,Database Server,Customer Database,Not Installed,Not Applicable,No,Critical,Production,Database Team
+AST-006,FILE-SRV-01,File Server,File Services,Not Installed,Not Applicable,No,Medium,Production,Infrastructure Team

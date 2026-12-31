@@ -1,0 +1,8 @@
+Sequence,Stage,Observed_or_Reported_Activity,ATTACK_ID,Evidence_Source,Assessment
+1,Initial Access,Log4Shell exploitation of unpatched VMware Horizon,T1190,CISA-FBI AA22-320A,Reported
+2,Execution,PowerShell command execution,T1059.001,CISA-FBI AA22-320A,Reported
+3,Defence Evasion,Attempt to add Windows Defender exclusion,T1562.001,CISA-FBI AA22-320A,Reported
+4,Post-Compromise,Cryptocurrency mining using XMRig,,CISA-FBI AA22-320A,Reported
+5,Credential Access,Credential compromise,,CISA-FBI AA22-320A,Reported
+6,Lateral Movement,Movement to domain controller,,CISA-FBI AA22-320A,Reported
+7,Persistence,Ngrok reverse proxies implanted on hosts,,CISA-FBI AA22-320A,Reported

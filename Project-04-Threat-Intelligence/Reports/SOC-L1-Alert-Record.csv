@@ -1,0 +1,2 @@
+Alert_ID,Alert_Name,Severity,Priority,Affected_Asset,Detection_Source,ATTACK_Technique,Status,Assigned_To,Disposition
+TI-LOG4-001,Possible Log4Shell Exploitation,High,P1,WEB-APP-01,Multi-source Correlation,T1190,Escalated,SOC L1 Analyst,Suspicious - L2 Validation Required

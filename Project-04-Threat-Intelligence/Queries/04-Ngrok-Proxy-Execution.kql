@@ -1,0 +1,10 @@
+// Hunt: Ngrok process execution
+// ATT&CK: T1090
+DeviceProcessEvents
+| where Timestamp > ago(30d)
+| where FileName =~ "ngrok.exe"
+    or ProcessCommandLine has "ngrok"
+| project Timestamp, DeviceName, AccountName, FileName,
+          FolderPath, ProcessCommandLine,
+          InitiatingProcessFileName, InitiatingProcessCommandLine
+| order by Timestamp desc
