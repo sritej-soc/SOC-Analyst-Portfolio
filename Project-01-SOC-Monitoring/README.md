@@ -1,92 +1,87 @@
+# Project 01 — SOC Monitoring and Incident Investigation
 
-# SOC Monitoring and Incident Investigation Lab
+## 1. Project Overview
 
-## Project Overview
+This project is a local SOC workflow simulation built to practise selected L1 monitoring and investigation tasks. It uses a synthetic Windows Security event dataset, Microsoft Sentinel-compatible KQL query files, and Python scripts that simulate detection and basic alert handling.
 
-A practical Security Operations Center (SOC) laboratory
-designed to simulate security monitoring, detection,
-alert triage, incident investigation and reporting.
+It demonstrates an investigation workflow; it is not a live Microsoft Sentinel deployment or a production SOC environment.
 
-The project uses synthetic Windows security telemetry
-and Microsoft Sentinel-compatible KQL detection queries.
+## 2. Objectives
 
-## Objectives
+- Review Windows authentication event data.
+- Identify repeated failed logons followed by a successful logon.
+- Write KQL queries for investigation and detection.
+- Generate a local simulated alert using Python.
+- Acknowledge and document an alert.
+- Prepare incident, escalation, and shift-handover reports.
+- Demonstrate example SOC metrics and log-source health checks.
+- Map potential behaviours to MITRE ATT&CK.
 
-- Analyze Windows Security Event Logs.
-- Detect suspicious authentication activity.
-- Identify repeated failed login attempts.
-- Correlate failed and successful authentication.
-- Develop detection queries using KQL.
-- Generate and investigate simulated SOC alerts.
-- Map suspicious activity to MITRE ATT&CK.
-- Prepare incident and escalation reports.
-- Perform simulated security log ingestion health checks.
+## 3. Scenario
 
-## Technologies
+The synthetic dataset contains eight failed logon events (Event ID 4625) for the account `john.doe`, followed by a successful logon (Event ID 4624) from the same simulated source IP and host within the detection window.
 
-- Python 3
-- Microsoft Sentinel KQL
-- Windows Security Event IDs
-- MITRE ATT&CK
-- CSV and JSON
-- Git and GitHub
+The source address `203.0.113.50` belongs to a documentation-only IP range. It is not evidence of a real attacker or a real external host.
 
-## Investigation Scenario
+## 4. Detection Logic
 
-Eight failed authentication attempts against
-john.doe were followed by successful authentication
-from the same simulated source IP.
+The local Python simulation groups events by account, source IP, and computer. It looks for at least five failed logons and a subsequent successful logon within 30 minutes for the same group.
 
-The activity was identified for further investigation.
+Relevant Windows event IDs in the sample:
+- **4625** — An account failed to log on.
+- **4624** — An account was successfully logged on.
+- **4648** — A logon was attempted using explicit credentials.
+- **4672** — Special privileges were assigned to a new logon.
+- **4634** — An account was logged off.
 
-## Detection Logic
+Event 4648 does not, by itself, prove credential theft or successful authentication.
 
-- Event ID 4625: Failed authentication.
-- Event ID 4624: Successful authentication.
-- Minimum five failed attempts.
-- Successful login within 30 minutes.
-- Same account, IP and computer.
+## 5. MITRE ATT&CK Context
 
-## Investigation Findings
+- **T1110 — Brute Force:** potential mapping for repeated failed authentication attempts.
+- **T1078 — Valid Accounts:** potential mapping for the subsequent successful logon.
 
-- Target account: john.doe
-- Source IP: 203.0.113.50
-- Host: WIN-CLIENT-01
-- Failed attempts: 8
-- Successful login: Yes
+These are investigative hypotheses, not confirmed attacker techniques. The event sequence alone does not establish malicious intent or account compromise.
 
-## MITRE ATT&CK
+## 6. Workflow and Deliverables
 
-- T1110: Brute Force (potential)
-- T1078: Valid Accounts (potential)
+1. Generate the synthetic event dataset.
+2. Review the CSV event records.
+3. Author KQL investigation and detection queries.
+4. Run the local Python detection simulation.
+5. Review the generated JSON alert.
+6. Acknowledge the simulated alert.
+7. Record findings and unresolved questions.
+8. Prepare L2 escalation and shift-handover documentation.
+9. Generate example SOC metrics and a client-facing report.
+10. Run a simulated log-source health check.
 
-## Project Deliverables
+Key files are organised in:
+- `Data/` — synthetic event data and source-status input.
+- `Queries/` — KQL investigation queries.
+- `Detection-Rules/` — detection-rule query.
+- `Reports/` — incident, escalation, handover, metrics, and health-check reports.
+- `Documentation/` — architecture and onboarding notes.
+- `Evidence/` — generated alert evidence and screenshots, where present.
 
-- Windows security event dataset.
-- KQL investigation queries.
-- Detection rule.
-- Simulated SOC alert.
-- Incident investigation report.
-- L2 escalation report.
-- Shift handover report.
-- SOC metrics report.
-- Weekly client security report.
-- Client onboarding checklist.
-- Log ingestion health-check report.
+## 7. Tools
 
-## Limitations
+- Python 3 for local simulation scripts.
+- CSV and JSON for sample telemetry and alert output.
+- KQL query files written for Microsoft Sentinel-style investigation.
+- MITRE ATT&CK for behavioural mapping.
+- Git and GitHub for version control and portfolio publication.
 
-This project uses synthetic security events.
-It does not connect to a production SIEM.
+## 8. Limitations
 
-KQL queries are authored for Microsoft Sentinel
-but have not been executed in a live Sentinel workspace.
+- All event records are synthetic.
+- No Windows endpoint or production log source is connected.
+- No Azure or Microsoft Sentinel workspace is used in this lab.
+- KQL queries are authored but have not been executed or validated in Sentinel.
+- Detection and health-check logic are local Python simulations.
+- The simulated source-status values are illustrative and do not represent real connector telemetry.
+- The generated alert is not a confirmed security incident.
 
-The detection engine is a local Python simulation.
+## 9. Learning Outcomes
 
-## Learning Outcomes
-
-Practical understanding of L1 SOC workflows,
-authentication investigations, detection logic,
-security reporting and monitoring health checks.
-
+This lab provides practice in authentication-event analysis, basic correlation logic, alert triage, investigation documentation, escalation writing, shift handover, and monitoring-health concepts. It does not substitute for hands-on experience operating a production SIEM.
