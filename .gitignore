@@ -1,12 +1,39 @@
+# macOS
 .DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Secrets and local configuration
 .env
 .env.*
 !.env.example
-__pycache__/
-*.pyc
-.venv/
-venv/
-*.key
 *.pem
+*.key
+*.p12
+*.pfx
 secrets/
 private-data/
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary and backup files
+*.tmp
+*.bak
+*~
