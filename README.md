@@ -66,7 +66,7 @@ A simulated phishing investigation covering email headers, sender identity, susp
 
 ### Project 04 — Threat Intelligence and Vulnerability Advisory
 
-**Status: Prepared for publication**
+**Status: Published**
 
 A Log4Shell (CVE-2021-44228) case study demonstrating vulnerability research, CISA KEV assessment, asset prioritisation, threat campaign research, IOC analysis, ATT&CK mapping and detection engineering.
 
