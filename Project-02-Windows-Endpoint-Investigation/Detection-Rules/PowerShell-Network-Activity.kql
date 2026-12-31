@@ -1,0 +1,10 @@
+// Identify network connections initiated by PowerShell.
+// This is a hunting query, not proof of malicious activity.
+
+DeviceNetworkEvents
+| where Timestamp > ago(24h)
+| where InitiatingProcessFileName in~ ("powershell.exe", "pwsh.exe")
+| project Timestamp, DeviceName, InitiatingProcessAccountName,
+          InitiatingProcessCommandLine, RemoteIP,
+          RemotePort, RemoteUrl, Protocol
+| order by Timestamp desc

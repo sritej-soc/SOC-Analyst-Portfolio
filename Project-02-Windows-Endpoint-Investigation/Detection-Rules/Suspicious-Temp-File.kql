@@ -1,0 +1,9 @@
+// Identify executable or script files created in temporary directories.
+
+DeviceFileEvents
+| where Timestamp > ago(24h)
+| where FolderPath has_any ("\\Temp\\", "\\AppData\\Local\\Temp\\")
+| where FileName endswith_any (".exe", ".dll", ".ps1", ".bat", ".vbs", ".js")
+| project Timestamp, DeviceName, InitiatingProcessAccountName,
+          InitiatingProcessFileName, FileName, FolderPath, SHA256
+| order by Timestamp desc

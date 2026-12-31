@@ -1,0 +1,9 @@
+// Identify modifications to common Windows Run autorun registry locations.
+
+DeviceRegistryEvents
+| where Timestamp > ago(24h)
+| where RegistryKey has @"\Software\Microsoft\Windows\CurrentVersion\Run"
+| project Timestamp, DeviceName, InitiatingProcessAccountName,
+          InitiatingProcessFileName, ActionType,
+          RegistryKey, RegistryValueName, RegistryValueData
+| order by Timestamp desc

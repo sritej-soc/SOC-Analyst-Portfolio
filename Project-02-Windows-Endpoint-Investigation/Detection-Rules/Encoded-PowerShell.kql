@@ -1,0 +1,10 @@
+// Detect PowerShell commands containing encoded-command indicators.
+// Requires DeviceProcessEvents from Microsoft Defender XDR.
+
+DeviceProcessEvents
+| where Timestamp > ago(24h)
+| where FileName in~ ("powershell.exe", "pwsh.exe")
+| where ProcessCommandLine has_any ("-EncodedCommand", "-enc", "-encoded")
+| project Timestamp, DeviceName, AccountName,
+          FileName, ProcessCommandLine, InitiatingProcessFileName
+| order by Timestamp desc

@@ -1,0 +1,17 @@
+Timestamp,Source,EventID,Computer,User,Process,ParentProcess,CommandLine,TargetFile,RegistryTarget,Destination,Description
+2026-12-31T08:59:50Z,Sysmon,1,WIN-CLIENT-02,john.doe,explorer.exe,winlogon.exe,explorer.exe,,,,Interactive user shell process created
+2026-12-31T09:00:00Z,Sysmon,1,WIN-CLIENT-02,john.doe,powershell.exe,explorer.exe,powershell.exe -NoProfile,,,,Process created
+2026-12-31T09:00:05Z,PowerShell,4104,WIN-CLIENT-02,john.doe,powershell.exe,,Get-Process; Get-Service,,,,Script block logged
+2026-12-31T09:01:00Z,Sysmon,1,WIN-CLIENT-02,john.doe,cmd.exe,powershell.exe,cmd.exe /c whoami,,,,Child process created
+2026-12-31T09:02:00Z,Sysmon,1,WIN-CLIENT-02,john.doe,powershell.exe,powershell.exe,powershell.exe -EncodedCommand [SIMULATED],,,,Encoded command indicator
+2026-12-31T09:02:10Z,PowerShell,4104,WIN-CLIENT-02,john.doe,powershell.exe,,[SIMULATED] encoded script content,,,,Script block logged
+2026-12-31T09:03:00Z,Sysmon,11,WIN-CLIENT-02,john.doe,powershell.exe,,,C:\Users\john.doe\AppData\Local\Temp\update.tmp,,,File created
+2026-12-31T09:04:00Z,Sysmon,13,WIN-CLIENT-02,john.doe,powershell.exe,,,,HKCU\Software\Microsoft\Windows\CurrentVersion\Run\Updater,,Registry value modified
+2026-12-31T09:05:00Z,Sysmon,3,WIN-CLIENT-02,john.doe,powershell.exe,,,,,198.51.100.25:443,Network connection
+2026-12-31T09:06:00Z,Windows Security,4688,WIN-CLIENT-02,john.doe,powershell.exe,explorer.exe,powershell.exe -NoProfile,,,,Process creation audit
+2026-12-31T09:07:00Z,Sysmon,1,WIN-CLIENT-02,john.doe,notepad.exe,explorer.exe,notepad.exe notes.txt,,,,Benign process created
+2026-12-31T09:08:00Z,Sysmon,11,WIN-CLIENT-02,john.doe,notepad.exe,,,C:\Users\john.doe\Documents\notes.txt,,,File created
+2026-12-31T09:09:00Z,Sysmon,3,WIN-CLIENT-02,john.doe,notepad.exe,,,,,127.0.0.1:5000,Local connection
+2026-12-31T09:10:00Z,Sysmon,1,WIN-CLIENT-02,SYSTEM,svchost.exe,services.exe,svchost.exe -k netsvcs,,,,Service process
+2026-12-31T09:11:00Z,Sysmon,11,WIN-CLIENT-02,SYSTEM,svchost.exe,,,C:\Windows\Temp\system.tmp,,,File created
+2026-12-31T09:12:00Z,Sysmon,3,WIN-CLIENT-02,SYSTEM,svchost.exe,,,,,192.0.2.10:443,Network connection
