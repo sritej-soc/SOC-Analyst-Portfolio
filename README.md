@@ -1,87 +1,79 @@
 # SOC Analyst Portfolio
 
-A hands-on cybersecurity portfolio documenting practical SOC investigations, security monitoring, log analysis, incident response, network traffic analysis, threat intelligence, and digital forensics.
+Hands-on cybersecurity projects focused on Security Operations Center (SOC) monitoring, alert triage, endpoint and network investigation, incident response, and threat intelligence.
 
 ## About Me
 
-I am developing practical skills for an entry-level SOC Analyst role, with a long-term interest in Incident Response, Threat Hunting, and Digital Forensics and Incident Response (DFIR).
+I am a B.Tech Cybersecurity student (2027 graduate) building practical skills for an entry-level SOC Analyst role.
 
-This repository documents my hands-on labs, investigation reports, collected evidence, findings, and technical learning.
+My learning focus includes security monitoring, Windows and Linux security, identity and authentication, log analysis, incident investigation, threat intelligence, and clear technical reporting.
+
+This portfolio documents my lab work, investigation methodology, evidence, detection logic, and lessons learned. It is a learning portfolio; it does not claim professional SOC employment or production incident-response experience.
 
 ## Projects
 
-### 01 — SOC Home Lab & Security Monitoring
+### Project 01 — SOC Monitoring and Incident Investigation
 
-**Status: 12 investigation reports documented**
+**Status: Initial local simulation published**
 
-Practical Windows and Linux security monitoring and investigation.
+A local SOC workflow simulation using synthetic Windows Security events. The project demonstrates how an L1 analyst can identify repeated authentication failures followed by a successful login, review the related evidence, create a simulated alert, and document investigation and escalation.
 
-Topics covered:
-- Windows authentication events and account management
-- Failed and successful login investigation
-- User creation and group membership changes
-- Privileged group membership and account status changes
-- Sysmon process, network, and DNS telemetry
-- Linux SSH authentication analysis
-- Linux account and privilege investigation
-- Windows endpoint activity and PowerShell event analysis
+**Topics and deliverables**
+- Synthetic Windows Security event dataset (including Event IDs 4625 and 4624).
+- Microsoft Sentinel-compatible KQL detection and investigation queries.
+- Local Python detection simulation and JSON alert output.
+- Alert acknowledgement workflow.
+- Incident report, L2 escalation report, and shift handover.
+- SOC metrics and client reporting examples.
+- Simulated log-source health checks and onboarding documentation.
+- MITRE ATT&CK mapping for potential brute-force and valid-account activity.
 
-Tools:
-- Windows Event Viewer and Security Logs
-- Sysmon
-- PowerShell
-- Ubuntu Linux
-- Linux journal and authentication logs
-- Git and GitHub
+[Open Project 01](./Project-01-SOC-Monitoring/)
 
-[Explore Project 01](./01-SOC-Home-Lab/)
+**Scope note:** This project uses synthetic data. The KQL files are authored for Microsoft Sentinel but have not been executed in a live Sentinel workspace. The Python detection and health-check scripts run locally; they are not a production SIEM or real log-ingestion service.
 
-### 02 — SOC Incident Investigation & Response
+### Project 02 — Windows Endpoint Security Investigation
 
-Planned: authentication attacks, suspicious endpoint activity, phishing, malware alerts, incident timelines, and response recommendations.
+**Planned**
 
-### 03 — Network Security & Traffic Investigation
+A controlled endpoint investigation covering Windows security telemetry, process execution, PowerShell activity, suspicious behaviour indicators, event correlation, investigation timelines, and reporting.
 
-Planned: packet analysis, DNS investigation, network connections, port scanning, and endpoint-network correlation.
+### Project 03 — Phishing Email Investigation and Response
 
-### 04 — Threat Intelligence & IOC Investigation
+**Planned**
 
-Planned: IP, domain, URL and file hash investigation, reputation analysis, IOC correlation, and MITRE ATT&CK mapping.
+A defensive email investigation covering message-header review, sender and domain analysis, URL and attachment triage, indicators of compromise, user impact assessment, and response recommendations.
 
-### 05 — AI-Trace Investigator
+### Project 04 — Threat Intelligence and Vulnerability Advisory
 
-Planned: investigation of observable AI-agent activity, audit logs, suspicious tool execution, data access, and activity timelines using simulated scenarios.
+**Planned**
 
-## Investigation Methodology
+A threat-intelligence workflow covering vulnerability research, CVE and CISA KEV review, threat-actor and campaign research, IOC analysis, MITRE ATT&CK mapping, detection guidance, and mitigation recommendations.
 
-My investigation workflow focuses on:
+## Investigation Approach
 
-1. Identify and understand the security event.
-2. Collect relevant logs and supporting evidence.
-3. Establish a timeline.
-4. Correlate related identity, endpoint, and network activity where available.
-5. Assess potential impact and determine whether activity is suspicious.
-6. Document findings, uncertainty, and limitations.
-7. Recommend appropriate follow-up or response actions.
+For each lab, I aim to:
+
+1. Understand the alert or reported activity.
+2. Identify the relevant evidence sources.
+3. Collect and validate available telemetry.
+4. Build an event timeline and correlate related activity.
+5. Assess impact and distinguish confirmed facts from hypotheses.
+6. Document findings, limitations, and confidence.
+7. Recommend containment, escalation, or further investigation as appropriate.
 
 ## Tools and Technologies
 
-- Windows Event Viewer and Security Logs
-- Sysmon and PowerShell
-- Ubuntu Linux
-- Linux authentication logs and system journal
-- Wireshark and TShark
-- Nmap
-- Git and GitHub
-- Threat intelligence resources
+Tools used or explored across the portfolio include Python, Windows Event Logs, Sysmon, PowerShell, Linux authentication logs, KQL, MITRE ATT&CK, CSV, JSON, Git, and GitHub. Additional tools will be listed in each project only when actually used.
 
-## Important Notes
+## Evidence and Accuracy
 
-- Activities are performed in controlled lab environments.
-- Simulated events are identified as lab demonstrations, not real-world attacks.
-- Findings are based on available evidence; missing telemetry and investigation limitations are documented.
-- This portfolio represents ongoing practical learning and does not claim professional SOC experience.
+- Lab data is synthetic or generated in a controlled environment and is labelled accordingly.
+- Reserved documentation IP addresses are not represented as real attacker infrastructure.
+- Queries are distinguished from queries that have actually been executed.
+- Simulated workflows are not represented as production integrations.
+- Investigation conclusions are limited to the evidence available.
 
-## Current Focus
+## Portfolio Goal
 
-Building practical SOC investigation skills through repeatable lab exercises, evidence collection, event correlation, and clear investigation reporting.
+To demonstrate foundational SOC Analyst L1 capabilities through repeatable labs, structured alert triage, evidence-based investigation, accurate documentation, and clear communication.
