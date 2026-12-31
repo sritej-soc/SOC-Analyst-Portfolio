@@ -1,0 +1,5 @@
+SourceName,SourceType,LastEventMinutesAgo,ExpectedIntervalMinutes
+Windows-Endpoint-01,Windows Security,2,5
+Active-Directory-01,Windows Security,3,5
+Firewall-01,Network,45,5
+Entra-ID,Identity,4,15

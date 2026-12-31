@@ -1,0 +1,15 @@
+TimeGenerated,EventID,Account,Computer,IpAddress,LogonType,Status,Activity
+2026-12-31T08:00:00+00:00,4625,john.doe,WIN-CLIENT-01,203.0.113.50,10,0xC000006D,Failed remote login - invalid credentials
+2026-12-31T08:01:00+00:00,4625,john.doe,WIN-CLIENT-01,203.0.113.50,10,0xC000006D,Failed remote login - invalid credentials
+2026-12-31T08:02:00+00:00,4625,john.doe,WIN-CLIENT-01,203.0.113.50,10,0xC000006D,Failed remote login - invalid credentials
+2026-12-31T08:03:00+00:00,4625,john.doe,WIN-CLIENT-01,203.0.113.50,10,0xC000006D,Failed remote login - invalid credentials
+2026-12-31T08:04:00+00:00,4625,john.doe,WIN-CLIENT-01,203.0.113.50,10,0xC000006D,Failed remote login - invalid credentials
+2026-12-31T08:05:00+00:00,4625,john.doe,WIN-CLIENT-01,203.0.113.50,10,0xC000006D,Failed remote login - invalid credentials
+2026-12-31T08:06:00+00:00,4625,john.doe,WIN-CLIENT-01,203.0.113.50,10,0xC000006D,Failed remote login - invalid credentials
+2026-12-31T08:07:00+00:00,4625,john.doe,WIN-CLIENT-01,203.0.113.50,10,0xC000006D,Failed remote login - invalid credentials
+2026-12-31T08:08:00+00:00,4624,john.doe,WIN-CLIENT-01,203.0.113.50,10,Success,Successful remote interactive login
+2026-12-31T08:10:00+00:00,4624,alice.smith,WIN-CLIENT-02,10.0.0.20,2,Success,Normal interactive login
+2026-12-31T08:12:00+00:00,4672,administrator,WIN-SERVER-01,-,-,Success,Special privileges assigned to new logon
+2026-12-31T08:14:00+00:00,4648,john.doe,WIN-CLIENT-01,203.0.113.50,10,Success,Logon attempted using explicit credentials
+2026-12-31T08:20:00+00:00,4634,john.doe,WIN-CLIENT-01,203.0.113.50,10,Success,User session logged off
+2026-12-31T08:25:00+00:00,4634,alice.smith,WIN-CLIENT-02,10.0.0.20,2,Success,User session logged off

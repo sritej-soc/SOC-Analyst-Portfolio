@@ -1,0 +1,14 @@
+
+SecurityEvent
+| where TimeGenerated > ago(24h)
+| where EventID == 4625
+| where TargetUserName =~ "john.doe"
+| project
+    TimeGenerated,
+    TargetUserName,
+    Computer,
+    IpAddress,
+    LogonType,
+    FailureReason
+| order by TimeGenerated asc
+

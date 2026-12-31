@@ -1,0 +1,39 @@
+
+let FailedLogins =
+    SecurityEvent
+    | where TimeGenerated > ago(24h)
+    | where EventID == 4625
+    | summarize
+        FailedAttempts = count(),
+        FirstFailure = min(TimeGenerated),
+        LastFailure = max(TimeGenerated)
+        by TargetUserName, IpAddress, Computer
+    | where FailedAttempts >= 5;
+
+let SuccessfulLogins =
+    SecurityEvent
+    | where TimeGenerated > ago(24h)
+    | where EventID == 4624
+    | project
+        TargetUserName,
+        IpAddress,
+        Computer,
+        SuccessTime = TimeGenerated,
+        LogonType;
+
+FailedLogins
+| join kind=inner SuccessfulLogins
+    on TargetUserName, IpAddress, Computer
+| where SuccessTime between
+    (LastFailure .. LastFailure + 30m)
+| project
+    TargetUserName,
+    IpAddress,
+    Computer,
+    FailedAttempts,
+    FirstFailure,
+    LastFailure,
+    SuccessTime,
+    LogonType
+| order by SuccessTime desc
+

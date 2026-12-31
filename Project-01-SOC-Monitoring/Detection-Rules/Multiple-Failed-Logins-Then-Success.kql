@@ -1,0 +1,43 @@
+
+let FailedLogins =
+    SecurityEvent
+    | where TimeGenerated > ago(24h)
+    | where EventID == 4625
+    | summarize
+        FailedAttempts = count(),
+        FirstFailure = min(TimeGenerated),
+        LastFailure = max(TimeGenerated)
+        by TargetUserName, IpAddress, Computer
+    | where FailedAttempts >= 5;
+
+let SuccessfulLogins =
+    SecurityEvent
+    | where TimeGenerated > ago(24h)
+    | where EventID == 4624
+    | project
+        TargetUserName,
+        IpAddress,
+        Computer,
+        SuccessTime = TimeGenerated;
+
+FailedLogins
+| join kind=inner SuccessfulLogins
+    on TargetUserName, IpAddress, Computer
+| where SuccessTime between
+    (LastFailure .. LastFailure + 30m)
+| extend AlertName = "Multiple Failed Logins Followed by Success"
+| extend Severity = "Medium"
+| extend Description =
+    "Multiple failed authentication attempts followed by a successful login"
+| project
+    AlertName,
+    Severity,
+    Description,
+    TargetUserName,
+    IpAddress,
+    Computer,
+    FailedAttempts,
+    FirstFailure,
+    LastFailure,
+    SuccessTime
+
